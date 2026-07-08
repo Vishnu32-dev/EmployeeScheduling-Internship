@@ -1,0 +1,1143 @@
+WEEKLY SALES COMMITMENTS — Dealer Level;;;;;;;;;;;;;
+4-Week Commitment & Achievement | Apr-2025;;;;;;;;;;;;;
+Commitment_ID;Dealer_ID;ASM_ID;Zone;Brand;Week_Start;Week_End;Commitment_INR;Achieved_INR;Variance_INR;Variance_Pct;Draft_Order_Placed;City;State
+CMT00001;DLR0001;ASM001;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹59,871;₹65,528;₹5,657;9.4%;No;New Delhi;Delhi
+CMT00002;DLR0001;ASM001;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹62,870;₹57,426;₹-5,444;-8.7%;No;New Delhi;Delhi
+CMT00003;DLR0001;ASM001;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹108,626;₹139,123;₹30,497;28.1%;Yes;New Delhi;Delhi
+CMT00004;DLR0001;ASM001;North;Kurlon;21-Apr-2025;26-Apr-2025;₹206,306;₹203,233;₹-3,073;-1.5%;No;New Delhi;Delhi
+CMT00005;DLR0002;ASM001;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹247,759;₹258,322;₹10,563;4.3%;Yes;New Delhi;Delhi
+CMT00006;DLR0002;ASM001;North;Kurlon;07-Apr-2025;12-Apr-2025;₹113,806;₹113,522;₹-284;-0.2%;Yes;New Delhi;Delhi
+CMT00007;DLR0002;ASM001;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹94,951;₹101,153;₹6,202;6.5%;Yes;New Delhi;Delhi
+CMT00008;DLR0002;ASM001;North;Kurlon;21-Apr-2025;26-Apr-2025;₹89,206;₹93,751;₹4,545;5.1%;Yes;New Delhi;Delhi
+CMT00009;DLR0003;ASM001;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹95,848;₹106,100;₹10,252;10.7%;Yes;Ghaziabad;Uttar Pradesh
+CMT00010;DLR0003;ASM001;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹120,068;₹82,942;₹-37,126;-30.9%;Yes;Ghaziabad;Uttar Pradesh
+CMT00011;DLR0003;ASM001;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹147,835;₹126,082;₹-21,753;-14.7%;Yes;Ghaziabad;Uttar Pradesh
+CMT00012;DLR0003;ASM001;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹250,970;₹154,238;₹-96,732;-38.5%;Yes;Ghaziabad;Uttar Pradesh
+CMT00013;DLR0004;ASM001;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹40,509;₹26,166;₹-14,343;-35.4%;No;Ghaziabad;Uttar Pradesh
+CMT00014;DLR0004;ASM001;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹116,623;₹78,996;₹-37,627;-32.3%;Yes;Ghaziabad;Uttar Pradesh
+CMT00015;DLR0004;ASM001;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹101,449;₹84,746;₹-16,703;-16.5%;Yes;Ghaziabad;Uttar Pradesh
+CMT00016;DLR0004;ASM001;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹291,669;₹327,147;₹35,478;12.2%;No;Ghaziabad;Uttar Pradesh
+CMT00017;DLR0005;ASM001;North;Kurlon;31-Mar-2025;05-Apr-2025;₹119,550;₹82,873;₹-36,677;-30.7%;No;Faridabad;Haryana
+CMT00018;DLR0005;ASM001;North;Kurlon;07-Apr-2025;12-Apr-2025;₹163,825;₹185,431;₹21,606;13.2%;Yes;Faridabad;Haryana
+CMT00019;DLR0005;ASM001;North;Kurlon;14-Apr-2025;19-Apr-2025;₹219,472;₹236,299;₹16,827;7.7%;No;Faridabad;Haryana
+CMT00020;DLR0005;ASM001;North;Kurlon;21-Apr-2025;26-Apr-2025;₹100,823;₹102,613;₹1,790;1.8%;Yes;Faridabad;Haryana
+CMT00021;DLR0006;ASM001;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹150,955;₹170,354;₹19,399;12.9%;No;Gurugram;Haryana
+CMT00022;DLR0006;ASM001;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹161,701;₹111,789;₹-49,912;-30.9%;Yes;Gurugram;Haryana
+CMT00023;DLR0006;ASM001;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹168,220;₹145,416;₹-22,804;-13.6%;Yes;Gurugram;Haryana
+CMT00024;DLR0006;ASM001;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹226,324;₹218,609;₹-7,715;-3.4%;No;Gurugram;Haryana
+CMT00025;DLR0007;ASM002;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹273,628;₹309,460;₹35,832;13.1%;No;Noida;Uttar Pradesh
+CMT00026;DLR0007;ASM002;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹185,310;₹175,631;₹-9,679;-5.2%;No;Noida;Uttar Pradesh
+CMT00027;DLR0007;ASM002;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹277,560;₹331,488;₹53,928;19.4%;Yes;Noida;Uttar Pradesh
+CMT00028;DLR0007;ASM002;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹168,740;₹151,269;₹-17,471;-10.4%;No;Noida;Uttar Pradesh
+CMT00029;DLR0008;ASM002;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹154,807;₹192,344;₹37,537;24.2%;Yes;Ghaziabad;Uttar Pradesh
+CMT00030;DLR0008;ASM002;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹97,078;₹92,230;₹-4,848;-5.0%;Yes;Ghaziabad;Uttar Pradesh
+CMT00031;DLR0008;ASM002;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹212,040;₹138,572;₹-73,468;-34.6%;Yes;Ghaziabad;Uttar Pradesh
+CMT00032;DLR0008;ASM002;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹198,982;₹194,192;₹-4,790;-2.4%;No;Ghaziabad;Uttar Pradesh
+CMT00033;DLR0009;ASM002;North;Kurlon;31-Mar-2025;05-Apr-2025;₹294,531;₹295,011;₹480;0.2%;No;Ghaziabad;Uttar Pradesh
+CMT00034;DLR0009;ASM002;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹206,687;₹239,739;₹33,052;16.0%;Yes;Ghaziabad;Uttar Pradesh
+CMT00035;DLR0009;ASM002;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹172,822;₹161,344;₹-11,478;-6.6%;Yes;Ghaziabad;Uttar Pradesh
+CMT00036;DLR0009;ASM002;North;Kurlon;21-Apr-2025;26-Apr-2025;₹134,698;₹91,841;₹-42,857;-31.8%;Yes;Ghaziabad;Uttar Pradesh
+CMT00037;DLR0010;ASM002;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹129,543;₹144,762;₹15,219;11.7%;Yes;Noida;Uttar Pradesh
+CMT00038;DLR0010;ASM002;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹283,634;₹271,399;₹-12,235;-4.3%;Yes;Noida;Uttar Pradesh
+CMT00039;DLR0010;ASM002;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹209,135;₹233,307;₹24,172;11.6%;Yes;Noida;Uttar Pradesh
+CMT00040;DLR0010;ASM002;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹257,133;₹284,629;₹27,496;10.7%;Yes;Noida;Uttar Pradesh
+CMT00041;DLR0011;ASM002;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹69,745;₹68,139;₹-1,606;-2.3%;No;Noida;Uttar Pradesh
+CMT00042;DLR0011;ASM002;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹48,027;₹45,579;₹-2,448;-5.1%;No;Noida;Uttar Pradesh
+CMT00043;DLR0011;ASM002;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹212,312;₹187,241;₹-25,071;-11.8%;Yes;Noida;Uttar Pradesh
+CMT00044;DLR0011;ASM002;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹230,818;₹247,929;₹17,111;7.4%;Yes;Noida;Uttar Pradesh
+CMT00045;DLR0012;ASM002;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹204,201;₹213,099;₹8,898;4.4%;Yes;Gurugram;Haryana
+CMT00046;DLR0012;ASM002;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹131,183;₹159,185;₹28,002;21.3%;Yes;Gurugram;Haryana
+CMT00047;DLR0012;ASM002;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹173,693;₹144,515;₹-29,178;-16.8%;Yes;Gurugram;Haryana
+CMT00048;DLR0012;ASM002;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹277,809;₹277,283;₹-526;-0.2%;No;Gurugram;Haryana
+CMT00049;DLR0013;ASM002;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹207,132;₹171,443;₹-35,689;-17.2%;No;New Delhi;Delhi
+CMT00050;DLR0013;ASM002;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹142,576;₹157,433;₹14,857;10.4%;Yes;New Delhi;Delhi
+CMT00051;DLR0013;ASM002;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹134,816;₹165,873;₹31,057;23.0%;Yes;New Delhi;Delhi
+CMT00052;DLR0013;ASM002;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹197,535;₹144,960;₹-52,575;-26.6%;Yes;New Delhi;Delhi
+CMT00053;DLR0014;ASM002;North;Kurlon;31-Mar-2025;05-Apr-2025;₹192,968;₹140,459;₹-52,509;-27.2%;Yes;New Delhi;Delhi
+CMT00054;DLR0014;ASM002;North;Kurlon;07-Apr-2025;12-Apr-2025;₹216,756;₹215,559;₹-1,197;-0.6%;Yes;New Delhi;Delhi
+CMT00055;DLR0014;ASM002;North;Kurlon;14-Apr-2025;19-Apr-2025;₹48,151;₹60,680;₹12,529;26.0%;Yes;New Delhi;Delhi
+CMT00056;DLR0014;ASM002;North;Kurlon;21-Apr-2025;26-Apr-2025;₹175,413;₹143,805;₹-31,608;-18.0%;Yes;New Delhi;Delhi
+CMT00057;DLR0015;ASM002;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹274,987;₹252,784;₹-22,203;-8.1%;Yes;Gurugram;Haryana
+CMT00058;DLR0015;ASM002;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹233,693;₹216,816;₹-16,877;-7.2%;Yes;Gurugram;Haryana
+CMT00059;DLR0015;ASM002;North;Kurlon;14-Apr-2025;19-Apr-2025;₹91,699;₹84,458;₹-7,241;-7.9%;Yes;Gurugram;Haryana
+CMT00060;DLR0015;ASM002;North;Kurlon;21-Apr-2025;26-Apr-2025;₹54,462;₹58,859;₹4,397;8.1%;Yes;Gurugram;Haryana
+CMT00061;DLR0016;ASM002;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹218,897;₹230,764;₹11,867;5.4%;No;Faridabad;Haryana
+CMT00062;DLR0016;ASM002;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹128,231;₹144,777;₹16,546;12.9%;No;Faridabad;Haryana
+CMT00063;DLR0016;ASM002;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹123,783;₹97,403;₹-26,380;-21.3%;Yes;Faridabad;Haryana
+CMT00064;DLR0016;ASM002;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹158,010;₹178,739;₹20,729;13.1%;No;Faridabad;Haryana
+CMT00065;DLR0017;ASM003;North;Kurlon;31-Mar-2025;05-Apr-2025;₹225,652;₹229,135;₹3,483;1.5%;Yes;Moradabad;Uttar Pradesh
+CMT00066;DLR0017;ASM003;North;Kurlon;07-Apr-2025;12-Apr-2025;₹159,546;₹147,993;₹-11,553;-7.2%;No;Moradabad;Uttar Pradesh
+CMT00067;DLR0017;ASM003;North;Kurlon;14-Apr-2025;19-Apr-2025;₹269,252;₹260,620;₹-8,632;-3.2%;No;Moradabad;Uttar Pradesh
+CMT00068;DLR0017;ASM003;North;Kurlon;21-Apr-2025;26-Apr-2025;₹283,041;₹343,529;₹60,488;21.4%;No;Moradabad;Uttar Pradesh
+CMT00069;DLR0018;ASM003;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹227,644;₹279,601;₹51,957;22.8%;Yes;Moradabad;Uttar Pradesh
+CMT00070;DLR0018;ASM003;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹239,828;₹299,183;₹59,355;24.7%;Yes;Moradabad;Uttar Pradesh
+CMT00071;DLR0018;ASM003;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹244,374;₹170,545;₹-73,829;-30.2%;Yes;Moradabad;Uttar Pradesh
+CMT00072;DLR0018;ASM003;North;Kurlon;21-Apr-2025;26-Apr-2025;₹45,679;₹51,997;₹6,318;13.8%;Yes;Moradabad;Uttar Pradesh
+CMT00073;DLR0019;ASM003;North;Kurlon;31-Mar-2025;05-Apr-2025;₹239,180;₹305,894;₹66,714;27.9%;Yes;Meerut;Uttar Pradesh
+CMT00074;DLR0019;ASM003;North;Kurlon;07-Apr-2025;12-Apr-2025;₹245,072;₹176,856;₹-68,216;-27.8%;Yes;Meerut;Uttar Pradesh
+CMT00075;DLR0019;ASM003;North;Kurlon;14-Apr-2025;19-Apr-2025;₹67,695;₹73,222;₹5,527;8.2%;Yes;Meerut;Uttar Pradesh
+CMT00076;DLR0019;ASM003;North;Kurlon;21-Apr-2025;26-Apr-2025;₹215,286;₹203,283;₹-12,003;-5.6%;No;Meerut;Uttar Pradesh
+CMT00077;DLR0020;ASM003;North;Kurlon;31-Mar-2025;05-Apr-2025;₹44,095;₹54,005;₹9,910;22.5%;Yes;Moradabad;Uttar Pradesh
+CMT00078;DLR0020;ASM003;North;Kurlon;07-Apr-2025;12-Apr-2025;₹64,845;₹81,693;₹16,848;26.0%;Yes;Moradabad;Uttar Pradesh
+CMT00079;DLR0020;ASM003;North;Kurlon;14-Apr-2025;19-Apr-2025;₹289,709;₹314,577;₹24,868;8.6%;Yes;Moradabad;Uttar Pradesh
+CMT00080;DLR0020;ASM003;North;Kurlon;21-Apr-2025;26-Apr-2025;₹184,690;₹166,085;₹-18,605;-10.1%;Yes;Moradabad;Uttar Pradesh
+CMT00081;DLR0021;ASM003;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹61,448;₹59,314;₹-2,134;-3.5%;Yes;Moradabad;Uttar Pradesh
+CMT00082;DLR0021;ASM003;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹289,308;₹228,956;₹-60,352;-20.9%;Yes;Moradabad;Uttar Pradesh
+CMT00083;DLR0021;ASM003;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹73,051;₹83,184;₹10,133;13.9%;Yes;Moradabad;Uttar Pradesh
+CMT00084;DLR0021;ASM003;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹255,934;₹323,257;₹67,323;26.3%;Yes;Moradabad;Uttar Pradesh
+CMT00085;DLR0022;ASM003;North;Kurlon;31-Mar-2025;05-Apr-2025;₹55,543;₹60,374;₹4,831;8.7%;No;Meerut;Uttar Pradesh
+CMT00086;DLR0022;ASM003;North;Kurlon;07-Apr-2025;12-Apr-2025;₹183,815;₹163,613;₹-20,202;-11.0%;Yes;Meerut;Uttar Pradesh
+CMT00087;DLR0022;ASM003;North;Kurlon;14-Apr-2025;19-Apr-2025;₹70,141;₹81,619;₹11,478;16.4%;Yes;Meerut;Uttar Pradesh
+CMT00088;DLR0022;ASM003;North;Kurlon;21-Apr-2025;26-Apr-2025;₹171,617;₹158,613;₹-13,004;-7.6%;Yes;Meerut;Uttar Pradesh
+CMT00089;DLR0023;ASM003;North;Kurlon;31-Mar-2025;05-Apr-2025;₹100,537;₹77,366;₹-23,171;-23.0%;Yes;Bareilly;Uttar Pradesh
+CMT00090;DLR0023;ASM003;North;Kurlon;07-Apr-2025;12-Apr-2025;₹243,570;₹154,156;₹-89,414;-36.7%;No;Bareilly;Uttar Pradesh
+CMT00091;DLR0023;ASM003;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹117,006;₹88,560;₹-28,446;-24.3%;Yes;Bareilly;Uttar Pradesh
+CMT00092;DLR0023;ASM003;North;Kurlon;21-Apr-2025;26-Apr-2025;₹104,034;₹72,222;₹-31,812;-30.6%;No;Bareilly;Uttar Pradesh
+CMT00093;DLR0024;ASM003;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹150,924;₹172,185;₹21,261;14.1%;No;Mathura;Uttar Pradesh
+CMT00094;DLR0024;ASM003;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹200,842;₹243,501;₹42,659;21.2%;No;Mathura;Uttar Pradesh
+CMT00095;DLR0024;ASM003;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹273,869;₹213,469;₹-60,400;-22.1%;No;Mathura;Uttar Pradesh
+CMT00096;DLR0024;ASM003;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹55,687;₹62,833;₹7,146;12.8%;No;Mathura;Uttar Pradesh
+CMT00097;DLR0025;ASM003;North;Kurlon;31-Mar-2025;05-Apr-2025;₹243,370;₹155,740;₹-87,630;-36.0%;Yes;Agra;Uttar Pradesh
+CMT00098;DLR0025;ASM003;North;Kurlon;07-Apr-2025;12-Apr-2025;₹174,591;₹224,843;₹50,252;28.8%;Yes;Agra;Uttar Pradesh
+CMT00099;DLR0025;ASM003;North;Kurlon;14-Apr-2025;19-Apr-2025;₹155,949;₹161,723;₹5,774;3.7%;No;Agra;Uttar Pradesh
+CMT00100;DLR0025;ASM003;North;Kurlon;21-Apr-2025;26-Apr-2025;₹171,127;₹214,498;₹43,371;25.3%;No;Agra;Uttar Pradesh
+CMT00101;DLR0026;ASM004;North;Kurlon;31-Mar-2025;05-Apr-2025;₹77,416;₹60,600;₹-16,816;-21.7%;No;Mathura;Uttar Pradesh
+CMT00102;DLR0026;ASM004;North;Kurlon;07-Apr-2025;12-Apr-2025;₹82,164;₹65,611;₹-16,553;-20.1%;Yes;Mathura;Uttar Pradesh
+CMT00103;DLR0026;ASM004;North;Kurlon;14-Apr-2025;19-Apr-2025;₹114,058;₹136,704;₹22,646;19.9%;Yes;Mathura;Uttar Pradesh
+CMT00104;DLR0026;ASM004;North;Kurlon;21-Apr-2025;26-Apr-2025;₹67,599;₹84,523;₹16,924;25.0%;No;Mathura;Uttar Pradesh
+CMT00105;DLR0027;ASM004;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹90,239;₹57,882;₹-32,357;-35.9%;No;Moradabad;Uttar Pradesh
+CMT00106;DLR0027;ASM004;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹151,674;₹172,523;₹20,849;13.7%;Yes;Moradabad;Uttar Pradesh
+CMT00107;DLR0027;ASM004;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹104,241;₹72,461;₹-31,780;-30.5%;Yes;Moradabad;Uttar Pradesh
+CMT00108;DLR0027;ASM004;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹253,403;₹198,921;₹-54,482;-21.5%;Yes;Moradabad;Uttar Pradesh
+CMT00109;DLR0028;ASM004;North;Kurlon;31-Mar-2025;05-Apr-2025;₹220,706;₹190,970;₹-29,736;-13.5%;Yes;Moradabad;Uttar Pradesh
+CMT00110;DLR0028;ASM004;North;Kurlon;07-Apr-2025;12-Apr-2025;₹65,401;₹62,593;₹-2,808;-4.3%;Yes;Moradabad;Uttar Pradesh
+CMT00111;DLR0028;ASM004;North;Kurlon;14-Apr-2025;19-Apr-2025;₹83,529;₹77,231;₹-6,298;-7.5%;No;Moradabad;Uttar Pradesh
+CMT00112;DLR0028;ASM004;North;Kurlon;21-Apr-2025;26-Apr-2025;₹61,148;₹75,106;₹13,958;22.8%;Yes;Moradabad;Uttar Pradesh
+CMT00113;DLR0029;ASM004;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹54,907;₹33,773;₹-21,134;-38.5%;Yes;Meerut;Uttar Pradesh
+CMT00114;DLR0029;ASM004;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹103,447;₹127,495;₹24,048;23.2%;Yes;Meerut;Uttar Pradesh
+CMT00115;DLR0029;ASM004;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹110,991;₹81,963;₹-29,028;-26.2%;Yes;Meerut;Uttar Pradesh
+CMT00116;DLR0029;ASM004;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹132,825;₹162,286;₹29,461;22.2%;No;Meerut;Uttar Pradesh
+CMT00117;DLR0030;ASM004;North;Kurlon;31-Mar-2025;05-Apr-2025;₹162,944;₹131,530;₹-31,414;-19.3%;Yes;Agra;Uttar Pradesh
+CMT00118;DLR0030;ASM004;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹139,599;₹97,251;₹-42,348;-30.3%;No;Agra;Uttar Pradesh
+CMT00119;DLR0030;ASM004;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹216,096;₹153,079;₹-63,017;-29.2%;Yes;Agra;Uttar Pradesh
+CMT00120;DLR0030;ASM004;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹255,382;₹213,394;₹-41,988;-16.4%;No;Agra;Uttar Pradesh
+CMT00121;DLR0031;ASM004;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹57,422;₹39,017;₹-18,405;-32.1%;Yes;Meerut;Uttar Pradesh
+CMT00122;DLR0031;ASM004;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹207,792;₹144,676;₹-63,116;-30.4%;Yes;Meerut;Uttar Pradesh
+CMT00123;DLR0031;ASM004;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹43,035;₹40,545;₹-2,490;-5.8%;Yes;Meerut;Uttar Pradesh
+CMT00124;DLR0031;ASM004;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹233,201;₹205,545;₹-27,656;-11.9%;No;Meerut;Uttar Pradesh
+CMT00125;DLR0032;ASM004;North;Kurlon;31-Mar-2025;05-Apr-2025;₹93,451;₹59,521;₹-33,930;-36.3%;Yes;Mathura;Uttar Pradesh
+CMT00126;DLR0032;ASM004;North;Kurlon;07-Apr-2025;12-Apr-2025;₹134,497;₹162,714;₹28,217;21.0%;Yes;Mathura;Uttar Pradesh
+CMT00127;DLR0032;ASM004;North;Kurlon;14-Apr-2025;19-Apr-2025;₹59,762;₹76,760;₹16,998;28.4%;Yes;Mathura;Uttar Pradesh
+CMT00128;DLR0032;ASM004;North;Kurlon;21-Apr-2025;26-Apr-2025;₹109,410;₹78,202;₹-31,208;-28.5%;Yes;Mathura;Uttar Pradesh
+CMT00129;DLR0033;ASM004;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹245,566;₹306,765;₹61,199;24.9%;No;Mathura;Uttar Pradesh
+CMT00130;DLR0033;ASM004;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹298,561;₹376,892;₹78,331;26.2%;No;Mathura;Uttar Pradesh
+CMT00131;DLR0033;ASM004;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹237,688;₹203,431;₹-34,257;-14.4%;Yes;Mathura;Uttar Pradesh
+CMT00132;DLR0033;ASM004;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹186,941;₹146,909;₹-40,032;-21.4%;Yes;Mathura;Uttar Pradesh
+CMT00133;DLR0034;ASM004;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹122,827;₹140,325;₹17,498;14.2%;Yes;Moradabad;Uttar Pradesh
+CMT00134;DLR0034;ASM004;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹72,425;₹85,661;₹13,236;18.3%;Yes;Moradabad;Uttar Pradesh
+CMT00135;DLR0034;ASM004;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹292,528;₹315,869;₹23,341;8.0%;No;Moradabad;Uttar Pradesh
+CMT00136;DLR0034;ASM004;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹240,395;₹248,765;₹8,370;3.5%;No;Moradabad;Uttar Pradesh
+CMT00137;DLR0035;ASM005;North;Kurlon;31-Mar-2025;05-Apr-2025;₹200,198;₹163,713;₹-36,485;-18.2%;No;Chandigarh;Punjab
+CMT00138;DLR0035;ASM005;North;Kurlon;07-Apr-2025;12-Apr-2025;₹77,137;₹68,587;₹-8,550;-11.1%;No;Chandigarh;Punjab
+CMT00139;DLR0035;ASM005;North;Kurlon;14-Apr-2025;19-Apr-2025;₹62,353;₹60,716;₹-1,637;-2.6%;Yes;Chandigarh;Punjab
+CMT00140;DLR0035;ASM005;North;Kurlon;21-Apr-2025;26-Apr-2025;₹122,466;₹91,452;₹-31,014;-25.3%;Yes;Chandigarh;Punjab
+CMT00141;DLR0036;ASM005;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹180,329;₹230,795;₹50,466;28.0%;Yes;Chandigarh;Punjab
+CMT00142;DLR0036;ASM005;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹178,927;₹123,294;₹-55,633;-31.1%;No;Chandigarh;Punjab
+CMT00143;DLR0036;ASM005;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹203,804;₹174,888;₹-28,916;-14.2%;No;Chandigarh;Punjab
+CMT00144;DLR0036;ASM005;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹67,909;₹53,566;₹-14,343;-21.1%;No;Chandigarh;Punjab
+CMT00145;DLR0037;ASM005;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹192,182;₹225,221;₹33,039;17.2%;No;Ludhiana;Punjab
+CMT00146;DLR0037;ASM005;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹121,512;₹155,200;₹33,688;27.7%;Yes;Ludhiana;Punjab
+CMT00147;DLR0037;ASM005;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹249,471;₹183,124;₹-66,347;-26.6%;Yes;Ludhiana;Punjab
+CMT00148;DLR0037;ASM005;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹131,052;₹129,559;₹-1,493;-1.1%;No;Ludhiana;Punjab
+CMT00149;DLR0038;ASM005;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹100,290;₹118,124;₹17,834;17.8%;No;Amritsar;Punjab
+CMT00150;DLR0038;ASM005;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹54,670;₹59,347;₹4,677;8.6%;No;Amritsar;Punjab
+CMT00151;DLR0038;ASM005;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹233,150;₹292,152;₹59,002;25.3%;Yes;Amritsar;Punjab
+CMT00152;DLR0038;ASM005;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹269,610;₹283,464;₹13,854;5.1%;No;Amritsar;Punjab
+CMT00153;DLR0039;ASM005;North;Kurlon;31-Mar-2025;05-Apr-2025;₹175,756;₹109,176;₹-66,580;-37.9%;Yes;Jalandhar;Punjab
+CMT00154;DLR0039;ASM005;North;Kurlon;07-Apr-2025;12-Apr-2025;₹282,760;₹329,162;₹46,402;16.4%;Yes;Jalandhar;Punjab
+CMT00155;DLR0039;ASM005;North;Kurlon;14-Apr-2025;19-Apr-2025;₹51,946;₹62,906;₹10,960;21.1%;No;Jalandhar;Punjab
+CMT00156;DLR0039;ASM005;North;Kurlon;21-Apr-2025;26-Apr-2025;₹214,496;₹205,044;₹-9,452;-4.4%;No;Jalandhar;Punjab
+CMT00157;DLR0040;ASM005;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹219,863;₹267,741;₹47,878;21.8%;No;Jalandhar;Punjab
+CMT00158;DLR0040;ASM005;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹255,293;₹233,783;₹-21,510;-8.4%;Yes;Jalandhar;Punjab
+CMT00159;DLR0040;ASM005;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹134,558;₹105,153;₹-29,405;-21.9%;Yes;Jalandhar;Punjab
+CMT00160;DLR0040;ASM005;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹279,093;₹193,148;₹-85,945;-30.8%;Yes;Jalandhar;Punjab
+CMT00161;DLR0041;ASM005;North;Kurlon;31-Mar-2025;05-Apr-2025;₹113,531;₹124,046;₹10,515;9.3%;Yes;Shimla;Himachal Pradesh
+CMT00162;DLR0041;ASM005;North;Kurlon;07-Apr-2025;12-Apr-2025;₹169,064;₹159,268;₹-9,796;-5.8%;Yes;Shimla;Himachal Pradesh
+CMT00163;DLR0041;ASM005;North;Kurlon;14-Apr-2025;19-Apr-2025;₹114,782;₹131,428;₹16,646;14.5%;Yes;Shimla;Himachal Pradesh
+CMT00164;DLR0041;ASM005;North;Kurlon;21-Apr-2025;26-Apr-2025;₹188,240;₹164,401;₹-23,839;-12.7%;No;Shimla;Himachal Pradesh
+CMT00165;DLR0042;ASM005;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹104,299;₹65,056;₹-39,243;-37.6%;Yes;Shimla;Himachal Pradesh
+CMT00166;DLR0042;ASM005;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹114,006;₹132,784;₹18,778;16.5%;Yes;Shimla;Himachal Pradesh
+CMT00167;DLR0042;ASM005;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹153,969;₹93,320;₹-60,649;-39.4%;No;Shimla;Himachal Pradesh
+CMT00168;DLR0042;ASM005;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹179,479;₹217,466;₹37,987;21.2%;Yes;Shimla;Himachal Pradesh
+CMT00169;DLR0043;ASM005;North;Kurlon;31-Mar-2025;05-Apr-2025;₹142,281;₹115,013;₹-27,268;-19.2%;Yes;Amritsar;Punjab
+CMT00170;DLR0043;ASM005;North;Kurlon;07-Apr-2025;12-Apr-2025;₹73,005;₹92,876;₹19,871;27.2%;No;Amritsar;Punjab
+CMT00171;DLR0043;ASM005;North;Kurlon;14-Apr-2025;19-Apr-2025;₹159,924;₹136,720;₹-23,204;-14.5%;Yes;Amritsar;Punjab
+CMT00172;DLR0043;ASM005;North;Kurlon;21-Apr-2025;26-Apr-2025;₹250,325;₹186,623;₹-63,702;-25.4%;Yes;Amritsar;Punjab
+CMT00173;DLR0044;ASM005;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹195,632;₹148,584;₹-47,048;-24.0%;No;Shimla;Himachal Pradesh
+CMT00174;DLR0044;ASM005;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹132,179;₹162,877;₹30,698;23.2%;Yes;Shimla;Himachal Pradesh
+CMT00175;DLR0044;ASM005;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹211,238;₹245,695;₹34,457;16.3%;Yes;Shimla;Himachal Pradesh
+CMT00176;DLR0044;ASM005;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹192,780;₹129,253;₹-63,527;-33.0%;Yes;Shimla;Himachal Pradesh
+CMT00177;DLR0045;ASM006;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹45,803;₹55,887;₹10,084;22.0%;Yes;Chandigarh;Punjab
+CMT00178;DLR0045;ASM006;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹46,385;₹43,019;₹-3,366;-7.3%;Yes;Chandigarh;Punjab
+CMT00179;DLR0045;ASM006;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹106,396;₹124,151;₹17,755;16.7%;Yes;Chandigarh;Punjab
+CMT00180;DLR0045;ASM006;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹231,663;₹171,125;₹-60,538;-26.1%;Yes;Chandigarh;Punjab
+CMT00181;DLR0046;ASM006;North;Kurlon;31-Mar-2025;05-Apr-2025;₹51,409;₹34,177;₹-17,232;-33.5%;Yes;Amritsar;Punjab
+CMT00182;DLR0046;ASM006;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹190,340;₹225,306;₹34,966;18.4%;Yes;Amritsar;Punjab
+CMT00183;DLR0046;ASM006;North;Kurlon;14-Apr-2025;19-Apr-2025;₹260,832;₹271,933;₹11,101;4.3%;Yes;Amritsar;Punjab
+CMT00184;DLR0046;ASM006;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹48,147;₹43,729;₹-4,418;-9.2%;Yes;Amritsar;Punjab
+CMT00185;DLR0047;ASM006;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹289,613;₹201,354;₹-88,259;-30.5%;No;Amritsar;Punjab
+CMT00186;DLR0047;ASM006;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹165,022;₹133,280;₹-31,742;-19.2%;No;Amritsar;Punjab
+CMT00187;DLR0047;ASM006;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹143,348;₹163,659;₹20,311;14.2%;Yes;Amritsar;Punjab
+CMT00188;DLR0047;ASM006;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹137,447;₹88,117;₹-49,330;-35.9%;No;Amritsar;Punjab
+CMT00189;DLR0048;ASM006;North;Kurlon;31-Mar-2025;05-Apr-2025;₹218,362;₹280,588;₹62,226;28.5%;No;Amritsar;Punjab
+CMT00190;DLR0048;ASM006;North;Kurlon;07-Apr-2025;12-Apr-2025;₹117,895;₹91,081;₹-26,814;-22.7%;No;Amritsar;Punjab
+CMT00191;DLR0048;ASM006;North;Kurlon;14-Apr-2025;19-Apr-2025;₹196,627;₹187,967;₹-8,660;-4.4%;No;Amritsar;Punjab
+CMT00192;DLR0048;ASM006;North;Kurlon;21-Apr-2025;26-Apr-2025;₹107,805;₹136,202;₹28,397;26.3%;Yes;Amritsar;Punjab
+CMT00193;DLR0049;ASM006;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹160,567;₹158,924;₹-1,643;-1.0%;Yes;Shimla;Himachal Pradesh
+CMT00194;DLR0049;ASM006;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹80,709;₹87,163;₹6,454;8.0%;Yes;Shimla;Himachal Pradesh
+CMT00195;DLR0049;ASM006;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹152,035;₹100,884;₹-51,151;-33.6%;Yes;Shimla;Himachal Pradesh
+CMT00196;DLR0049;ASM006;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹195,066;₹241,341;₹46,275;23.7%;No;Shimla;Himachal Pradesh
+CMT00197;DLR0050;ASM006;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹148,564;₹164,629;₹16,065;10.8%;Yes;Amritsar;Punjab
+CMT00198;DLR0050;ASM006;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹282,864;₹327,813;₹44,949;15.9%;No;Amritsar;Punjab
+CMT00199;DLR0050;ASM006;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹223,146;₹250,798;₹27,652;12.4%;Yes;Amritsar;Punjab
+CMT00200;DLR0050;ASM006;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹226,451;₹234,654;₹8,203;3.6%;Yes;Amritsar;Punjab
+CMT00201;DLR0051;ASM006;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹232,163;₹221,704;₹-10,459;-4.5%;Yes;Shimla;Himachal Pradesh
+CMT00202;DLR0051;ASM006;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹85,429;₹78,085;₹-7,344;-8.6%;Yes;Shimla;Himachal Pradesh
+CMT00203;DLR0051;ASM006;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹230,224;₹155,731;₹-74,493;-32.4%;No;Shimla;Himachal Pradesh
+CMT00204;DLR0051;ASM006;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹269,135;₹215,719;₹-53,416;-19.8%;No;Shimla;Himachal Pradesh
+CMT00205;DLR0052;ASM006;North;Kurlon;31-Mar-2025;05-Apr-2025;₹266,274;₹282,549;₹16,275;6.1%;Yes;Chandigarh;Punjab
+CMT00206;DLR0052;ASM006;North;Kurlon;07-Apr-2025;12-Apr-2025;₹155,198;₹172,354;₹17,156;11.1%;No;Chandigarh;Punjab
+CMT00207;DLR0052;ASM006;North;Kurlon;14-Apr-2025;19-Apr-2025;₹99,921;₹69,235;₹-30,686;-30.7%;Yes;Chandigarh;Punjab
+CMT00208;DLR0052;ASM006;North;Kurlon;21-Apr-2025;26-Apr-2025;₹284,259;₹306,414;₹22,155;7.8%;Yes;Chandigarh;Punjab
+CMT00209;DLR0053;ASM006;North;Sleepwell;31-Mar-2025;05-Apr-2025;₹82,310;₹61,674;₹-20,636;-25.1%;Yes;Ludhiana;Punjab
+CMT00210;DLR0053;ASM006;North;Sleepwell;07-Apr-2025;12-Apr-2025;₹143,320;₹172,521;₹29,201;20.4%;Yes;Ludhiana;Punjab
+CMT00211;DLR0053;ASM006;North;Sleepwell;14-Apr-2025;19-Apr-2025;₹164,727;₹143,514;₹-21,213;-12.9%;Yes;Ludhiana;Punjab
+CMT00212;DLR0053;ASM006;North;Sleepwell;21-Apr-2025;26-Apr-2025;₹147,126;₹182,831;₹35,705;24.3%;Yes;Ludhiana;Punjab
+CMT00213;DLR0054;ASM007;South;Kurlon;31-Mar-2025;05-Apr-2025;₹226,251;₹140,565;₹-85,686;-37.9%;No;Belagavi;Karnataka
+CMT00214;DLR0054;ASM007;South;Kurlon;07-Apr-2025;12-Apr-2025;₹112,554;₹144,625;₹32,071;28.5%;Yes;Belagavi;Karnataka
+CMT00215;DLR0054;ASM007;South;Kurlon;14-Apr-2025;19-Apr-2025;₹230,945;₹287,783;₹56,838;24.6%;Yes;Belagavi;Karnataka
+CMT00216;DLR0054;ASM007;South;Kurlon;21-Apr-2025;26-Apr-2025;₹214,005;₹183,318;₹-30,687;-14.3%;Yes;Belagavi;Karnataka
+CMT00217;DLR0055;ASM007;South;Kurlon;31-Mar-2025;05-Apr-2025;₹82,826;₹81,724;₹-1,102;-1.3%;Yes;Belagavi;Karnataka
+CMT00218;DLR0055;ASM007;South;Kurlon;07-Apr-2025;12-Apr-2025;₹172,288;₹112,955;₹-59,333;-34.4%;Yes;Belagavi;Karnataka
+CMT00219;DLR0055;ASM007;South;Kurlon;14-Apr-2025;19-Apr-2025;₹292,922;₹179,015;₹-113,907;-38.9%;Yes;Belagavi;Karnataka
+CMT00220;DLR0055;ASM007;South;Kurlon;21-Apr-2025;26-Apr-2025;₹285,818;₹198,672;₹-87,146;-30.5%;Yes;Belagavi;Karnataka
+CMT00221;DLR0056;ASM007;South;Kurlon;31-Mar-2025;05-Apr-2025;₹179,433;₹197,900;₹18,467;10.3%;Yes;Mangaluru;Karnataka
+CMT00222;DLR0056;ASM007;South;Kurlon;07-Apr-2025;12-Apr-2025;₹49,925;₹46,618;₹-3,307;-6.6%;No;Mangaluru;Karnataka
+CMT00223;DLR0056;ASM007;South;Kurlon;14-Apr-2025;19-Apr-2025;₹116,533;₹125,321;₹8,788;7.5%;Yes;Mangaluru;Karnataka
+CMT00224;DLR0056;ASM007;South;Kurlon;21-Apr-2025;26-Apr-2025;₹194,052;₹164,857;₹-29,195;-15.0%;No;Mangaluru;Karnataka
+CMT00225;DLR0057;ASM007;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹296,194;₹326,618;₹30,424;10.3%;Yes;Hubballi;Karnataka
+CMT00226;DLR0057;ASM007;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹155,960;₹178,713;₹22,753;14.6%;Yes;Hubballi;Karnataka
+CMT00227;DLR0057;ASM007;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹168,547;₹157,939;₹-10,608;-6.3%;Yes;Hubballi;Karnataka
+CMT00228;DLR0057;ASM007;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹87,857;₹65,400;₹-22,457;-25.6%;Yes;Hubballi;Karnataka
+CMT00229;DLR0058;ASM007;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹123,452;₹134,494;₹11,042;8.9%;Yes;Hubballi;Karnataka
+CMT00230;DLR0058;ASM007;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹278,722;₹313,954;₹35,232;12.6%;No;Hubballi;Karnataka
+CMT00231;DLR0058;ASM007;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹270,751;₹249,027;₹-21,724;-8.0%;No;Hubballi;Karnataka
+CMT00232;DLR0058;ASM007;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹246,448;₹170,846;₹-75,602;-30.7%;Yes;Hubballi;Karnataka
+CMT00233;DLR0059;ASM007;South;Kurlon;31-Mar-2025;05-Apr-2025;₹176,322;₹224,699;₹48,377;27.4%;No;Belagavi;Karnataka
+CMT00234;DLR0059;ASM007;South;Kurlon;07-Apr-2025;12-Apr-2025;₹149,636;₹170,407;₹20,771;13.9%;No;Belagavi;Karnataka
+CMT00235;DLR0059;ASM007;South;Kurlon;14-Apr-2025;19-Apr-2025;₹89,048;₹58,403;₹-30,645;-34.4%;Yes;Belagavi;Karnataka
+CMT00236;DLR0059;ASM007;South;Kurlon;21-Apr-2025;26-Apr-2025;₹71,376;₹44,877;₹-26,499;-37.1%;Yes;Belagavi;Karnataka
+CMT00237;DLR0060;ASM008;South;Kurlon;31-Mar-2025;05-Apr-2025;₹139,445;₹83,805;₹-55,640;-39.9%;Yes;Mysuru;Karnataka
+CMT00238;DLR0060;ASM008;South;Kurlon;07-Apr-2025;12-Apr-2025;₹238,335;₹170,551;₹-67,784;-28.4%;Yes;Mysuru;Karnataka
+CMT00239;DLR0060;ASM008;South;Kurlon;14-Apr-2025;19-Apr-2025;₹90,779;₹111,279;₹20,500;22.6%;No;Mysuru;Karnataka
+CMT00240;DLR0060;ASM008;South;Kurlon;21-Apr-2025;26-Apr-2025;₹105,898;₹134,239;₹28,341;26.8%;No;Mysuru;Karnataka
+CMT00241;DLR0061;ASM008;South;Kurlon;31-Mar-2025;05-Apr-2025;₹176,819;₹153,789;₹-23,030;-13.0%;Yes;Mangaluru;Karnataka
+CMT00242;DLR0061;ASM008;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹96,774;₹117,310;₹20,536;21.2%;Yes;Mangaluru;Karnataka
+CMT00243;DLR0061;ASM008;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹276,612;₹234,990;₹-41,622;-15.0%;Yes;Mangaluru;Karnataka
+CMT00244;DLR0061;ASM008;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹294,172;₹181,928;₹-112,244;-38.2%;Yes;Mangaluru;Karnataka
+CMT00245;DLR0062;ASM008;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹186,883;₹186,407;₹-476;-0.3%;Yes;Belagavi;Karnataka
+CMT00246;DLR0062;ASM008;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹185,781;₹170,402;₹-15,379;-8.3%;No;Belagavi;Karnataka
+CMT00247;DLR0062;ASM008;South;Kurlon;14-Apr-2025;19-Apr-2025;₹252,310;₹251,765;₹-545;-0.2%;Yes;Belagavi;Karnataka
+CMT00248;DLR0062;ASM008;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹164,861;₹170,777;₹5,916;3.6%;Yes;Belagavi;Karnataka
+CMT00249;DLR0063;ASM008;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹157,779;₹188,544;₹30,765;19.5%;Yes;Hubballi;Karnataka
+CMT00250;DLR0063;ASM008;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹67,643;₹87,102;₹19,459;28.8%;No;Hubballi;Karnataka
+CMT00251;DLR0063;ASM008;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹164,868;₹213,047;₹48,179;29.2%;Yes;Hubballi;Karnataka
+CMT00252;DLR0063;ASM008;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹286,767;₹189,250;₹-97,517;-34.0%;Yes;Hubballi;Karnataka
+CMT00253;DLR0064;ASM008;South;Kurlon;31-Mar-2025;05-Apr-2025;₹175,579;₹147,121;₹-28,458;-16.2%;Yes;Belagavi;Karnataka
+CMT00254;DLR0064;ASM008;South;Kurlon;07-Apr-2025;12-Apr-2025;₹219,401;₹237,661;₹18,260;8.3%;No;Belagavi;Karnataka
+CMT00255;DLR0064;ASM008;South;Kurlon;14-Apr-2025;19-Apr-2025;₹279,193;₹362,498;₹83,305;29.8%;No;Belagavi;Karnataka
+CMT00256;DLR0064;ASM008;South;Kurlon;21-Apr-2025;26-Apr-2025;₹207,484;₹244,959;₹37,475;18.1%;No;Belagavi;Karnataka
+CMT00257;DLR0065;ASM008;South;Kurlon;31-Mar-2025;05-Apr-2025;₹47,025;₹45,512;₹-1,513;-3.2%;Yes;Belagavi;Karnataka
+CMT00258;DLR0065;ASM008;South;Kurlon;07-Apr-2025;12-Apr-2025;₹182,635;₹201,140;₹18,505;10.1%;Yes;Belagavi;Karnataka
+CMT00259;DLR0065;ASM008;South;Kurlon;14-Apr-2025;19-Apr-2025;₹199,251;₹127,750;₹-71,501;-35.9%;Yes;Belagavi;Karnataka
+CMT00260;DLR0065;ASM008;South;Kurlon;21-Apr-2025;26-Apr-2025;₹85,304;₹52,825;₹-32,479;-38.1%;No;Belagavi;Karnataka
+CMT00261;DLR0066;ASM008;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹204,693;₹191,247;₹-13,446;-6.6%;Yes;Hubballi;Karnataka
+CMT00262;DLR0066;ASM008;South;Kurlon;07-Apr-2025;12-Apr-2025;₹176,956;₹178,555;₹1,599;0.9%;Yes;Hubballi;Karnataka
+CMT00263;DLR0066;ASM008;South;Kurlon;14-Apr-2025;19-Apr-2025;₹87,182;₹67,279;₹-19,903;-22.8%;No;Hubballi;Karnataka
+CMT00264;DLR0066;ASM008;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹148,403;₹169,283;₹20,880;14.1%;Yes;Hubballi;Karnataka
+CMT00265;DLR0067;ASM009;South;Kurlon;31-Mar-2025;05-Apr-2025;₹94,972;₹61,994;₹-32,978;-34.7%;No;Chennai;Tamil Nadu
+CMT00266;DLR0067;ASM009;South;Kurlon;07-Apr-2025;12-Apr-2025;₹277,747;₹318,252;₹40,505;14.6%;Yes;Chennai;Tamil Nadu
+CMT00267;DLR0067;ASM009;South;Kurlon;14-Apr-2025;19-Apr-2025;₹70,143;₹64,683;₹-5,460;-7.8%;No;Chennai;Tamil Nadu
+CMT00268;DLR0067;ASM009;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹47,747;₹35,255;₹-12,492;-26.2%;Yes;Chennai;Tamil Nadu
+CMT00269;DLR0068;ASM009;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹254,709;₹319,701;₹64,992;25.5%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00270;DLR0068;ASM009;South;Kurlon;07-Apr-2025;12-Apr-2025;₹266,420;₹160,416;₹-106,004;-39.8%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00271;DLR0068;ASM009;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹161,859;₹135,209;₹-26,650;-16.5%;No;Tiruchirappalli;Tamil Nadu
+CMT00272;DLR0068;ASM009;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹113,315;₹77,647;₹-35,668;-31.5%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00273;DLR0069;ASM009;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹52,341;₹47,661;₹-4,680;-8.9%;No;Coimbatore;Tamil Nadu
+CMT00274;DLR0069;ASM009;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹183,198;₹164,188;₹-19,010;-10.4%;No;Coimbatore;Tamil Nadu
+CMT00275;DLR0069;ASM009;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹131,632;₹126,494;₹-5,138;-3.9%;Yes;Coimbatore;Tamil Nadu
+CMT00276;DLR0069;ASM009;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹125,076;₹104,872;₹-20,204;-16.2%;No;Coimbatore;Tamil Nadu
+CMT00277;DLR0070;ASM009;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹128,626;₹162,666;₹34,040;26.5%;Yes;Salem;Tamil Nadu
+CMT00278;DLR0070;ASM009;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹194,062;₹162,458;₹-31,604;-16.3%;Yes;Salem;Tamil Nadu
+CMT00279;DLR0070;ASM009;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹119,602;₹99,829;₹-19,773;-16.5%;Yes;Salem;Tamil Nadu
+CMT00280;DLR0070;ASM009;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹202,165;₹238,593;₹36,428;18.0%;Yes;Salem;Tamil Nadu
+CMT00281;DLR0071;ASM009;South;Kurlon;31-Mar-2025;05-Apr-2025;₹86,130;₹106,015;₹19,885;23.1%;Yes;Madurai;Tamil Nadu
+CMT00282;DLR0071;ASM009;South;Kurlon;07-Apr-2025;12-Apr-2025;₹203,060;₹163,237;₹-39,823;-19.6%;Yes;Madurai;Tamil Nadu
+CMT00283;DLR0071;ASM009;South;Kurlon;14-Apr-2025;19-Apr-2025;₹156,736;₹113,568;₹-43,168;-27.5%;Yes;Madurai;Tamil Nadu
+CMT00284;DLR0071;ASM009;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹67,363;₹65,889;₹-1,474;-2.2%;Yes;Madurai;Tamil Nadu
+CMT00285;DLR0072;ASM009;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹241,109;₹261,087;₹19,978;8.3%;Yes;Coimbatore;Tamil Nadu
+CMT00286;DLR0072;ASM009;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹247,940;₹316,706;₹68,766;27.7%;No;Coimbatore;Tamil Nadu
+CMT00287;DLR0072;ASM009;South;Kurlon;14-Apr-2025;19-Apr-2025;₹185,081;₹146,079;₹-39,002;-21.1%;Yes;Coimbatore;Tamil Nadu
+CMT00288;DLR0072;ASM009;South;Kurlon;21-Apr-2025;26-Apr-2025;₹218,776;₹277,430;₹58,654;26.8%;Yes;Coimbatore;Tamil Nadu
+CMT00289;DLR0073;ASM009;South;Kurlon;31-Mar-2025;05-Apr-2025;₹78,335;₹52,815;₹-25,520;-32.6%;Yes;Chennai;Tamil Nadu
+CMT00290;DLR0073;ASM009;South;Kurlon;07-Apr-2025;12-Apr-2025;₹108,364;₹115,264;₹6,900;6.4%;Yes;Chennai;Tamil Nadu
+CMT00291;DLR0073;ASM009;South;Kurlon;14-Apr-2025;19-Apr-2025;₹198,537;₹240,006;₹41,469;20.9%;No;Chennai;Tamil Nadu
+CMT00292;DLR0073;ASM009;South;Kurlon;21-Apr-2025;26-Apr-2025;₹277,044;₹221,794;₹-55,250;-19.9%;Yes;Chennai;Tamil Nadu
+CMT00293;DLR0074;ASM009;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹245,550;₹298,385;₹52,835;21.5%;No;Chennai;Tamil Nadu
+CMT00294;DLR0074;ASM009;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹237,173;₹289,506;₹52,333;22.1%;Yes;Chennai;Tamil Nadu
+CMT00295;DLR0074;ASM009;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹107,216;₹137,028;₹29,812;27.8%;Yes;Chennai;Tamil Nadu
+CMT00296;DLR0074;ASM009;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹185,729;₹227,719;₹41,990;22.6%;No;Chennai;Tamil Nadu
+CMT00297;DLR0075;ASM010;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹216,164;₹262,403;₹46,239;21.4%;Yes;Madurai;Tamil Nadu
+CMT00298;DLR0075;ASM010;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹187,754;₹179,778;₹-7,976;-4.2%;No;Madurai;Tamil Nadu
+CMT00299;DLR0075;ASM010;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹275,502;₹326,511;₹51,009;18.5%;Yes;Madurai;Tamil Nadu
+CMT00300;DLR0075;ASM010;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹179,696;₹147,398;₹-32,298;-18.0%;Yes;Madurai;Tamil Nadu
+CMT00301;DLR0076;ASM010;South;Kurlon;31-Mar-2025;05-Apr-2025;₹202,685;₹132,305;₹-70,380;-34.7%;Yes;Madurai;Tamil Nadu
+CMT00302;DLR0076;ASM010;South;Kurlon;07-Apr-2025;12-Apr-2025;₹54,313;₹47,616;₹-6,697;-12.3%;Yes;Madurai;Tamil Nadu
+CMT00303;DLR0076;ASM010;South;Kurlon;14-Apr-2025;19-Apr-2025;₹159,991;₹167,794;₹7,803;4.9%;Yes;Madurai;Tamil Nadu
+CMT00304;DLR0076;ASM010;South;Kurlon;21-Apr-2025;26-Apr-2025;₹115,942;₹146,635;₹30,693;26.5%;No;Madurai;Tamil Nadu
+CMT00305;DLR0077;ASM010;South;Kurlon;31-Mar-2025;05-Apr-2025;₹157,335;₹163,214;₹5,879;3.7%;No;Coimbatore;Tamil Nadu
+CMT00306;DLR0077;ASM010;South;Kurlon;07-Apr-2025;12-Apr-2025;₹191,798;₹175,497;₹-16,301;-8.5%;No;Coimbatore;Tamil Nadu
+CMT00307;DLR0077;ASM010;South;Kurlon;14-Apr-2025;19-Apr-2025;₹274,033;₹225,233;₹-48,800;-17.8%;Yes;Coimbatore;Tamil Nadu
+CMT00308;DLR0077;ASM010;South;Kurlon;21-Apr-2025;26-Apr-2025;₹163,917;₹104,360;₹-59,557;-36.3%;Yes;Coimbatore;Tamil Nadu
+CMT00309;DLR0078;ASM010;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹113,069;₹113,350;₹281;0.2%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00310;DLR0078;ASM010;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹153,026;₹171,140;₹18,114;11.8%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00311;DLR0078;ASM010;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹217,153;₹232,135;₹14,982;6.9%;No;Tiruchirappalli;Tamil Nadu
+CMT00312;DLR0078;ASM010;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹78,592;₹98,115;₹19,523;24.8%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00313;DLR0079;ASM010;South;Kurlon;31-Mar-2025;05-Apr-2025;₹297,471;₹229,883;₹-67,588;-22.7%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00314;DLR0079;ASM010;South;Kurlon;07-Apr-2025;12-Apr-2025;₹183,283;₹111,841;₹-71,442;-39.0%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00315;DLR0079;ASM010;South;Kurlon;14-Apr-2025;19-Apr-2025;₹40,719;₹32,775;₹-7,944;-19.5%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00316;DLR0079;ASM010;South;Kurlon;21-Apr-2025;26-Apr-2025;₹204,696;₹207,239;₹2,543;1.2%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00317;DLR0080;ASM010;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹130,324;₹84,422;₹-45,902;-35.2%;No;Madurai;Tamil Nadu
+CMT00318;DLR0080;ASM010;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹259,677;₹237,069;₹-22,608;-8.7%;Yes;Madurai;Tamil Nadu
+CMT00319;DLR0080;ASM010;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹246,141;₹247,601;₹1,460;0.6%;Yes;Madurai;Tamil Nadu
+CMT00320;DLR0080;ASM010;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹275,912;₹300,211;₹24,299;8.8%;No;Madurai;Tamil Nadu
+CMT00321;DLR0081;ASM010;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹76,585;₹86,525;₹9,940;13.0%;Yes;Chennai;Tamil Nadu
+CMT00322;DLR0081;ASM010;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹215,172;₹275,058;₹59,886;27.8%;No;Chennai;Tamil Nadu
+CMT00323;DLR0081;ASM010;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹81,690;₹75,868;₹-5,822;-7.1%;Yes;Chennai;Tamil Nadu
+CMT00324;DLR0081;ASM010;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹292,680;₹245,734;₹-46,946;-16.0%;Yes;Chennai;Tamil Nadu
+CMT00325;DLR0082;ASM010;South;Kurlon;31-Mar-2025;05-Apr-2025;₹70,883;₹49,525;₹-21,358;-30.1%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00326;DLR0082;ASM010;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹299,581;₹218,458;₹-81,123;-27.1%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00327;DLR0082;ASM010;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹263,513;₹204,069;₹-59,444;-22.6%;No;Tiruchirappalli;Tamil Nadu
+CMT00328;DLR0082;ASM010;South;Kurlon;21-Apr-2025;26-Apr-2025;₹244,584;₹205,203;₹-39,381;-16.1%;No;Tiruchirappalli;Tamil Nadu
+CMT00329;DLR0083;ASM011;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹70,182;₹60,159;₹-10,023;-14.3%;No;Coimbatore;Tamil Nadu
+CMT00330;DLR0083;ASM011;South;Kurlon;07-Apr-2025;12-Apr-2025;₹119,936;₹87,210;₹-32,726;-27.3%;Yes;Coimbatore;Tamil Nadu
+CMT00331;DLR0083;ASM011;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹45,169;₹27,319;₹-17,850;-39.5%;Yes;Coimbatore;Tamil Nadu
+CMT00332;DLR0083;ASM011;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹280,352;₹264,588;₹-15,764;-5.6%;Yes;Coimbatore;Tamil Nadu
+CMT00333;DLR0084;ASM011;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹211,275;₹216,350;₹5,075;2.4%;Yes;Chennai;Tamil Nadu
+CMT00334;DLR0084;ASM011;South;Kurlon;07-Apr-2025;12-Apr-2025;₹93,001;₹114,513;₹21,512;23.1%;Yes;Chennai;Tamil Nadu
+CMT00335;DLR0084;ASM011;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹255,260;₹315,795;₹60,535;23.7%;No;Chennai;Tamil Nadu
+CMT00336;DLR0084;ASM011;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹146,341;₹122,467;₹-23,874;-16.3%;Yes;Chennai;Tamil Nadu
+CMT00337;DLR0085;ASM011;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹194,221;₹186,628;₹-7,593;-3.9%;Yes;Salem;Tamil Nadu
+CMT00338;DLR0085;ASM011;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹231,961;₹291,191;₹59,230;25.5%;Yes;Salem;Tamil Nadu
+CMT00339;DLR0085;ASM011;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹201,620;₹246,584;₹44,964;22.3%;No;Salem;Tamil Nadu
+CMT00340;DLR0085;ASM011;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹265,211;₹241,518;₹-23,693;-8.9%;No;Salem;Tamil Nadu
+CMT00341;DLR0086;ASM011;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹250,423;₹227,592;₹-22,831;-9.1%;No;Chennai;Tamil Nadu
+CMT00342;DLR0086;ASM011;South;Kurlon;07-Apr-2025;12-Apr-2025;₹170,635;₹198,088;₹27,453;16.1%;Yes;Chennai;Tamil Nadu
+CMT00343;DLR0086;ASM011;South;Kurlon;14-Apr-2025;19-Apr-2025;₹46,525;₹44,157;₹-2,368;-5.1%;Yes;Chennai;Tamil Nadu
+CMT00344;DLR0086;ASM011;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹257,989;₹204,997;₹-52,992;-20.5%;Yes;Chennai;Tamil Nadu
+CMT00345;DLR0087;ASM011;South;Kurlon;31-Mar-2025;05-Apr-2025;₹268,557;₹244,815;₹-23,742;-8.8%;Yes;Salem;Tamil Nadu
+CMT00346;DLR0087;ASM011;South;Kurlon;07-Apr-2025;12-Apr-2025;₹245,503;₹195,038;₹-50,465;-20.6%;No;Salem;Tamil Nadu
+CMT00347;DLR0087;ASM011;South;Kurlon;14-Apr-2025;19-Apr-2025;₹60,799;₹67,529;₹6,730;11.1%;No;Salem;Tamil Nadu
+CMT00348;DLR0087;ASM011;South;Kurlon;21-Apr-2025;26-Apr-2025;₹167,978;₹217,411;₹49,433;29.4%;Yes;Salem;Tamil Nadu
+CMT00349;DLR0088;ASM011;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹91,635;₹79,838;₹-11,797;-12.9%;Yes;Chennai;Tamil Nadu
+CMT00350;DLR0088;ASM011;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹61,613;₹65,446;₹3,833;6.2%;No;Chennai;Tamil Nadu
+CMT00351;DLR0088;ASM011;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹256,511;₹306,099;₹49,588;19.3%;Yes;Chennai;Tamil Nadu
+CMT00352;DLR0088;ASM011;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹102,485;₹97,628;₹-4,857;-4.7%;No;Chennai;Tamil Nadu
+CMT00353;DLR0089;ASM011;South;Kurlon;31-Mar-2025;05-Apr-2025;₹160,175;₹145,064;₹-15,111;-9.4%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00354;DLR0089;ASM011;South;Kurlon;07-Apr-2025;12-Apr-2025;₹277,645;₹236,123;₹-41,522;-15.0%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00355;DLR0089;ASM011;South;Kurlon;14-Apr-2025;19-Apr-2025;₹225,564;₹212,674;₹-12,890;-5.7%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00356;DLR0089;ASM011;South;Kurlon;21-Apr-2025;26-Apr-2025;₹258,221;₹156,055;₹-102,166;-39.6%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00357;DLR0090;ASM011;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹106,837;₹136,811;₹29,974;28.1%;No;Tiruchirappalli;Tamil Nadu
+CMT00358;DLR0090;ASM011;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹154,590;₹139,186;₹-15,404;-10.0%;No;Tiruchirappalli;Tamil Nadu
+CMT00359;DLR0090;ASM011;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹79,122;₹63,560;₹-15,562;-19.7%;No;Tiruchirappalli;Tamil Nadu
+CMT00360;DLR0090;ASM011;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹229,905;₹218,324;₹-11,581;-5.0%;Yes;Tiruchirappalli;Tamil Nadu
+CMT00361;DLR0091;ASM011;South;Kurlon;31-Mar-2025;05-Apr-2025;₹111,841;₹80,440;₹-31,401;-28.1%;Yes;Chennai;Tamil Nadu
+CMT00362;DLR0091;ASM011;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹204,565;₹131,834;₹-72,731;-35.6%;No;Chennai;Tamil Nadu
+CMT00363;DLR0091;ASM011;South;Kurlon;14-Apr-2025;19-Apr-2025;₹232,417;₹237,775;₹5,358;2.3%;Yes;Chennai;Tamil Nadu
+CMT00364;DLR0091;ASM011;South;Kurlon;21-Apr-2025;26-Apr-2025;₹149,645;₹111,495;₹-38,150;-25.5%;No;Chennai;Tamil Nadu
+CMT00365;DLR0092;ASM011;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹189,934;₹136,831;₹-53,103;-28.0%;No;Coimbatore;Tamil Nadu
+CMT00366;DLR0092;ASM011;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹82,213;₹57,174;₹-25,039;-30.5%;No;Coimbatore;Tamil Nadu
+CMT00367;DLR0092;ASM011;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹97,357;₹97,685;₹328;0.3%;No;Coimbatore;Tamil Nadu
+CMT00368;DLR0092;ASM011;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹258,758;₹300,341;₹41,583;16.1%;Yes;Coimbatore;Tamil Nadu
+CMT00369;DLR0093;ASM012;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹72,157;₹59,156;₹-13,001;-18.0%;Yes;Vijayawada;Andhra Pradesh
+CMT00370;DLR0093;ASM012;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹43,748;₹40,367;₹-3,381;-7.7%;Yes;Vijayawada;Andhra Pradesh
+CMT00371;DLR0093;ASM012;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹95,475;₹114,838;₹19,363;20.3%;Yes;Vijayawada;Andhra Pradesh
+CMT00372;DLR0093;ASM012;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹213,491;₹232,113;₹18,622;8.7%;Yes;Vijayawada;Andhra Pradesh
+CMT00373;DLR0094;ASM012;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹228,317;₹180,638;₹-47,679;-20.9%;No;Visakhapatnam;Andhra Pradesh
+CMT00374;DLR0094;ASM012;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹107,781;₹134,305;₹26,524;24.6%;Yes;Visakhapatnam;Andhra Pradesh
+CMT00375;DLR0094;ASM012;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹150,076;₹137,674;₹-12,402;-8.3%;Yes;Visakhapatnam;Andhra Pradesh
+CMT00376;DLR0094;ASM012;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹58,630;₹50,091;₹-8,539;-14.6%;No;Visakhapatnam;Andhra Pradesh
+CMT00377;DLR0095;ASM012;South;Kurlon;31-Mar-2025;05-Apr-2025;₹109,708;₹74,307;₹-35,401;-32.3%;Yes;Vijayawada;Andhra Pradesh
+CMT00378;DLR0095;ASM012;South;Kurlon;07-Apr-2025;12-Apr-2025;₹210,368;₹228,672;₹18,304;8.7%;Yes;Vijayawada;Andhra Pradesh
+CMT00379;DLR0095;ASM012;South;Kurlon;14-Apr-2025;19-Apr-2025;₹41,852;₹33,803;₹-8,049;-19.2%;Yes;Vijayawada;Andhra Pradesh
+CMT00380;DLR0095;ASM012;South;Kurlon;21-Apr-2025;26-Apr-2025;₹183,669;₹185,940;₹2,271;1.2%;Yes;Vijayawada;Andhra Pradesh
+CMT00381;DLR0096;ASM012;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹191,186;₹126,022;₹-65,164;-34.1%;Yes;Warangal;Telangana
+CMT00382;DLR0096;ASM012;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹145,347;₹156,965;₹11,618;8.0%;No;Warangal;Telangana
+CMT00383;DLR0096;ASM012;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹121,295;₹104,241;₹-17,054;-14.1%;No;Warangal;Telangana
+CMT00384;DLR0096;ASM012;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹145,033;₹136,923;₹-8,110;-5.6%;No;Warangal;Telangana
+CMT00385;DLR0097;ASM012;South;Kurlon;31-Mar-2025;05-Apr-2025;₹288,017;₹263,559;₹-24,458;-8.5%;Yes;Secunderabad;Telangana
+CMT00386;DLR0097;ASM012;South;Kurlon;07-Apr-2025;12-Apr-2025;₹284,374;₹244,763;₹-39,611;-13.9%;Yes;Secunderabad;Telangana
+CMT00387;DLR0097;ASM012;South;Kurlon;14-Apr-2025;19-Apr-2025;₹228,632;₹206,481;₹-22,151;-9.7%;Yes;Secunderabad;Telangana
+CMT00388;DLR0097;ASM012;South;Kurlon;21-Apr-2025;26-Apr-2025;₹265,791;₹206,305;₹-59,486;-22.4%;Yes;Secunderabad;Telangana
+CMT00389;DLR0098;ASM012;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹52,286;₹51,945;₹-341;-0.7%;Yes;Visakhapatnam;Andhra Pradesh
+CMT00390;DLR0098;ASM012;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹42,207;₹40,100;₹-2,107;-5.0%;No;Visakhapatnam;Andhra Pradesh
+CMT00391;DLR0098;ASM012;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹283,354;₹237,851;₹-45,503;-16.1%;No;Visakhapatnam;Andhra Pradesh
+CMT00392;DLR0098;ASM012;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹76,615;₹77,402;₹787;1.0%;Yes;Visakhapatnam;Andhra Pradesh
+CMT00393;DLR0099;ASM013;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹126,384;₹153,723;₹27,339;21.6%;Yes;Vijayawada;Andhra Pradesh
+CMT00394;DLR0099;ASM013;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹58,509;₹55,215;₹-3,294;-5.6%;Yes;Vijayawada;Andhra Pradesh
+CMT00395;DLR0099;ASM013;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹115,371;₹115,516;₹145;0.1%;No;Vijayawada;Andhra Pradesh
+CMT00396;DLR0099;ASM013;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹176,159;₹166,747;₹-9,412;-5.3%;Yes;Vijayawada;Andhra Pradesh
+CMT00397;DLR0100;ASM013;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹195,526;₹193,730;₹-1,796;-0.9%;Yes;Vijayawada;Andhra Pradesh
+CMT00398;DLR0100;ASM013;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹77,641;₹72,020;₹-5,621;-7.2%;Yes;Vijayawada;Andhra Pradesh
+CMT00399;DLR0100;ASM013;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹234,091;₹185,660;₹-48,431;-20.7%;Yes;Vijayawada;Andhra Pradesh
+CMT00400;DLR0100;ASM013;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹41,296;₹37,240;₹-4,056;-9.8%;No;Vijayawada;Andhra Pradesh
+CMT00401;DLR0101;ASM013;South;Kurlon;31-Mar-2025;05-Apr-2025;₹223,456;₹220,731;₹-2,725;-1.2%;No;Secunderabad;Telangana
+CMT00402;DLR0101;ASM013;South;Kurlon;07-Apr-2025;12-Apr-2025;₹50,641;₹45,065;₹-5,576;-11.0%;No;Secunderabad;Telangana
+CMT00403;DLR0101;ASM013;South;Kurlon;14-Apr-2025;19-Apr-2025;₹84,608;₹85,998;₹1,390;1.6%;No;Secunderabad;Telangana
+CMT00404;DLR0101;ASM013;South;Kurlon;21-Apr-2025;26-Apr-2025;₹162,529;₹186,671;₹24,142;14.9%;Yes;Secunderabad;Telangana
+CMT00405;DLR0102;ASM013;South;Kurlon;31-Mar-2025;05-Apr-2025;₹209,175;₹202,550;₹-6,625;-3.2%;Yes;Secunderabad;Telangana
+CMT00406;DLR0102;ASM013;South;Kurlon;07-Apr-2025;12-Apr-2025;₹56,175;₹48,643;₹-7,532;-13.4%;Yes;Secunderabad;Telangana
+CMT00407;DLR0102;ASM013;South;Kurlon;14-Apr-2025;19-Apr-2025;₹120,029;₹106,876;₹-13,153;-11.0%;Yes;Secunderabad;Telangana
+CMT00408;DLR0102;ASM013;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹193,133;₹120,939;₹-72,194;-37.4%;Yes;Secunderabad;Telangana
+CMT00409;DLR0103;ASM013;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹107,356;₹82,988;₹-24,368;-22.7%;Yes;Secunderabad;Telangana
+CMT00410;DLR0103;ASM013;South;Sleepwell;07-Apr-2025;12-Apr-2025;₹182,602;₹198,562;₹15,960;8.7%;Yes;Secunderabad;Telangana
+CMT00411;DLR0103;ASM013;South;Sleepwell;14-Apr-2025;19-Apr-2025;₹255,167;₹156,640;₹-98,527;-38.6%;Yes;Secunderabad;Telangana
+CMT00412;DLR0103;ASM013;South;Kurlon;21-Apr-2025;26-Apr-2025;₹281,639;₹191,071;₹-90,568;-32.2%;No;Secunderabad;Telangana
+CMT00413;DLR0104;ASM013;South;Kurlon;31-Mar-2025;05-Apr-2025;₹45,623;₹40,163;₹-5,460;-12.0%;Yes;Secunderabad;Telangana
+CMT00414;DLR0104;ASM013;South;Kurlon;07-Apr-2025;12-Apr-2025;₹171,535;₹166,773;₹-4,762;-2.8%;Yes;Secunderabad;Telangana
+CMT00415;DLR0104;ASM013;South;Kurlon;14-Apr-2025;19-Apr-2025;₹177,119;₹168,034;₹-9,085;-5.1%;Yes;Secunderabad;Telangana
+CMT00416;DLR0104;ASM013;South;Kurlon;21-Apr-2025;26-Apr-2025;₹74,977;₹81,542;₹6,565;8.8%;Yes;Secunderabad;Telangana
+CMT00417;DLR0105;ASM013;South;Sleepwell;31-Mar-2025;05-Apr-2025;₹80,233;₹80,125;₹-108;-0.1%;Yes;Secunderabad;Telangana
+CMT00418;DLR0105;ASM013;South;Kurlon;07-Apr-2025;12-Apr-2025;₹59,613;₹47,305;₹-12,308;-20.6%;No;Secunderabad;Telangana
+CMT00419;DLR0105;ASM013;South;Kurlon;14-Apr-2025;19-Apr-2025;₹159,920;₹200,776;₹40,856;25.5%;Yes;Secunderabad;Telangana
+CMT00420;DLR0105;ASM013;South;Sleepwell;21-Apr-2025;26-Apr-2025;₹225,469;₹285,802;₹60,333;26.8%;Yes;Secunderabad;Telangana
+CMT00421;DLR0106;ASM014;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹59,099;₹74,241;₹15,142;25.6%;No;Nashik;Maharashtra
+CMT00422;DLR0106;ASM014;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹171,510;₹157,685;₹-13,825;-8.1%;No;Nashik;Maharashtra
+CMT00423;DLR0106;ASM014;West;Kurlon;14-Apr-2025;19-Apr-2025;₹103,317;₹85,724;₹-17,593;-17.0%;Yes;Nashik;Maharashtra
+CMT00424;DLR0106;ASM014;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹279,564;₹288,605;₹9,041;3.2%;No;Nashik;Maharashtra
+CMT00425;DLR0107;ASM014;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹298,738;₹221,763;₹-76,975;-25.8%;No;Nagpur;Maharashtra
+CMT00426;DLR0107;ASM014;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹226,659;₹263,815;₹37,156;16.4%;Yes;Nagpur;Maharashtra
+CMT00427;DLR0107;ASM014;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹226,277;₹275,980;₹49,703;22.0%;No;Nagpur;Maharashtra
+CMT00428;DLR0107;ASM014;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹154,652;₹164,705;₹10,053;6.5%;Yes;Nagpur;Maharashtra
+CMT00429;DLR0108;ASM014;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹161,628;₹170,893;₹9,265;5.7%;Yes;Nashik;Maharashtra
+CMT00430;DLR0108;ASM014;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹125,726;₹158,563;₹32,837;26.1%;Yes;Nashik;Maharashtra
+CMT00431;DLR0108;ASM014;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹276,967;₹175,081;₹-101,886;-36.8%;Yes;Nashik;Maharashtra
+CMT00432;DLR0108;ASM014;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹197,287;₹203,266;₹5,979;3.0%;No;Nashik;Maharashtra
+CMT00433;DLR0109;ASM014;West;Kurlon;31-Mar-2025;05-Apr-2025;₹69,056;₹78,892;₹9,836;14.2%;No;Nagpur;Maharashtra
+CMT00434;DLR0109;ASM014;West;Kurlon;07-Apr-2025;12-Apr-2025;₹153,289;₹105,805;₹-47,484;-31.0%;Yes;Nagpur;Maharashtra
+CMT00435;DLR0109;ASM014;West;Kurlon;14-Apr-2025;19-Apr-2025;₹284,913;₹291,161;₹6,248;2.2%;No;Nagpur;Maharashtra
+CMT00436;DLR0109;ASM014;West;Kurlon;21-Apr-2025;26-Apr-2025;₹163,345;₹146,133;₹-17,212;-10.5%;Yes;Nagpur;Maharashtra
+CMT00437;DLR0110;ASM014;West;Kurlon;31-Mar-2025;05-Apr-2025;₹195,165;₹143,865;₹-51,300;-26.3%;No;Mumbai;Maharashtra
+CMT00438;DLR0110;ASM014;West;Kurlon;07-Apr-2025;12-Apr-2025;₹285,329;₹278,388;₹-6,941;-2.4%;Yes;Mumbai;Maharashtra
+CMT00439;DLR0110;ASM014;West;Kurlon;14-Apr-2025;19-Apr-2025;₹153,145;₹148,190;₹-4,955;-3.2%;Yes;Mumbai;Maharashtra
+CMT00440;DLR0110;ASM014;West;Kurlon;21-Apr-2025;26-Apr-2025;₹259,286;₹176,793;₹-82,493;-31.8%;No;Mumbai;Maharashtra
+CMT00441;DLR0111;ASM014;West;Kurlon;31-Mar-2025;05-Apr-2025;₹159,950;₹117,382;₹-42,568;-26.6%;No;Nashik;Maharashtra
+CMT00442;DLR0111;ASM014;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹230,548;₹273,642;₹43,094;18.7%;Yes;Nashik;Maharashtra
+CMT00443;DLR0111;ASM014;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹253,032;₹307,284;₹54,252;21.4%;No;Nashik;Maharashtra
+CMT00444;DLR0111;ASM014;West;Kurlon;21-Apr-2025;26-Apr-2025;₹299,011;₹374,177;₹75,166;25.1%;Yes;Nashik;Maharashtra
+CMT00445;DLR0112;ASM014;West;Kurlon;31-Mar-2025;05-Apr-2025;₹199,047;₹225,182;₹26,135;13.1%;No;Mumbai;Maharashtra
+CMT00446;DLR0112;ASM014;West;Kurlon;07-Apr-2025;12-Apr-2025;₹246,209;₹319,521;₹73,312;29.8%;Yes;Mumbai;Maharashtra
+CMT00447;DLR0112;ASM014;West;Kurlon;14-Apr-2025;19-Apr-2025;₹264,411;₹291,964;₹27,553;10.4%;No;Mumbai;Maharashtra
+CMT00448;DLR0112;ASM014;West;Kurlon;21-Apr-2025;26-Apr-2025;₹266,459;₹183,602;₹-82,857;-31.1%;Yes;Mumbai;Maharashtra
+CMT00449;DLR0113;ASM014;West;Kurlon;31-Mar-2025;05-Apr-2025;₹89,249;₹87,287;₹-1,962;-2.2%;No;Mumbai;Maharashtra
+CMT00450;DLR0113;ASM014;West;Kurlon;07-Apr-2025;12-Apr-2025;₹159,064;₹113,125;₹-45,939;-28.9%;Yes;Mumbai;Maharashtra
+CMT00451;DLR0113;ASM014;West;Kurlon;14-Apr-2025;19-Apr-2025;₹72,558;₹82,940;₹10,382;14.3%;Yes;Mumbai;Maharashtra
+CMT00452;DLR0113;ASM014;West;Kurlon;21-Apr-2025;26-Apr-2025;₹206,970;₹135,081;₹-71,889;-34.7%;Yes;Mumbai;Maharashtra
+CMT00453;DLR0114;ASM014;West;Kurlon;31-Mar-2025;05-Apr-2025;₹206,176;₹163,252;₹-42,924;-20.8%;Yes;Nashik;Maharashtra
+CMT00454;DLR0114;ASM014;West;Kurlon;07-Apr-2025;12-Apr-2025;₹231,629;₹268,123;₹36,494;15.8%;Yes;Nashik;Maharashtra
+CMT00455;DLR0114;ASM014;West;Kurlon;14-Apr-2025;19-Apr-2025;₹256,599;₹208,697;₹-47,902;-18.7%;No;Nashik;Maharashtra
+CMT00456;DLR0114;ASM014;West;Kurlon;21-Apr-2025;26-Apr-2025;₹110,952;₹98,963;₹-11,989;-10.8%;Yes;Nashik;Maharashtra
+CMT00457;DLR0115;ASM015;West;Kurlon;31-Mar-2025;05-Apr-2025;₹79,453;₹49,654;₹-29,799;-37.5%;Yes;Aurangabad;Maharashtra
+CMT00458;DLR0115;ASM015;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹151,417;₹134,098;₹-17,319;-11.4%;No;Aurangabad;Maharashtra
+CMT00459;DLR0115;ASM015;West;Kurlon;14-Apr-2025;19-Apr-2025;₹95,610;₹123,316;₹27,706;29.0%;Yes;Aurangabad;Maharashtra
+CMT00460;DLR0115;ASM015;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹176,819;₹125,357;₹-51,462;-29.1%;No;Aurangabad;Maharashtra
+CMT00461;DLR0116;ASM015;West;Kurlon;31-Mar-2025;05-Apr-2025;₹74,465;₹64,656;₹-9,809;-13.2%;Yes;Nagpur;Maharashtra
+CMT00462;DLR0116;ASM015;West;Kurlon;07-Apr-2025;12-Apr-2025;₹103,067;₹110,438;₹7,371;7.2%;Yes;Nagpur;Maharashtra
+CMT00463;DLR0116;ASM015;West;Kurlon;14-Apr-2025;19-Apr-2025;₹290,192;₹230,284;₹-59,908;-20.6%;Yes;Nagpur;Maharashtra
+CMT00464;DLR0116;ASM015;West;Kurlon;21-Apr-2025;26-Apr-2025;₹54,065;₹56,781;₹2,716;5.0%;Yes;Nagpur;Maharashtra
+CMT00465;DLR0117;ASM015;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹122,147;₹154,037;₹31,890;26.1%;No;Pune;Maharashtra
+CMT00466;DLR0117;ASM015;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹238,368;₹230,963;₹-7,405;-3.1%;Yes;Pune;Maharashtra
+CMT00467;DLR0117;ASM015;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹57,182;₹61,230;₹4,048;7.1%;Yes;Pune;Maharashtra
+CMT00468;DLR0117;ASM015;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹56,066;₹39,178;₹-16,888;-30.1%;Yes;Pune;Maharashtra
+CMT00469;DLR0118;ASM015;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹178,731;₹144,462;₹-34,269;-19.2%;Yes;Nagpur;Maharashtra
+CMT00470;DLR0118;ASM015;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹52,915;₹49,819;₹-3,096;-5.9%;Yes;Nagpur;Maharashtra
+CMT00471;DLR0118;ASM015;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹43,796;₹49,576;₹5,780;13.2%;No;Nagpur;Maharashtra
+CMT00472;DLR0118;ASM015;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹197,351;₹147,746;₹-49,605;-25.1%;Yes;Nagpur;Maharashtra
+CMT00473;DLR0119;ASM015;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹286,850;₹209,075;₹-77,775;-27.1%;No;Nashik;Maharashtra
+CMT00474;DLR0119;ASM015;West;Kurlon;07-Apr-2025;12-Apr-2025;₹207,680;₹261,299;₹53,619;25.8%;Yes;Nashik;Maharashtra
+CMT00475;DLR0119;ASM015;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹76,625;₹60,188;₹-16,437;-21.5%;Yes;Nashik;Maharashtra
+CMT00476;DLR0119;ASM015;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹283,236;₹326,122;₹42,886;15.1%;Yes;Nashik;Maharashtra
+CMT00477;DLR0120;ASM015;West;Kurlon;31-Mar-2025;05-Apr-2025;₹277,842;₹287,237;₹9,395;3.4%;Yes;Mumbai;Maharashtra
+CMT00478;DLR0120;ASM015;West;Kurlon;07-Apr-2025;12-Apr-2025;₹166,934;₹111,400;₹-55,534;-33.3%;No;Mumbai;Maharashtra
+CMT00479;DLR0120;ASM015;West;Kurlon;14-Apr-2025;19-Apr-2025;₹85,584;₹65,465;₹-20,119;-23.5%;Yes;Mumbai;Maharashtra
+CMT00480;DLR0120;ASM015;West;Kurlon;21-Apr-2025;26-Apr-2025;₹224,183;₹242,705;₹18,522;8.3%;Yes;Mumbai;Maharashtra
+CMT00481;DLR0121;ASM015;West;Kurlon;31-Mar-2025;05-Apr-2025;₹238,309;₹288,090;₹49,781;20.9%;Yes;Nagpur;Maharashtra
+CMT00482;DLR0121;ASM015;West;Kurlon;07-Apr-2025;12-Apr-2025;₹205,045;₹215,327;₹10,282;5.0%;Yes;Nagpur;Maharashtra
+CMT00483;DLR0121;ASM015;West;Kurlon;14-Apr-2025;19-Apr-2025;₹154,338;₹130,912;₹-23,426;-15.2%;Yes;Nagpur;Maharashtra
+CMT00484;DLR0121;ASM015;West;Kurlon;21-Apr-2025;26-Apr-2025;₹155,562;₹136,659;₹-18,903;-12.2%;Yes;Nagpur;Maharashtra
+CMT00485;DLR0122;ASM015;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹73,364;₹66,810;₹-6,554;-8.9%;Yes;Aurangabad;Maharashtra
+CMT00486;DLR0122;ASM015;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹288,253;₹218,400;₹-69,853;-24.2%;Yes;Aurangabad;Maharashtra
+CMT00487;DLR0122;ASM015;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹121,260;₹120,070;₹-1,190;-1.0%;Yes;Aurangabad;Maharashtra
+CMT00488;DLR0122;ASM015;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹115,523;₹107,171;₹-8,352;-7.2%;Yes;Aurangabad;Maharashtra
+CMT00489;DLR0123;ASM015;West;Kurlon;31-Mar-2025;05-Apr-2025;₹87,113;₹107,706;₹20,593;23.6%;Yes;Mumbai;Maharashtra
+CMT00490;DLR0123;ASM015;West;Kurlon;07-Apr-2025;12-Apr-2025;₹152,195;₹102,583;₹-49,612;-32.6%;No;Mumbai;Maharashtra
+CMT00491;DLR0123;ASM015;West;Kurlon;14-Apr-2025;19-Apr-2025;₹104,766;₹105,401;₹635;0.6%;No;Mumbai;Maharashtra
+CMT00492;DLR0123;ASM015;West;Kurlon;21-Apr-2025;26-Apr-2025;₹235,290;₹284,459;₹49,169;20.9%;No;Mumbai;Maharashtra
+CMT00493;DLR0124;ASM015;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹109,797;₹79,653;₹-30,144;-27.5%;No;Aurangabad;Maharashtra
+CMT00494;DLR0124;ASM015;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹53,370;₹63,114;₹9,744;18.3%;Yes;Aurangabad;Maharashtra
+CMT00495;DLR0124;ASM015;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹130,635;₹83,764;₹-46,871;-35.9%;No;Aurangabad;Maharashtra
+CMT00496;DLR0124;ASM015;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹65,748;₹49,007;₹-16,741;-25.5%;Yes;Aurangabad;Maharashtra
+CMT00497;DLR0125;ASM016;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹257,712;₹308,688;₹50,976;19.8%;No;Nashik;Maharashtra
+CMT00498;DLR0125;ASM016;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹105,420;₹105,269;₹-151;-0.1%;Yes;Nashik;Maharashtra
+CMT00499;DLR0125;ASM016;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹81,313;₹75,684;₹-5,629;-6.9%;No;Nashik;Maharashtra
+CMT00500;DLR0125;ASM016;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹181,451;₹232,384;₹50,933;28.1%;No;Nashik;Maharashtra
+CMT00501;DLR0126;ASM016;West;Kurlon;31-Mar-2025;05-Apr-2025;₹272,080;₹226,205;₹-45,875;-16.9%;Yes;Aurangabad;Maharashtra
+CMT00502;DLR0126;ASM016;West;Kurlon;07-Apr-2025;12-Apr-2025;₹273,737;₹219,431;₹-54,306;-19.8%;Yes;Aurangabad;Maharashtra
+CMT00503;DLR0126;ASM016;West;Kurlon;14-Apr-2025;19-Apr-2025;₹164,034;₹120,115;₹-43,919;-26.8%;No;Aurangabad;Maharashtra
+CMT00504;DLR0126;ASM016;West;Kurlon;21-Apr-2025;26-Apr-2025;₹271,883;₹321,518;₹49,635;18.3%;Yes;Aurangabad;Maharashtra
+CMT00505;DLR0127;ASM016;West;Kurlon;31-Mar-2025;05-Apr-2025;₹257,932;₹178,519;₹-79,413;-30.8%;No;Mumbai;Maharashtra
+CMT00506;DLR0127;ASM016;West;Kurlon;07-Apr-2025;12-Apr-2025;₹266,636;₹168,082;₹-98,554;-37.0%;Yes;Mumbai;Maharashtra
+CMT00507;DLR0127;ASM016;West;Kurlon;14-Apr-2025;19-Apr-2025;₹280,899;₹190,546;₹-90,353;-32.2%;No;Mumbai;Maharashtra
+CMT00508;DLR0127;ASM016;West;Kurlon;21-Apr-2025;26-Apr-2025;₹68,742;₹48,368;₹-20,374;-29.6%;Yes;Mumbai;Maharashtra
+CMT00509;DLR0128;ASM016;West;Kurlon;31-Mar-2025;05-Apr-2025;₹130,868;₹133,435;₹2,567;2.0%;Yes;Aurangabad;Maharashtra
+CMT00510;DLR0128;ASM016;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹161,099;₹171,984;₹10,885;6.8%;Yes;Aurangabad;Maharashtra
+CMT00511;DLR0128;ASM016;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹250,250;₹181,814;₹-68,436;-27.3%;Yes;Aurangabad;Maharashtra
+CMT00512;DLR0128;ASM016;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹286,523;₹306,963;₹20,440;7.1%;Yes;Aurangabad;Maharashtra
+CMT00513;DLR0129;ASM016;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹258,427;₹322,593;₹64,166;24.8%;Yes;Pune;Maharashtra
+CMT00514;DLR0129;ASM016;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹264,493;₹279,677;₹15,184;5.7%;No;Pune;Maharashtra
+CMT00515;DLR0129;ASM016;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹125,249;₹127,582;₹2,333;1.9%;Yes;Pune;Maharashtra
+CMT00516;DLR0129;ASM016;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹41,010;₹45,192;₹4,182;10.2%;Yes;Pune;Maharashtra
+CMT00517;DLR0130;ASM016;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹89,699;₹78,550;₹-11,149;-12.4%;Yes;Mumbai;Maharashtra
+CMT00518;DLR0130;ASM016;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹142,838;₹112,403;₹-30,435;-21.3%;Yes;Mumbai;Maharashtra
+CMT00519;DLR0130;ASM016;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹95,119;₹111,916;₹16,797;17.7%;No;Mumbai;Maharashtra
+CMT00520;DLR0130;ASM016;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹243,984;₹242,617;₹-1,367;-0.6%;Yes;Mumbai;Maharashtra
+CMT00521;DLR0131;ASM016;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹194,203;₹129,151;₹-65,052;-33.5%;Yes;Nagpur;Maharashtra
+CMT00522;DLR0131;ASM016;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹80,975;₹87,696;₹6,721;8.3%;No;Nagpur;Maharashtra
+CMT00523;DLR0131;ASM016;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹41,954;₹43,719;₹1,765;4.2%;Yes;Nagpur;Maharashtra
+CMT00524;DLR0131;ASM016;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹204,954;₹144,527;₹-60,427;-29.5%;Yes;Nagpur;Maharashtra
+CMT00525;DLR0132;ASM017;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹144,326;₹159,113;₹14,787;10.2%;Yes;Vadodara;Gujarat
+CMT00526;DLR0132;ASM017;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹123,660;₹87,804;₹-35,856;-29.0%;No;Vadodara;Gujarat
+CMT00527;DLR0132;ASM017;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹52,309;₹62,405;₹10,096;19.3%;No;Vadodara;Gujarat
+CMT00528;DLR0132;ASM017;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹276,574;₹336,798;₹60,224;21.8%;Yes;Vadodara;Gujarat
+CMT00529;DLR0133;ASM017;West;Kurlon;31-Mar-2025;05-Apr-2025;₹281,628;₹276,490;₹-5,138;-1.8%;No;Surat;Gujarat
+CMT00530;DLR0133;ASM017;West;Kurlon;07-Apr-2025;12-Apr-2025;₹166,459;₹112,276;₹-54,183;-32.6%;No;Surat;Gujarat
+CMT00531;DLR0133;ASM017;West;Kurlon;14-Apr-2025;19-Apr-2025;₹280,124;₹210,880;₹-69,244;-24.7%;No;Surat;Gujarat
+CMT00532;DLR0133;ASM017;West;Kurlon;21-Apr-2025;26-Apr-2025;₹236,767;₹203,736;₹-33,031;-14.0%;Yes;Surat;Gujarat
+CMT00533;DLR0134;ASM017;West;Kurlon;31-Mar-2025;05-Apr-2025;₹43,739;₹27,578;₹-16,161;-36.9%;Yes;Rajkot;Gujarat
+CMT00534;DLR0134;ASM017;West;Kurlon;07-Apr-2025;12-Apr-2025;₹275,801;₹177,063;₹-98,738;-35.8%;Yes;Rajkot;Gujarat
+CMT00535;DLR0134;ASM017;West;Kurlon;14-Apr-2025;19-Apr-2025;₹95,497;₹99,688;₹4,191;4.4%;Yes;Rajkot;Gujarat
+CMT00536;DLR0134;ASM017;West;Kurlon;21-Apr-2025;26-Apr-2025;₹129,681;₹124,511;₹-5,170;-4.0%;Yes;Rajkot;Gujarat
+CMT00537;DLR0135;ASM017;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹209,184;₹265,692;₹56,508;27.0%;Yes;Vadodara;Gujarat
+CMT00538;DLR0135;ASM017;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹271,921;₹226,100;₹-45,821;-16.9%;Yes;Vadodara;Gujarat
+CMT00539;DLR0135;ASM017;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹136,908;₹135,000;₹-1,908;-1.4%;Yes;Vadodara;Gujarat
+CMT00540;DLR0135;ASM017;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹165,680;₹118,625;₹-47,055;-28.4%;No;Vadodara;Gujarat
+CMT00541;DLR0136;ASM017;West;Kurlon;31-Mar-2025;05-Apr-2025;₹121,019;₹154,268;₹33,249;27.5%;No;Ahmedabad;Gujarat
+CMT00542;DLR0136;ASM017;West;Kurlon;07-Apr-2025;12-Apr-2025;₹47,290;₹36,362;₹-10,928;-23.1%;Yes;Ahmedabad;Gujarat
+CMT00543;DLR0136;ASM017;West;Kurlon;14-Apr-2025;19-Apr-2025;₹250,613;₹224,251;₹-26,362;-10.5%;Yes;Ahmedabad;Gujarat
+CMT00544;DLR0136;ASM017;West;Kurlon;21-Apr-2025;26-Apr-2025;₹97,729;₹71,211;₹-26,518;-27.1%;Yes;Ahmedabad;Gujarat
+CMT00545;DLR0137;ASM017;West;Kurlon;31-Mar-2025;05-Apr-2025;₹254,969;₹220,542;₹-34,427;-13.5%;No;Surat;Gujarat
+CMT00546;DLR0137;ASM017;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹114,723;₹144,182;₹29,459;25.7%;Yes;Surat;Gujarat
+CMT00547;DLR0137;ASM017;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹117,774;₹132,377;₹14,603;12.4%;Yes;Surat;Gujarat
+CMT00548;DLR0137;ASM017;West;Kurlon;21-Apr-2025;26-Apr-2025;₹71,742;₹66,424;₹-5,318;-7.4%;Yes;Surat;Gujarat
+CMT00549;DLR0138;ASM017;West;Kurlon;31-Mar-2025;05-Apr-2025;₹122,203;₹156,542;₹34,339;28.1%;Yes;Rajkot;Gujarat
+CMT00550;DLR0138;ASM017;West;Kurlon;07-Apr-2025;12-Apr-2025;₹254,335;₹328,736;₹74,401;29.3%;Yes;Rajkot;Gujarat
+CMT00551;DLR0138;ASM017;West;Kurlon;14-Apr-2025;19-Apr-2025;₹68,370;₹78,716;₹10,346;15.1%;Yes;Rajkot;Gujarat
+CMT00552;DLR0138;ASM017;West;Kurlon;21-Apr-2025;26-Apr-2025;₹143,778;₹143,521;₹-257;-0.2%;Yes;Rajkot;Gujarat
+CMT00553;DLR0139;ASM017;West;Kurlon;31-Mar-2025;05-Apr-2025;₹134,103;₹146,513;₹12,410;9.3%;No;Ahmedabad;Gujarat
+CMT00554;DLR0139;ASM017;West;Kurlon;07-Apr-2025;12-Apr-2025;₹147,056;₹121,916;₹-25,140;-17.1%;Yes;Ahmedabad;Gujarat
+CMT00555;DLR0139;ASM017;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹50,951;₹58,591;₹7,640;15.0%;No;Ahmedabad;Gujarat
+CMT00556;DLR0139;ASM017;West;Kurlon;21-Apr-2025;26-Apr-2025;₹97,390;₹88,955;₹-8,435;-8.7%;Yes;Ahmedabad;Gujarat
+CMT00557;DLR0140;ASM017;West;Kurlon;31-Mar-2025;05-Apr-2025;₹87,798;₹87,671;₹-127;-0.1%;Yes;Rajkot;Gujarat
+CMT00558;DLR0140;ASM017;West;Kurlon;07-Apr-2025;12-Apr-2025;₹233,138;₹184,280;₹-48,858;-21.0%;Yes;Rajkot;Gujarat
+CMT00559;DLR0140;ASM017;West;Kurlon;14-Apr-2025;19-Apr-2025;₹207,097;₹144,506;₹-62,591;-30.2%;Yes;Rajkot;Gujarat
+CMT00560;DLR0140;ASM017;West;Kurlon;21-Apr-2025;26-Apr-2025;₹187,837;₹133,707;₹-54,130;-28.8%;Yes;Rajkot;Gujarat
+CMT00561;DLR0141;ASM017;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹125,476;₹83,417;₹-42,059;-33.5%;Yes;Vadodara;Gujarat
+CMT00562;DLR0141;ASM017;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹128,738;₹109,065;₹-19,673;-15.3%;No;Vadodara;Gujarat
+CMT00563;DLR0141;ASM017;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹206,172;₹176,851;₹-29,321;-14.2%;No;Vadodara;Gujarat
+CMT00564;DLR0141;ASM017;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹91,894;₹84,286;₹-7,608;-8.3%;Yes;Vadodara;Gujarat
+CMT00565;DLR0142;ASM018;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹100,254;₹94,165;₹-6,089;-6.1%;Yes;Surat;Gujarat
+CMT00566;DLR0142;ASM018;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹51,815;₹40,991;₹-10,824;-20.9%;Yes;Surat;Gujarat
+CMT00567;DLR0142;ASM018;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹77,728;₹97,548;₹19,820;25.5%;Yes;Surat;Gujarat
+CMT00568;DLR0142;ASM018;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹96,099;₹61,521;₹-34,578;-36.0%;No;Surat;Gujarat
+CMT00569;DLR0143;ASM018;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹261,840;₹243,591;₹-18,249;-7.0%;No;Surat;Gujarat
+CMT00570;DLR0143;ASM018;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹60,310;₹45,502;₹-14,808;-24.6%;Yes;Surat;Gujarat
+CMT00571;DLR0143;ASM018;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹80,699;₹58,527;₹-22,172;-27.5%;No;Surat;Gujarat
+CMT00572;DLR0143;ASM018;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹77,419;₹53,055;₹-24,364;-31.5%;No;Surat;Gujarat
+CMT00573;DLR0144;ASM018;West;Kurlon;31-Mar-2025;05-Apr-2025;₹244,252;₹180,800;₹-63,452;-26.0%;No;Bhavnagar;Gujarat
+CMT00574;DLR0144;ASM018;West;Kurlon;07-Apr-2025;12-Apr-2025;₹238,497;₹167,907;₹-70,590;-29.6%;No;Bhavnagar;Gujarat
+CMT00575;DLR0144;ASM018;West;Kurlon;14-Apr-2025;19-Apr-2025;₹89,857;₹92,038;₹2,181;2.4%;Yes;Bhavnagar;Gujarat
+CMT00576;DLR0144;ASM018;West;Kurlon;21-Apr-2025;26-Apr-2025;₹199,214;₹208,491;₹9,277;4.7%;Yes;Bhavnagar;Gujarat
+CMT00577;DLR0145;ASM018;West;Kurlon;31-Mar-2025;05-Apr-2025;₹62,793;₹69,160;₹6,367;10.1%;No;Surat;Gujarat
+CMT00578;DLR0145;ASM018;West;Kurlon;07-Apr-2025;12-Apr-2025;₹143,316;₹176,054;₹32,738;22.8%;Yes;Surat;Gujarat
+CMT00579;DLR0145;ASM018;West;Kurlon;14-Apr-2025;19-Apr-2025;₹160,813;₹187,135;₹26,322;16.4%;Yes;Surat;Gujarat
+CMT00580;DLR0145;ASM018;West;Kurlon;21-Apr-2025;26-Apr-2025;₹198,192;₹126,467;₹-71,725;-36.2%;No;Surat;Gujarat
+CMT00581;DLR0146;ASM018;West;Kurlon;31-Mar-2025;05-Apr-2025;₹284,798;₹213,226;₹-71,572;-25.1%;No;Surat;Gujarat
+CMT00582;DLR0146;ASM018;West;Kurlon;07-Apr-2025;12-Apr-2025;₹117,085;₹131,845;₹14,760;12.6%;Yes;Surat;Gujarat
+CMT00583;DLR0146;ASM018;West;Kurlon;14-Apr-2025;19-Apr-2025;₹160,037;₹172,988;₹12,951;8.1%;Yes;Surat;Gujarat
+CMT00584;DLR0146;ASM018;West;Kurlon;21-Apr-2025;26-Apr-2025;₹53,185;₹67,311;₹14,126;26.6%;Yes;Surat;Gujarat
+CMT00585;DLR0147;ASM018;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹172,587;₹122,378;₹-50,209;-29.1%;Yes;Vadodara;Gujarat
+CMT00586;DLR0147;ASM018;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹144,658;₹130,432;₹-14,226;-9.8%;Yes;Vadodara;Gujarat
+CMT00587;DLR0147;ASM018;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹138,903;₹142,416;₹3,513;2.5%;No;Vadodara;Gujarat
+CMT00588;DLR0147;ASM018;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹187,327;₹141,504;₹-45,823;-24.5%;No;Vadodara;Gujarat
+CMT00589;DLR0148;ASM018;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹254,848;₹153,778;₹-101,070;-39.7%;No;Vadodara;Gujarat
+CMT00590;DLR0148;ASM018;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹206,142;₹168,316;₹-37,826;-18.3%;No;Vadodara;Gujarat
+CMT00591;DLR0148;ASM018;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹147,079;₹140,297;₹-6,782;-4.6%;No;Vadodara;Gujarat
+CMT00592;DLR0148;ASM018;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹234,878;₹199,455;₹-35,423;-15.1%;No;Vadodara;Gujarat
+CMT00593;DLR0149;ASM018;West;Kurlon;31-Mar-2025;05-Apr-2025;₹44,299;₹42,995;₹-1,304;-2.9%;Yes;Surat;Gujarat
+CMT00594;DLR0149;ASM018;West;Kurlon;07-Apr-2025;12-Apr-2025;₹191,855;₹139,389;₹-52,466;-27.3%;No;Surat;Gujarat
+CMT00595;DLR0149;ASM018;West;Kurlon;14-Apr-2025;19-Apr-2025;₹151,981;₹108,760;₹-43,221;-28.4%;Yes;Surat;Gujarat
+CMT00596;DLR0149;ASM018;West;Kurlon;21-Apr-2025;26-Apr-2025;₹247,816;₹180,671;₹-67,145;-27.1%;Yes;Surat;Gujarat
+CMT00597;DLR0150;ASM018;West;Kurlon;31-Mar-2025;05-Apr-2025;₹188,259;₹211,894;₹23,635;12.6%;Yes;Rajkot;Gujarat
+CMT00598;DLR0150;ASM018;West;Kurlon;07-Apr-2025;12-Apr-2025;₹95,237;₹110,954;₹15,717;16.5%;Yes;Rajkot;Gujarat
+CMT00599;DLR0150;ASM018;West;Kurlon;14-Apr-2025;19-Apr-2025;₹125,824;₹114,946;₹-10,878;-8.6%;Yes;Rajkot;Gujarat
+CMT00600;DLR0150;ASM018;West;Kurlon;21-Apr-2025;26-Apr-2025;₹167,884;₹129,528;₹-38,356;-22.8%;Yes;Rajkot;Gujarat
+CMT00601;DLR0151;ASM018;West;Kurlon;31-Mar-2025;05-Apr-2025;₹228,177;₹269,143;₹40,966;18.0%;No;Surat;Gujarat
+CMT00602;DLR0151;ASM018;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹254,967;₹281,057;₹26,090;10.2%;Yes;Surat;Gujarat
+CMT00603;DLR0151;ASM018;West;Kurlon;14-Apr-2025;19-Apr-2025;₹291,905;₹186,351;₹-105,554;-36.2%;Yes;Surat;Gujarat
+CMT00604;DLR0151;ASM018;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹86,356;₹63,446;₹-22,910;-26.5%;Yes;Surat;Gujarat
+CMT00605;DLR0152;ASM019;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹207,256;₹160,827;₹-46,429;-22.4%;Yes;Jodhpur;Rajasthan
+CMT00606;DLR0152;ASM019;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹149,101;₹130,974;₹-18,127;-12.2%;Yes;Jodhpur;Rajasthan
+CMT00607;DLR0152;ASM019;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹132,651;₹88,888;₹-43,763;-33.0%;Yes;Jodhpur;Rajasthan
+CMT00608;DLR0152;ASM019;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹197,154;₹218,881;₹21,727;11.0%;Yes;Jodhpur;Rajasthan
+CMT00609;DLR0153;ASM019;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹62,789;₹61,708;₹-1,081;-1.7%;Yes;Jaipur;Rajasthan
+CMT00610;DLR0153;ASM019;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹268,088;₹257,161;₹-10,927;-4.1%;Yes;Jaipur;Rajasthan
+CMT00611;DLR0153;ASM019;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹171,636;₹200,750;₹29,114;17.0%;Yes;Jaipur;Rajasthan
+CMT00612;DLR0153;ASM019;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹238,639;₹266,601;₹27,962;11.7%;No;Jaipur;Rajasthan
+CMT00613;DLR0154;ASM019;West;Kurlon;31-Mar-2025;05-Apr-2025;₹222,294;₹214,568;₹-7,726;-3.5%;Yes;Udaipur;Rajasthan
+CMT00614;DLR0154;ASM019;West;Kurlon;07-Apr-2025;12-Apr-2025;₹287,109;₹369,190;₹82,081;28.6%;Yes;Udaipur;Rajasthan
+CMT00615;DLR0154;ASM019;West;Kurlon;14-Apr-2025;19-Apr-2025;₹111,260;₹142,446;₹31,186;28.0%;No;Udaipur;Rajasthan
+CMT00616;DLR0154;ASM019;West;Kurlon;21-Apr-2025;26-Apr-2025;₹274,391;₹353,823;₹79,432;28.9%;Yes;Udaipur;Rajasthan
+CMT00617;DLR0155;ASM019;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹237,633;₹183,468;₹-54,165;-22.8%;No;Jaipur;Rajasthan
+CMT00618;DLR0155;ASM019;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹217,166;₹268,494;₹51,328;23.6%;Yes;Jaipur;Rajasthan
+CMT00619;DLR0155;ASM019;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹61,858;₹59,637;₹-2,221;-3.6%;Yes;Jaipur;Rajasthan
+CMT00620;DLR0155;ASM019;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹202,944;₹222,242;₹19,298;9.5%;Yes;Jaipur;Rajasthan
+CMT00621;DLR0156;ASM019;West;Kurlon;31-Mar-2025;05-Apr-2025;₹249,715;₹164,980;₹-84,735;-33.9%;No;Kota;Rajasthan
+CMT00622;DLR0156;ASM019;West;Kurlon;07-Apr-2025;12-Apr-2025;₹118,563;₹93,801;₹-24,762;-20.9%;No;Kota;Rajasthan
+CMT00623;DLR0156;ASM019;West;Kurlon;14-Apr-2025;19-Apr-2025;₹295,594;₹289,139;₹-6,455;-2.2%;No;Kota;Rajasthan
+CMT00624;DLR0156;ASM019;West;Kurlon;21-Apr-2025;26-Apr-2025;₹211,907;₹162,052;₹-49,855;-23.5%;Yes;Kota;Rajasthan
+CMT00625;DLR0157;ASM019;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹182,727;₹141,303;₹-41,424;-22.7%;Yes;Udaipur;Rajasthan
+CMT00626;DLR0157;ASM019;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹71,799;₹62,933;₹-8,866;-12.3%;No;Udaipur;Rajasthan
+CMT00627;DLR0157;ASM019;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹89,968;₹70,849;₹-19,119;-21.3%;Yes;Udaipur;Rajasthan
+CMT00628;DLR0157;ASM019;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹193,515;₹125,336;₹-68,179;-35.2%;Yes;Udaipur;Rajasthan
+CMT00629;DLR0158;ASM019;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹209,188;₹247,428;₹38,240;18.3%;Yes;Jodhpur;Rajasthan
+CMT00630;DLR0158;ASM019;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹169,488;₹216,247;₹46,759;27.6%;No;Jodhpur;Rajasthan
+CMT00631;DLR0158;ASM019;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹294,133;₹338,116;₹43,983;15.0%;No;Jodhpur;Rajasthan
+CMT00632;DLR0158;ASM019;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹294,209;₹302,136;₹7,927;2.7%;Yes;Jodhpur;Rajasthan
+CMT00633;DLR0159;ASM020;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹63,870;₹73,011;₹9,141;14.3%;Yes;Bikaner;Rajasthan
+CMT00634;DLR0159;ASM020;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹81,928;₹102,513;₹20,585;25.1%;Yes;Bikaner;Rajasthan
+CMT00635;DLR0159;ASM020;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹60,127;₹52,303;₹-7,824;-13.0%;Yes;Bikaner;Rajasthan
+CMT00636;DLR0159;ASM020;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹171,379;₹194,526;₹23,147;13.5%;Yes;Bikaner;Rajasthan
+CMT00637;DLR0160;ASM020;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹48,147;₹29,087;₹-19,060;-39.6%;Yes;Jaipur;Rajasthan
+CMT00638;DLR0160;ASM020;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹103,035;₹103,648;₹613;0.6%;Yes;Jaipur;Rajasthan
+CMT00639;DLR0160;ASM020;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹79,820;₹59,974;₹-19,846;-24.9%;Yes;Jaipur;Rajasthan
+CMT00640;DLR0160;ASM020;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹103,534;₹121,091;₹17,557;17.0%;Yes;Jaipur;Rajasthan
+CMT00641;DLR0161;ASM020;West;Kurlon;31-Mar-2025;05-Apr-2025;₹207,027;₹234,334;₹27,307;13.2%;Yes;Jaipur;Rajasthan
+CMT00642;DLR0161;ASM020;West;Kurlon;07-Apr-2025;12-Apr-2025;₹217,966;₹140,936;₹-77,030;-35.3%;Yes;Jaipur;Rajasthan
+CMT00643;DLR0161;ASM020;West;Kurlon;14-Apr-2025;19-Apr-2025;₹195,621;₹193,140;₹-2,481;-1.3%;Yes;Jaipur;Rajasthan
+CMT00644;DLR0161;ASM020;West;Kurlon;21-Apr-2025;26-Apr-2025;₹84,030;₹78,948;₹-5,082;-6.0%;Yes;Jaipur;Rajasthan
+CMT00645;DLR0162;ASM020;West;Kurlon;31-Mar-2025;05-Apr-2025;₹104,069;₹71,342;₹-32,727;-31.4%;No;Kota;Rajasthan
+CMT00646;DLR0162;ASM020;West;Kurlon;07-Apr-2025;12-Apr-2025;₹279,898;₹251,491;₹-28,407;-10.1%;Yes;Kota;Rajasthan
+CMT00647;DLR0162;ASM020;West;Kurlon;14-Apr-2025;19-Apr-2025;₹49,165;₹58,192;₹9,027;18.4%;Yes;Kota;Rajasthan
+CMT00648;DLR0162;ASM020;West;Kurlon;21-Apr-2025;26-Apr-2025;₹203,165;₹171,345;₹-31,820;-15.7%;Yes;Kota;Rajasthan
+CMT00649;DLR0163;ASM020;West;Kurlon;31-Mar-2025;05-Apr-2025;₹275,291;₹328,620;₹53,329;19.4%;Yes;Bikaner;Rajasthan
+CMT00650;DLR0163;ASM020;West;Kurlon;07-Apr-2025;12-Apr-2025;₹65,607;₹69,816;₹4,209;6.4%;Yes;Bikaner;Rajasthan
+CMT00651;DLR0163;ASM020;West;Kurlon;14-Apr-2025;19-Apr-2025;₹167,390;₹174,909;₹7,519;4.5%;Yes;Bikaner;Rajasthan
+CMT00652;DLR0163;ASM020;West;Kurlon;21-Apr-2025;26-Apr-2025;₹276,990;₹277,739;₹749;0.3%;No;Bikaner;Rajasthan
+CMT00653;DLR0164;ASM020;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹43,602;₹26,399;₹-17,203;-39.5%;Yes;Jodhpur;Rajasthan
+CMT00654;DLR0164;ASM020;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹220,947;₹148,838;₹-72,109;-32.6%;No;Jodhpur;Rajasthan
+CMT00655;DLR0164;ASM020;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹207,471;₹269,376;₹61,905;29.8%;No;Jodhpur;Rajasthan
+CMT00656;DLR0164;ASM020;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹60,757;₹76,909;₹16,152;26.6%;Yes;Jodhpur;Rajasthan
+CMT00657;DLR0165;ASM020;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹267,755;₹224,894;₹-42,861;-16.0%;Yes;Bikaner;Rajasthan
+CMT00658;DLR0165;ASM020;West;Kurlon;07-Apr-2025;12-Apr-2025;₹286,156;₹230,589;₹-55,567;-19.4%;No;Bikaner;Rajasthan
+CMT00659;DLR0165;ASM020;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹102,510;₹79,960;₹-22,550;-22.0%;No;Bikaner;Rajasthan
+CMT00660;DLR0165;ASM020;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹278,464;₹318,752;₹40,288;14.5%;Yes;Bikaner;Rajasthan
+CMT00661;DLR0166;ASM020;West;Kurlon;31-Mar-2025;05-Apr-2025;₹279,375;₹181,848;₹-97,527;-34.9%;No;Jodhpur;Rajasthan
+CMT00662;DLR0166;ASM020;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹169,187;₹137,567;₹-31,620;-18.7%;Yes;Jodhpur;Rajasthan
+CMT00663;DLR0166;ASM020;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹161,948;₹207,853;₹45,905;28.3%;No;Jodhpur;Rajasthan
+CMT00664;DLR0166;ASM020;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹220,866;₹217,931;₹-2,935;-1.3%;Yes;Jodhpur;Rajasthan
+CMT00665;DLR0167;ASM020;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹166,519;₹116,303;₹-50,216;-30.2%;Yes;Bikaner;Rajasthan
+CMT00666;DLR0167;ASM020;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹277,532;₹172,964;₹-104,568;-37.7%;Yes;Bikaner;Rajasthan
+CMT00667;DLR0167;ASM020;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹53,953;₹34,131;₹-19,822;-36.7%;Yes;Bikaner;Rajasthan
+CMT00668;DLR0167;ASM020;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹212,173;₹274,527;₹62,354;29.4%;No;Bikaner;Rajasthan
+CMT00669;DLR0168;ASM021;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹176,229;₹106,930;₹-69,299;-39.3%;Yes;Kota;Rajasthan
+CMT00670;DLR0168;ASM021;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹204,390;₹224,701;₹20,311;9.9%;Yes;Kota;Rajasthan
+CMT00671;DLR0168;ASM021;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹259,512;₹192,928;₹-66,584;-25.7%;Yes;Kota;Rajasthan
+CMT00672;DLR0168;ASM021;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹214,605;₹231,104;₹16,499;7.7%;Yes;Kota;Rajasthan
+CMT00673;DLR0169;ASM021;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹265,737;₹271,108;₹5,371;2.0%;No;Bikaner;Rajasthan
+CMT00674;DLR0169;ASM021;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹96,280;₹69,761;₹-26,519;-27.5%;No;Bikaner;Rajasthan
+CMT00675;DLR0169;ASM021;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹59,943;₹58,892;₹-1,051;-1.8%;Yes;Bikaner;Rajasthan
+CMT00676;DLR0169;ASM021;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹219,107;₹244,352;₹25,245;11.5%;Yes;Bikaner;Rajasthan
+CMT00677;DLR0170;ASM021;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹88,995;₹97,714;₹8,719;9.8%;Yes;Kota;Rajasthan
+CMT00678;DLR0170;ASM021;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹81,989;₹69,908;₹-12,081;-14.7%;No;Kota;Rajasthan
+CMT00679;DLR0170;ASM021;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹267,788;₹168,720;₹-99,068;-37.0%;Yes;Kota;Rajasthan
+CMT00680;DLR0170;ASM021;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹63,136;₹47,615;₹-15,521;-24.6%;Yes;Kota;Rajasthan
+CMT00681;DLR0171;ASM021;West;Kurlon;31-Mar-2025;05-Apr-2025;₹154,465;₹143,208;₹-11,257;-7.3%;No;Jaipur;Rajasthan
+CMT00682;DLR0171;ASM021;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹116,056;₹83,088;₹-32,968;-28.4%;Yes;Jaipur;Rajasthan
+CMT00683;DLR0171;ASM021;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹273,449;₹238,008;₹-35,441;-13.0%;Yes;Jaipur;Rajasthan
+CMT00684;DLR0171;ASM021;West;Kurlon;21-Apr-2025;26-Apr-2025;₹236,424;₹267,211;₹30,787;13.0%;Yes;Jaipur;Rajasthan
+CMT00685;DLR0172;ASM021;West;Kurlon;31-Mar-2025;05-Apr-2025;₹172,523;₹116,896;₹-55,627;-32.2%;Yes;Bikaner;Rajasthan
+CMT00686;DLR0172;ASM021;West;Kurlon;07-Apr-2025;12-Apr-2025;₹298,792;₹372,326;₹73,534;24.6%;No;Bikaner;Rajasthan
+CMT00687;DLR0172;ASM021;West;Kurlon;14-Apr-2025;19-Apr-2025;₹180,775;₹160,528;₹-20,247;-11.2%;Yes;Bikaner;Rajasthan
+CMT00688;DLR0172;ASM021;West;Kurlon;21-Apr-2025;26-Apr-2025;₹289,845;₹295,196;₹5,351;1.8%;Yes;Bikaner;Rajasthan
+CMT00689;DLR0173;ASM021;West;Kurlon;31-Mar-2025;05-Apr-2025;₹123,849;₹82,619;₹-41,230;-33.3%;Yes;Udaipur;Rajasthan
+CMT00690;DLR0173;ASM021;West;Kurlon;07-Apr-2025;12-Apr-2025;₹172,959;₹151,837;₹-21,122;-12.2%;Yes;Udaipur;Rajasthan
+CMT00691;DLR0173;ASM021;West;Kurlon;14-Apr-2025;19-Apr-2025;₹237,659;₹170,757;₹-66,902;-28.2%;Yes;Udaipur;Rajasthan
+CMT00692;DLR0173;ASM021;West;Kurlon;21-Apr-2025;26-Apr-2025;₹101,305;₹116,075;₹14,770;14.6%;Yes;Udaipur;Rajasthan
+CMT00693;DLR0174;ASM021;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹84,857;₹53,337;₹-31,520;-37.1%;No;Jaipur;Rajasthan
+CMT00694;DLR0174;ASM021;West;Sleepwell;07-Apr-2025;12-Apr-2025;₹118,346;₹77,938;₹-40,408;-34.1%;No;Jaipur;Rajasthan
+CMT00695;DLR0174;ASM021;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹251,529;₹314,851;₹63,322;25.2%;Yes;Jaipur;Rajasthan
+CMT00696;DLR0174;ASM021;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹94,713;₹99,306;₹4,593;4.8%;Yes;Jaipur;Rajasthan
+CMT00697;DLR0175;ASM021;West;Sleepwell;31-Mar-2025;05-Apr-2025;₹114,164;₹144,051;₹29,887;26.2%;Yes;Bikaner;Rajasthan
+CMT00698;DLR0175;ASM021;West;Kurlon;07-Apr-2025;12-Apr-2025;₹247,602;₹182,772;₹-64,830;-26.2%;Yes;Bikaner;Rajasthan
+CMT00699;DLR0175;ASM021;West;Sleepwell;14-Apr-2025;19-Apr-2025;₹55,898;₹59,549;₹3,651;6.5%;Yes;Bikaner;Rajasthan
+CMT00700;DLR0175;ASM021;West;Sleepwell;21-Apr-2025;26-Apr-2025;₹124,502;₹144,018;₹19,516;15.7%;No;Bikaner;Rajasthan
+CMT00701;DLR0176;ASM022;East;Kurlon;31-Mar-2025;05-Apr-2025;₹108,015;₹102,750;₹-5,265;-4.9%;Yes;Asansol;West Bengal
+CMT00702;DLR0176;ASM022;East;Kurlon;07-Apr-2025;12-Apr-2025;₹183,588;₹147,577;₹-36,011;-19.6%;Yes;Asansol;West Bengal
+CMT00703;DLR0176;ASM022;East;Kurlon;14-Apr-2025;19-Apr-2025;₹157,068;₹101,088;₹-55,980;-35.6%;Yes;Asansol;West Bengal
+CMT00704;DLR0176;ASM022;East;Kurlon;21-Apr-2025;26-Apr-2025;₹172,175;₹133,496;₹-38,679;-22.5%;Yes;Asansol;West Bengal
+CMT00705;DLR0177;ASM022;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹199,900;₹188,804;₹-11,096;-5.6%;No;Siliguri;West Bengal
+CMT00706;DLR0177;ASM022;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹41,818;₹41,458;₹-360;-0.9%;No;Siliguri;West Bengal
+CMT00707;DLR0177;ASM022;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹99,564;₹129,167;₹29,603;29.7%;No;Siliguri;West Bengal
+CMT00708;DLR0177;ASM022;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹157,835;₹138,088;₹-19,747;-12.5%;No;Siliguri;West Bengal
+CMT00709;DLR0178;ASM022;East;Kurlon;31-Mar-2025;05-Apr-2025;₹117,100;₹138,358;₹21,258;18.2%;Yes;Asansol;West Bengal
+CMT00710;DLR0178;ASM022;East;Kurlon;07-Apr-2025;12-Apr-2025;₹284,780;₹272,521;₹-12,259;-4.3%;Yes;Asansol;West Bengal
+CMT00711;DLR0178;ASM022;East;Kurlon;14-Apr-2025;19-Apr-2025;₹125,897;₹138,804;₹12,907;10.3%;Yes;Asansol;West Bengal
+CMT00712;DLR0178;ASM022;East;Kurlon;21-Apr-2025;26-Apr-2025;₹62,075;₹58,864;₹-3,211;-5.2%;Yes;Asansol;West Bengal
+CMT00713;DLR0179;ASM022;East;Kurlon;31-Mar-2025;05-Apr-2025;₹155,832;₹111,715;₹-44,117;-28.3%;No;Asansol;West Bengal
+CMT00714;DLR0179;ASM022;East;Kurlon;07-Apr-2025;12-Apr-2025;₹195,960;₹252,265;₹56,305;28.7%;Yes;Asansol;West Bengal
+CMT00715;DLR0179;ASM022;East;Kurlon;14-Apr-2025;19-Apr-2025;₹283,753;₹314,273;₹30,520;10.8%;No;Asansol;West Bengal
+CMT00716;DLR0179;ASM022;East;Kurlon;21-Apr-2025;26-Apr-2025;₹89,125;₹88,705;₹-420;-0.5%;Yes;Asansol;West Bengal
+CMT00717;DLR0180;ASM022;East;Kurlon;31-Mar-2025;05-Apr-2025;₹261,970;₹283,641;₹21,671;8.3%;Yes;Siliguri;West Bengal
+CMT00718;DLR0180;ASM022;East;Kurlon;07-Apr-2025;12-Apr-2025;₹74,193;₹45,080;₹-29,113;-39.2%;Yes;Siliguri;West Bengal
+CMT00719;DLR0180;ASM022;East;Kurlon;14-Apr-2025;19-Apr-2025;₹63,590;₹71,601;₹8,011;12.6%;Yes;Siliguri;West Bengal
+CMT00720;DLR0180;ASM022;East;Kurlon;21-Apr-2025;26-Apr-2025;₹256,640;₹188,705;₹-67,935;-26.5%;Yes;Siliguri;West Bengal
+CMT00721;DLR0181;ASM022;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹151,982;₹186,447;₹34,465;22.7%;Yes;Asansol;West Bengal
+CMT00722;DLR0181;ASM022;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹180,027;₹111,927;₹-68,100;-37.8%;No;Asansol;West Bengal
+CMT00723;DLR0181;ASM022;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹196,378;₹123,262;₹-73,116;-37.2%;Yes;Asansol;West Bengal
+CMT00724;DLR0181;ASM022;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹86,863;₹70,532;₹-16,331;-18.8%;Yes;Asansol;West Bengal
+CMT00725;DLR0182;ASM022;East;Kurlon;31-Mar-2025;05-Apr-2025;₹122,522;₹79,020;₹-43,502;-35.5%;No;Asansol;West Bengal
+CMT00726;DLR0182;ASM022;East;Kurlon;07-Apr-2025;12-Apr-2025;₹162,962;₹170,560;₹7,598;4.7%;Yes;Asansol;West Bengal
+CMT00727;DLR0182;ASM022;East;Kurlon;14-Apr-2025;19-Apr-2025;₹264,358;₹334,591;₹70,233;26.6%;Yes;Asansol;West Bengal
+CMT00728;DLR0182;ASM022;East;Kurlon;21-Apr-2025;26-Apr-2025;₹228,485;₹151,280;₹-77,205;-33.8%;Yes;Asansol;West Bengal
+CMT00729;DLR0183;ASM022;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹215,189;₹188,293;₹-26,896;-12.5%;No;Durgapur;West Bengal
+CMT00730;DLR0183;ASM022;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹132,181;₹166,206;₹34,025;25.7%;Yes;Durgapur;West Bengal
+CMT00731;DLR0183;ASM022;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹188,567;₹170,642;₹-17,925;-9.5%;No;Durgapur;West Bengal
+CMT00732;DLR0183;ASM022;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹185,791;₹164,216;₹-21,575;-11.6%;Yes;Durgapur;West Bengal
+CMT00733;DLR0184;ASM022;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹205,348;₹217,700;₹12,352;6.0%;Yes;Asansol;West Bengal
+CMT00734;DLR0184;ASM022;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹274,418;₹348,161;₹73,743;26.9%;Yes;Asansol;West Bengal
+CMT00735;DLR0184;ASM022;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹257,437;₹164,555;₹-92,882;-36.1%;No;Asansol;West Bengal
+CMT00736;DLR0184;ASM022;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹213,079;₹217,961;₹4,882;2.3%;Yes;Asansol;West Bengal
+CMT00737;DLR0185;ASM022;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹206,388;₹166,851;₹-39,537;-19.2%;Yes;Asansol;West Bengal
+CMT00738;DLR0185;ASM022;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹182,189;₹234,634;₹52,445;28.8%;No;Asansol;West Bengal
+CMT00739;DLR0185;ASM022;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹56,368;₹69,881;₹13,513;24.0%;Yes;Asansol;West Bengal
+CMT00740;DLR0185;ASM022;East;Kurlon;21-Apr-2025;26-Apr-2025;₹255,206;₹315,472;₹60,266;23.6%;Yes;Asansol;West Bengal
+CMT00741;DLR0186;ASM023;East;Kurlon;31-Mar-2025;05-Apr-2025;₹248,595;₹270,133;₹21,538;8.7%;Yes;Durgapur;West Bengal
+CMT00742;DLR0186;ASM023;East;Kurlon;07-Apr-2025;12-Apr-2025;₹155,075;₹138,212;₹-16,863;-10.9%;Yes;Durgapur;West Bengal
+CMT00743;DLR0186;ASM023;East;Kurlon;14-Apr-2025;19-Apr-2025;₹193,215;₹232,313;₹39,098;20.2%;Yes;Durgapur;West Bengal
+CMT00744;DLR0186;ASM023;East;Kurlon;21-Apr-2025;26-Apr-2025;₹110,247;₹109,711;₹-536;-0.5%;No;Durgapur;West Bengal
+CMT00745;DLR0187;ASM023;East;Kurlon;31-Mar-2025;05-Apr-2025;₹47,598;₹31,771;₹-15,827;-33.3%;Yes;Howrah;West Bengal
+CMT00746;DLR0187;ASM023;East;Kurlon;07-Apr-2025;12-Apr-2025;₹188,961;₹133,651;₹-55,310;-29.3%;Yes;Howrah;West Bengal
+CMT00747;DLR0187;ASM023;East;Kurlon;14-Apr-2025;19-Apr-2025;₹157,925;₹141,424;₹-16,501;-10.4%;Yes;Howrah;West Bengal
+CMT00748;DLR0187;ASM023;East;Kurlon;21-Apr-2025;26-Apr-2025;₹59,687;₹74,751;₹15,064;25.2%;Yes;Howrah;West Bengal
+CMT00749;DLR0188;ASM023;East;Kurlon;31-Mar-2025;05-Apr-2025;₹268,065;₹338,657;₹70,592;26.3%;Yes;Kolkata;West Bengal
+CMT00750;DLR0188;ASM023;East;Kurlon;07-Apr-2025;12-Apr-2025;₹73,799;₹89,962;₹16,163;21.9%;No;Kolkata;West Bengal
+CMT00751;DLR0188;ASM023;East;Kurlon;14-Apr-2025;19-Apr-2025;₹93,906;₹92,833;₹-1,073;-1.1%;Yes;Kolkata;West Bengal
+CMT00752;DLR0188;ASM023;East;Kurlon;21-Apr-2025;26-Apr-2025;₹224,541;₹289,573;₹65,032;29.0%;Yes;Kolkata;West Bengal
+CMT00753;DLR0189;ASM023;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹120,041;₹110,015;₹-10,026;-8.4%;Yes;Asansol;West Bengal
+CMT00754;DLR0189;ASM023;East;Kurlon;07-Apr-2025;12-Apr-2025;₹160,703;₹170,342;₹9,639;6.0%;Yes;Asansol;West Bengal
+CMT00755;DLR0189;ASM023;East;Kurlon;14-Apr-2025;19-Apr-2025;₹230,979;₹162,641;₹-68,338;-29.6%;No;Asansol;West Bengal
+CMT00756;DLR0189;ASM023;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹194,155;₹204,063;₹9,908;5.1%;No;Asansol;West Bengal
+CMT00757;DLR0190;ASM023;East;Kurlon;31-Mar-2025;05-Apr-2025;₹110,195;₹106,546;₹-3,649;-3.3%;Yes;Durgapur;West Bengal
+CMT00758;DLR0190;ASM023;East;Kurlon;07-Apr-2025;12-Apr-2025;₹134,571;₹147,506;₹12,935;9.6%;Yes;Durgapur;West Bengal
+CMT00759;DLR0190;ASM023;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹296,500;₹273,078;₹-23,422;-7.9%;No;Durgapur;West Bengal
+CMT00760;DLR0190;ASM023;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹199,300;₹241,847;₹42,547;21.3%;Yes;Durgapur;West Bengal
+CMT00761;DLR0191;ASM023;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹204,789;₹226,768;₹21,979;10.7%;No;Howrah;West Bengal
+CMT00762;DLR0191;ASM023;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹163,888;₹200,635;₹36,747;22.4%;No;Howrah;West Bengal
+CMT00763;DLR0191;ASM023;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹44,167;₹31,552;₹-12,615;-28.6%;Yes;Howrah;West Bengal
+CMT00764;DLR0191;ASM023;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹47,867;₹58,684;₹10,817;22.6%;No;Howrah;West Bengal
+CMT00765;DLR0192;ASM024;East;Kurlon;31-Mar-2025;05-Apr-2025;₹103,616;₹103,898;₹282;0.3%;Yes;Siliguri;West Bengal
+CMT00766;DLR0192;ASM024;East;Kurlon;07-Apr-2025;12-Apr-2025;₹214,582;₹192,390;₹-22,192;-10.3%;No;Siliguri;West Bengal
+CMT00767;DLR0192;ASM024;East;Kurlon;14-Apr-2025;19-Apr-2025;₹198,971;₹230,793;₹31,822;16.0%;Yes;Siliguri;West Bengal
+CMT00768;DLR0192;ASM024;East;Kurlon;21-Apr-2025;26-Apr-2025;₹240,747;₹209,181;₹-31,566;-13.1%;No;Siliguri;West Bengal
+CMT00769;DLR0193;ASM024;East;Kurlon;31-Mar-2025;05-Apr-2025;₹114,972;₹90,436;₹-24,536;-21.3%;Yes;Asansol;West Bengal
+CMT00770;DLR0193;ASM024;East;Kurlon;07-Apr-2025;12-Apr-2025;₹193,494;₹191,571;₹-1,923;-1.0%;No;Asansol;West Bengal
+CMT00771;DLR0193;ASM024;East;Kurlon;14-Apr-2025;19-Apr-2025;₹238,913;₹209,055;₹-29,858;-12.5%;Yes;Asansol;West Bengal
+CMT00772;DLR0193;ASM024;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹226,151;₹173,643;₹-52,508;-23.2%;No;Asansol;West Bengal
+CMT00773;DLR0194;ASM024;East;Kurlon;31-Mar-2025;05-Apr-2025;₹232,162;₹229,143;₹-3,019;-1.3%;No;Durgapur;West Bengal
+CMT00774;DLR0194;ASM024;East;Kurlon;07-Apr-2025;12-Apr-2025;₹159,006;₹140,510;₹-18,496;-11.6%;Yes;Durgapur;West Bengal
+CMT00775;DLR0194;ASM024;East;Kurlon;14-Apr-2025;19-Apr-2025;₹164,078;₹127,037;₹-37,041;-22.6%;Yes;Durgapur;West Bengal
+CMT00776;DLR0194;ASM024;East;Kurlon;21-Apr-2025;26-Apr-2025;₹257,693;₹196,947;₹-60,746;-23.6%;Yes;Durgapur;West Bengal
+CMT00777;DLR0195;ASM024;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹274,606;₹165,335;₹-109,271;-39.8%;Yes;Siliguri;West Bengal
+CMT00778;DLR0195;ASM024;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹205,352;₹145,928;₹-59,424;-28.9%;Yes;Siliguri;West Bengal
+CMT00779;DLR0195;ASM024;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹147,744;₹132,509;₹-15,235;-10.3%;Yes;Siliguri;West Bengal
+CMT00780;DLR0195;ASM024;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹110,823;₹126,967;₹16,144;14.6%;Yes;Siliguri;West Bengal
+CMT00781;DLR0196;ASM024;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹108,630;₹117,734;₹9,104;8.4%;Yes;Durgapur;West Bengal
+CMT00782;DLR0196;ASM024;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹138,146;₹121,409;₹-16,737;-12.1%;Yes;Durgapur;West Bengal
+CMT00783;DLR0196;ASM024;East;Kurlon;14-Apr-2025;19-Apr-2025;₹271,273;₹293,605;₹22,332;8.2%;Yes;Durgapur;West Bengal
+CMT00784;DLR0196;ASM024;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹294,880;₹357,266;₹62,386;21.2%;Yes;Durgapur;West Bengal
+CMT00785;DLR0197;ASM024;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹84,912;₹98,480;₹13,568;16.0%;No;Asansol;West Bengal
+CMT00786;DLR0197;ASM024;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹185,910;₹166,150;₹-19,760;-10.6%;Yes;Asansol;West Bengal
+CMT00787;DLR0197;ASM024;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹91,107;₹77,906;₹-13,201;-14.5%;Yes;Asansol;West Bengal
+CMT00788;DLR0197;ASM024;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹114,268;₹90,632;₹-23,636;-20.7%;Yes;Asansol;West Bengal
+CMT00789;DLR0198;ASM025;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹135,176;₹156,729;₹21,553;15.9%;No;Muzaffarpur;Bihar
+CMT00790;DLR0198;ASM025;East;Kurlon;07-Apr-2025;12-Apr-2025;₹277,963;₹338,786;₹60,823;21.9%;Yes;Muzaffarpur;Bihar
+CMT00791;DLR0198;ASM025;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹111,013;₹134,312;₹23,299;21.0%;Yes;Muzaffarpur;Bihar
+CMT00792;DLR0198;ASM025;East;Kurlon;21-Apr-2025;26-Apr-2025;₹60,315;₹40,632;₹-19,683;-32.6%;Yes;Muzaffarpur;Bihar
+CMT00793;DLR0199;ASM025;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹273,153;₹274,001;₹848;0.3%;Yes;Patna;Bihar
+CMT00794;DLR0199;ASM025;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹299,948;₹299,150;₹-798;-0.3%;Yes;Patna;Bihar
+CMT00795;DLR0199;ASM025;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹208,177;₹166,994;₹-41,183;-19.8%;Yes;Patna;Bihar
+CMT00796;DLR0199;ASM025;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹205,616;₹203,138;₹-2,478;-1.2%;No;Patna;Bihar
+CMT00797;DLR0200;ASM025;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹118,455;₹85,967;₹-32,488;-27.4%;No;Ranchi;Jharkhand
+CMT00798;DLR0200;ASM025;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹241,398;₹195,575;₹-45,823;-19.0%;Yes;Ranchi;Jharkhand
+CMT00799;DLR0200;ASM025;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹172,557;₹116,780;₹-55,777;-32.3%;Yes;Ranchi;Jharkhand
+CMT00800;DLR0200;ASM025;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹59,554;₹42,461;₹-17,093;-28.7%;Yes;Ranchi;Jharkhand
+CMT00801;DLR0201;ASM025;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹72,248;₹92,845;₹20,597;28.5%;Yes;Ranchi;Jharkhand
+CMT00802;DLR0201;ASM025;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹111,594;₹125,733;₹14,139;12.7%;No;Ranchi;Jharkhand
+CMT00803;DLR0201;ASM025;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹200,026;₹144,328;₹-55,698;-27.8%;Yes;Ranchi;Jharkhand
+CMT00804;DLR0201;ASM025;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹213,179;₹185,716;₹-27,463;-12.9%;Yes;Ranchi;Jharkhand
+CMT00805;DLR0202;ASM025;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹193,783;₹197,147;₹3,364;1.7%;No;Muzaffarpur;Bihar
+CMT00806;DLR0202;ASM025;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹299,705;₹272,585;₹-27,120;-9.0%;Yes;Muzaffarpur;Bihar
+CMT00807;DLR0202;ASM025;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹155,586;₹172,686;₹17,100;11.0%;Yes;Muzaffarpur;Bihar
+CMT00808;DLR0202;ASM025;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹96,205;₹101,618;₹5,413;5.6%;No;Muzaffarpur;Bihar
+CMT00809;DLR0203;ASM025;East;Kurlon;31-Mar-2025;05-Apr-2025;₹202,089;₹195,989;₹-6,100;-3.0%;Yes;Jamshedpur;Jharkhand
+CMT00810;DLR0203;ASM025;East;Kurlon;07-Apr-2025;12-Apr-2025;₹138,214;₹156,910;₹18,696;13.5%;No;Jamshedpur;Jharkhand
+CMT00811;DLR0203;ASM025;East;Kurlon;14-Apr-2025;19-Apr-2025;₹252,856;₹172,644;₹-80,212;-31.7%;Yes;Jamshedpur;Jharkhand
+CMT00812;DLR0203;ASM025;East;Kurlon;21-Apr-2025;26-Apr-2025;₹263,888;₹158,720;₹-105,168;-39.9%;Yes;Jamshedpur;Jharkhand
+CMT00813;DLR0204;ASM025;East;Kurlon;31-Mar-2025;05-Apr-2025;₹122,859;₹143,335;₹20,476;16.7%;Yes;Patna;Bihar
+CMT00814;DLR0204;ASM025;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹297,313;₹374,825;₹77,512;26.1%;No;Patna;Bihar
+CMT00815;DLR0204;ASM025;East;Kurlon;14-Apr-2025;19-Apr-2025;₹97,734;₹117,245;₹19,511;20.0%;No;Patna;Bihar
+CMT00816;DLR0204;ASM025;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹86,510;₹107,461;₹20,951;24.2%;Yes;Patna;Bihar
+CMT00817;DLR0205;ASM025;East;Kurlon;31-Mar-2025;05-Apr-2025;₹129,025;₹163,926;₹34,901;27.0%;No;Patna;Bihar
+CMT00818;DLR0205;ASM025;East;Kurlon;07-Apr-2025;12-Apr-2025;₹84,961;₹66,443;₹-18,518;-21.8%;No;Patna;Bihar
+CMT00819;DLR0205;ASM025;East;Kurlon;14-Apr-2025;19-Apr-2025;₹91,529;₹118,836;₹27,307;29.8%;Yes;Patna;Bihar
+CMT00820;DLR0205;ASM025;East;Kurlon;21-Apr-2025;26-Apr-2025;₹229,849;₹218,866;₹-10,983;-4.8%;Yes;Patna;Bihar
+CMT00821;DLR0206;ASM026;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹105,796;₹93,433;₹-12,363;-11.7%;Yes;Muzaffarpur;Bihar
+CMT00822;DLR0206;ASM026;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹277,001;₹350,433;₹73,432;26.5%;No;Muzaffarpur;Bihar
+CMT00823;DLR0206;ASM026;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹165,409;₹161,199;₹-4,210;-2.5%;No;Muzaffarpur;Bihar
+CMT00824;DLR0206;ASM026;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹256,502;₹329,588;₹73,086;28.5%;Yes;Muzaffarpur;Bihar
+CMT00825;DLR0207;ASM026;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹120,881;₹89,924;₹-30,957;-25.6%;Yes;Ranchi;Jharkhand
+CMT00826;DLR0207;ASM026;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹298,942;₹350,533;₹51,591;17.3%;Yes;Ranchi;Jharkhand
+CMT00827;DLR0207;ASM026;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹281,412;₹221,768;₹-59,644;-21.2%;Yes;Ranchi;Jharkhand
+CMT00828;DLR0207;ASM026;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹43,472;₹39,039;₹-4,433;-10.2%;No;Ranchi;Jharkhand
+CMT00829;DLR0208;ASM026;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹234,889;₹237,998;₹3,109;1.3%;Yes;Jamshedpur;Jharkhand
+CMT00830;DLR0208;ASM026;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹230,157;₹142,361;₹-87,796;-38.1%;No;Jamshedpur;Jharkhand
+CMT00831;DLR0208;ASM026;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹204,273;₹181,650;₹-22,623;-11.1%;No;Jamshedpur;Jharkhand
+CMT00832;DLR0208;ASM026;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹156,883;₹194,408;₹37,525;23.9%;No;Jamshedpur;Jharkhand
+CMT00833;DLR0209;ASM026;East;Kurlon;31-Mar-2025;05-Apr-2025;₹66,853;₹81,337;₹14,484;21.7%;Yes;Gaya;Bihar
+CMT00834;DLR0209;ASM026;East;Kurlon;07-Apr-2025;12-Apr-2025;₹249,447;₹299,538;₹50,091;20.1%;Yes;Gaya;Bihar
+CMT00835;DLR0209;ASM026;East;Kurlon;14-Apr-2025;19-Apr-2025;₹176,019;₹218,088;₹42,069;23.9%;No;Gaya;Bihar
+CMT00836;DLR0209;ASM026;East;Kurlon;21-Apr-2025;26-Apr-2025;₹290,544;₹316,703;₹26,159;9.0%;Yes;Gaya;Bihar
+CMT00837;DLR0210;ASM026;East;Kurlon;31-Mar-2025;05-Apr-2025;₹141,124;₹118,080;₹-23,044;-16.3%;Yes;Muzaffarpur;Bihar
+CMT00838;DLR0210;ASM026;East;Kurlon;07-Apr-2025;12-Apr-2025;₹60,323;₹72,065;₹11,742;19.5%;Yes;Muzaffarpur;Bihar
+CMT00839;DLR0210;ASM026;East;Kurlon;14-Apr-2025;19-Apr-2025;₹154,758;₹101,903;₹-52,855;-34.2%;No;Muzaffarpur;Bihar
+CMT00840;DLR0210;ASM026;East;Kurlon;21-Apr-2025;26-Apr-2025;₹42,356;₹28,448;₹-13,908;-32.8%;Yes;Muzaffarpur;Bihar
+CMT00841;DLR0211;ASM026;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹123,472;₹74,275;₹-49,197;-39.8%;Yes;Muzaffarpur;Bihar
+CMT00842;DLR0211;ASM026;East;Kurlon;07-Apr-2025;12-Apr-2025;₹148,872;₹93,918;₹-54,954;-36.9%;Yes;Muzaffarpur;Bihar
+CMT00843;DLR0211;ASM026;East;Kurlon;14-Apr-2025;19-Apr-2025;₹89,085;₹110,220;₹21,135;23.7%;Yes;Muzaffarpur;Bihar
+CMT00844;DLR0211;ASM026;East;Kurlon;21-Apr-2025;26-Apr-2025;₹186,255;₹232,790;₹46,535;25.0%;No;Muzaffarpur;Bihar
+CMT00845;DLR0212;ASM026;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹292,162;₹221,688;₹-70,474;-24.1%;Yes;Patna;Bihar
+CMT00846;DLR0212;ASM026;East;Kurlon;07-Apr-2025;12-Apr-2025;₹282,615;₹203,724;₹-78,891;-27.9%;Yes;Patna;Bihar
+CMT00847;DLR0212;ASM026;East;Kurlon;14-Apr-2025;19-Apr-2025;₹109,277;₹122,747;₹13,470;12.3%;Yes;Patna;Bihar
+CMT00848;DLR0212;ASM026;East;Kurlon;21-Apr-2025;26-Apr-2025;₹137,498;₹86,029;₹-51,469;-37.4%;No;Patna;Bihar
+CMT00849;DLR0213;ASM026;East;Kurlon;31-Mar-2025;05-Apr-2025;₹143,554;₹162,790;₹19,236;13.4%;No;Ranchi;Jharkhand
+CMT00850;DLR0213;ASM026;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹269,401;₹210,910;₹-58,491;-21.7%;Yes;Ranchi;Jharkhand
+CMT00851;DLR0213;ASM026;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹209,694;₹135,716;₹-73,978;-35.3%;Yes;Ranchi;Jharkhand
+CMT00852;DLR0213;ASM026;East;Kurlon;21-Apr-2025;26-Apr-2025;₹259,715;₹204,858;₹-54,857;-21.1%;Yes;Ranchi;Jharkhand
+CMT00853;DLR0214;ASM027;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹43,628;₹45,772;₹2,144;4.9%;Yes;Patna;Bihar
+CMT00854;DLR0214;ASM027;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹260,774;₹245,606;₹-15,168;-5.8%;Yes;Patna;Bihar
+CMT00855;DLR0214;ASM027;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹224,957;₹267,869;₹42,912;19.1%;Yes;Patna;Bihar
+CMT00856;DLR0214;ASM027;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹57,754;₹63,695;₹5,941;10.3%;Yes;Patna;Bihar
+CMT00857;DLR0215;ASM027;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹191,732;₹164,458;₹-27,274;-14.2%;No;Jamshedpur;Jharkhand
+CMT00858;DLR0215;ASM027;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹224,714;₹280,583;₹55,869;24.9%;Yes;Jamshedpur;Jharkhand
+CMT00859;DLR0215;ASM027;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹233,951;₹238,462;₹4,511;1.9%;No;Jamshedpur;Jharkhand
+CMT00860;DLR0215;ASM027;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹111,633;₹102,687;₹-8,946;-8.0%;Yes;Jamshedpur;Jharkhand
+CMT00861;DLR0216;ASM027;East;Kurlon;31-Mar-2025;05-Apr-2025;₹212,935;₹197,896;₹-15,039;-7.1%;Yes;Gaya;Bihar
+CMT00862;DLR0216;ASM027;East;Kurlon;07-Apr-2025;12-Apr-2025;₹274,721;₹309,738;₹35,017;12.7%;No;Gaya;Bihar
+CMT00863;DLR0216;ASM027;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹240,510;₹246,802;₹6,292;2.6%;No;Gaya;Bihar
+CMT00864;DLR0216;ASM027;East;Kurlon;21-Apr-2025;26-Apr-2025;₹100,194;₹62,130;₹-38,064;-38.0%;Yes;Gaya;Bihar
+CMT00865;DLR0217;ASM027;East;Kurlon;31-Mar-2025;05-Apr-2025;₹165,268;₹165,655;₹387;0.2%;No;Muzaffarpur;Bihar
+CMT00866;DLR0217;ASM027;East;Kurlon;07-Apr-2025;12-Apr-2025;₹255,166;₹260,415;₹5,249;2.1%;No;Muzaffarpur;Bihar
+CMT00867;DLR0217;ASM027;East;Kurlon;14-Apr-2025;19-Apr-2025;₹262,460;₹310,298;₹47,838;18.2%;Yes;Muzaffarpur;Bihar
+CMT00868;DLR0217;ASM027;East;Kurlon;21-Apr-2025;26-Apr-2025;₹156,281;₹141,306;₹-14,975;-9.6%;Yes;Muzaffarpur;Bihar
+CMT00869;DLR0218;ASM027;East;Kurlon;31-Mar-2025;05-Apr-2025;₹121,758;₹134,411;₹12,653;10.4%;Yes;Gaya;Bihar
+CMT00870;DLR0218;ASM027;East;Kurlon;07-Apr-2025;12-Apr-2025;₹50,580;₹43,411;₹-7,169;-14.2%;Yes;Gaya;Bihar
+CMT00871;DLR0218;ASM027;East;Kurlon;14-Apr-2025;19-Apr-2025;₹198,661;₹157,104;₹-41,557;-20.9%;No;Gaya;Bihar
+CMT00872;DLR0218;ASM027;East;Kurlon;21-Apr-2025;26-Apr-2025;₹180,374;₹121,276;₹-59,098;-32.8%;Yes;Gaya;Bihar
+CMT00873;DLR0219;ASM027;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹242,343;₹193,030;₹-49,313;-20.3%;No;Gaya;Bihar
+CMT00874;DLR0219;ASM027;East;Kurlon;07-Apr-2025;12-Apr-2025;₹54,594;₹70,026;₹15,432;28.3%;Yes;Gaya;Bihar
+CMT00875;DLR0219;ASM027;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹234,530;₹144,890;₹-89,640;-38.2%;No;Gaya;Bihar
+CMT00876;DLR0219;ASM027;East;Kurlon;21-Apr-2025;26-Apr-2025;₹133,209;₹151,491;₹18,282;13.7%;No;Gaya;Bihar
+CMT00877;DLR0220;ASM027;East;Kurlon;31-Mar-2025;05-Apr-2025;₹205,865;₹262,412;₹56,547;27.5%;Yes;Muzaffarpur;Bihar
+CMT00878;DLR0220;ASM027;East;Kurlon;07-Apr-2025;12-Apr-2025;₹227,875;₹139,130;₹-88,745;-38.9%;No;Muzaffarpur;Bihar
+CMT00879;DLR0220;ASM027;East;Kurlon;14-Apr-2025;19-Apr-2025;₹149,876;₹112,112;₹-37,764;-25.2%;Yes;Muzaffarpur;Bihar
+CMT00880;DLR0220;ASM027;East;Kurlon;21-Apr-2025;26-Apr-2025;₹217,343;₹201,607;₹-15,736;-7.2%;Yes;Muzaffarpur;Bihar
+CMT00881;DLR0221;ASM027;East;Kurlon;31-Mar-2025;05-Apr-2025;₹44,480;₹54,920;₹10,440;23.5%;Yes;Muzaffarpur;Bihar
+CMT00882;DLR0221;ASM027;East;Kurlon;07-Apr-2025;12-Apr-2025;₹261,579;₹171,941;₹-89,638;-34.3%;Yes;Muzaffarpur;Bihar
+CMT00883;DLR0221;ASM027;East;Kurlon;14-Apr-2025;19-Apr-2025;₹62,825;₹40,199;₹-22,626;-36.0%;No;Muzaffarpur;Bihar
+CMT00884;DLR0221;ASM027;East;Kurlon;21-Apr-2025;26-Apr-2025;₹116,274;₹80,307;₹-35,967;-30.9%;Yes;Muzaffarpur;Bihar
+CMT00885;DLR0222;ASM027;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹213,876;₹148,803;₹-65,073;-30.4%;Yes;Ranchi;Jharkhand
+CMT00886;DLR0222;ASM027;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹259,797;₹275,067;₹15,270;5.9%;Yes;Ranchi;Jharkhand
+CMT00887;DLR0222;ASM027;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹177,991;₹109,702;₹-68,289;-38.4%;Yes;Ranchi;Jharkhand
+CMT00888;DLR0222;ASM027;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹264,029;₹209,690;₹-54,339;-20.6%;No;Ranchi;Jharkhand
+CMT00889;DLR0223;ASM027;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹116,911;₹75,129;₹-41,782;-35.7%;Yes;Patna;Bihar
+CMT00890;DLR0223;ASM027;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹297,600;₹342,336;₹44,736;15.0%;No;Patna;Bihar
+CMT00891;DLR0223;ASM027;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹101,376;₹83,650;₹-17,726;-17.5%;Yes;Patna;Bihar
+CMT00892;DLR0223;ASM027;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹103,020;₹86,068;₹-16,952;-16.5%;Yes;Patna;Bihar
+CMT00893;DLR0224;ASM028;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹208,010;₹160,359;₹-47,651;-22.9%;Yes;Dibrugarh;Assam
+CMT00894;DLR0224;ASM028;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹240,221;₹266,868;₹26,647;11.1%;No;Dibrugarh;Assam
+CMT00895;DLR0224;ASM028;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹126,730;₹79,414;₹-47,316;-37.3%;Yes;Dibrugarh;Assam
+CMT00896;DLR0224;ASM028;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹229,460;₹281,353;₹51,893;22.6%;No;Dibrugarh;Assam
+CMT00897;DLR0225;ASM028;East;Kurlon;31-Mar-2025;05-Apr-2025;₹282,885;₹241,517;₹-41,368;-14.6%;Yes;Rourkela;Odisha
+CMT00898;DLR0225;ASM028;East;Kurlon;07-Apr-2025;12-Apr-2025;₹160,257;₹196,673;₹36,416;22.7%;Yes;Rourkela;Odisha
+CMT00899;DLR0225;ASM028;East;Kurlon;14-Apr-2025;19-Apr-2025;₹269,502;₹323,887;₹54,385;20.2%;No;Rourkela;Odisha
+CMT00900;DLR0225;ASM028;East;Kurlon;21-Apr-2025;26-Apr-2025;₹252,970;₹284,499;₹31,529;12.5%;No;Rourkela;Odisha
+CMT00901;DLR0226;ASM028;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹132,437;₹146,898;₹14,461;10.9%;No;Cuttack;Odisha
+CMT00902;DLR0226;ASM028;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹80,556;₹66,956;₹-13,600;-16.9%;Yes;Cuttack;Odisha
+CMT00903;DLR0226;ASM028;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹84,704;₹106,745;₹22,041;26.0%;No;Cuttack;Odisha
+CMT00904;DLR0226;ASM028;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹184,391;₹217,694;₹33,303;18.1%;Yes;Cuttack;Odisha
+CMT00905;DLR0227;ASM028;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹160,052;₹184,888;₹24,836;15.5%;No;Cuttack;Odisha
+CMT00906;DLR0227;ASM028;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹53,468;₹35,160;₹-18,308;-34.2%;Yes;Cuttack;Odisha
+CMT00907;DLR0227;ASM028;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹251,139;₹207,750;₹-43,389;-17.3%;Yes;Cuttack;Odisha
+CMT00908;DLR0227;ASM028;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹263,372;₹187,114;₹-76,258;-29.0%;Yes;Cuttack;Odisha
+CMT00909;DLR0228;ASM028;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹194,399;₹218,904;₹24,505;12.6%;Yes;Rourkela;Odisha
+CMT00910;DLR0228;ASM028;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹202,834;₹160,568;₹-42,266;-20.8%;No;Rourkela;Odisha
+CMT00911;DLR0228;ASM028;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹239,435;₹285,706;₹46,271;19.3%;Yes;Rourkela;Odisha
+CMT00912;DLR0228;ASM028;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹125,919;₹152,885;₹26,966;21.4%;Yes;Rourkela;Odisha
+CMT00913;DLR0229;ASM028;East;Kurlon;31-Mar-2025;05-Apr-2025;₹246,186;₹255,275;₹9,089;3.7%;Yes;Rourkela;Odisha
+CMT00914;DLR0229;ASM028;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹217,902;₹263,965;₹46,063;21.1%;Yes;Rourkela;Odisha
+CMT00915;DLR0229;ASM028;East;Kurlon;14-Apr-2025;19-Apr-2025;₹55,786;₹65,490;₹9,704;17.4%;Yes;Rourkela;Odisha
+CMT00916;DLR0229;ASM028;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹49,973;₹45,293;₹-4,680;-9.4%;No;Rourkela;Odisha
+CMT00917;DLR0230;ASM028;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹108,741;₹123,064;₹14,323;13.2%;Yes;Dibrugarh;Assam
+CMT00918;DLR0230;ASM028;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹189,513;₹208,492;₹18,979;10.0%;Yes;Dibrugarh;Assam
+CMT00919;DLR0230;ASM028;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹114,152;₹79,957;₹-34,195;-30.0%;No;Dibrugarh;Assam
+CMT00920;DLR0230;ASM028;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹233,933;₹192,740;₹-41,193;-17.6%;Yes;Dibrugarh;Assam
+CMT00921;DLR0231;ASM029;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹98,032;₹116,266;₹18,234;18.6%;No;Guwahati;Assam
+CMT00922;DLR0231;ASM029;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹129,314;₹83,851;₹-45,463;-35.2%;Yes;Guwahati;Assam
+CMT00923;DLR0231;ASM029;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹217,134;₹273,396;₹56,262;25.9%;Yes;Guwahati;Assam
+CMT00924;DLR0231;ASM029;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹138,334;₹151,310;₹12,976;9.4%;Yes;Guwahati;Assam
+CMT00925;DLR0232;ASM029;East;Kurlon;31-Mar-2025;05-Apr-2025;₹82,211;₹84,719;₹2,508;3.1%;Yes;Bhubaneswar;Odisha
+CMT00926;DLR0232;ASM029;East;Kurlon;07-Apr-2025;12-Apr-2025;₹58,434;₹47,834;₹-10,600;-18.1%;No;Bhubaneswar;Odisha
+CMT00927;DLR0232;ASM029;East;Kurlon;14-Apr-2025;19-Apr-2025;₹153,871;₹172,871;₹19,000;12.3%;Yes;Bhubaneswar;Odisha
+CMT00928;DLR0232;ASM029;East;Kurlon;21-Apr-2025;26-Apr-2025;₹111,072;₹71,273;₹-39,799;-35.8%;Yes;Bhubaneswar;Odisha
+CMT00929;DLR0233;ASM029;East;Kurlon;31-Mar-2025;05-Apr-2025;₹76,893;₹47,342;₹-29,551;-38.4%;Yes;Bhubaneswar;Odisha
+CMT00930;DLR0233;ASM029;East;Kurlon;07-Apr-2025;12-Apr-2025;₹93,606;₹73,426;₹-20,180;-21.6%;Yes;Bhubaneswar;Odisha
+CMT00931;DLR0233;ASM029;East;Kurlon;14-Apr-2025;19-Apr-2025;₹59,983;₹38,884;₹-21,099;-35.2%;No;Bhubaneswar;Odisha
+CMT00932;DLR0233;ASM029;East;Kurlon;21-Apr-2025;26-Apr-2025;₹170,594;₹165,118;₹-5,476;-3.2%;Yes;Bhubaneswar;Odisha
+CMT00933;DLR0234;ASM029;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹157,656;₹110,476;₹-47,180;-29.9%;Yes;Bhubaneswar;Odisha
+CMT00934;DLR0234;ASM029;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹210,578;₹182,713;₹-27,865;-13.2%;Yes;Bhubaneswar;Odisha
+CMT00935;DLR0234;ASM029;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹198,133;₹242,746;₹44,613;22.5%;Yes;Bhubaneswar;Odisha
+CMT00936;DLR0234;ASM029;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹212,755;₹160,195;₹-52,560;-24.7%;No;Bhubaneswar;Odisha
+CMT00937;DLR0235;ASM029;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹50,765;₹40,652;₹-10,113;-19.9%;Yes;Bhubaneswar;Odisha
+CMT00938;DLR0235;ASM029;East;Kurlon;07-Apr-2025;12-Apr-2025;₹62,289;₹72,449;₹10,160;16.3%;Yes;Bhubaneswar;Odisha
+CMT00939;DLR0235;ASM029;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹104,280;₹77,337;₹-26,943;-25.8%;Yes;Bhubaneswar;Odisha
+CMT00940;DLR0235;ASM029;East;Kurlon;21-Apr-2025;26-Apr-2025;₹172,278;₹201,675;₹29,397;17.1%;Yes;Bhubaneswar;Odisha
+CMT00941;DLR0236;ASM029;East;Kurlon;31-Mar-2025;05-Apr-2025;₹62,763;₹60,905;₹-1,858;-3.0%;Yes;Bhubaneswar;Odisha
+CMT00942;DLR0236;ASM029;East;Kurlon;07-Apr-2025;12-Apr-2025;₹150,005;₹158,537;₹8,532;5.7%;Yes;Bhubaneswar;Odisha
+CMT00943;DLR0236;ASM029;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹214,317;₹155,704;₹-58,613;-27.3%;No;Bhubaneswar;Odisha
+CMT00944;DLR0236;ASM029;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹198,568;₹246,744;₹48,176;24.3%;Yes;Bhubaneswar;Odisha
+CMT00945;DLR0237;ASM029;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹163,529;₹202,353;₹38,824;23.7%;No;Rourkela;Odisha
+CMT00946;DLR0237;ASM029;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹52,656;₹58,543;₹5,887;11.2%;No;Rourkela;Odisha
+CMT00947;DLR0237;ASM029;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹278,159;₹179,904;₹-98,255;-35.3%;No;Rourkela;Odisha
+CMT00948;DLR0237;ASM029;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹102,991;₹128,827;₹25,836;25.1%;Yes;Rourkela;Odisha
+CMT00949;DLR0238;ASM030;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹230,019;₹295,231;₹65,212;28.4%;Yes;Bhubaneswar;Odisha
+CMT00950;DLR0238;ASM030;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹170,723;₹214,714;₹43,991;25.8%;Yes;Bhubaneswar;Odisha
+CMT00951;DLR0238;ASM030;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹159,254;₹122,325;₹-36,929;-23.2%;Yes;Bhubaneswar;Odisha
+CMT00952;DLR0238;ASM030;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹129,671;₹147,263;₹17,592;13.6%;Yes;Bhubaneswar;Odisha
+CMT00953;DLR0239;ASM030;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹138,952;₹113,635;₹-25,317;-18.2%;Yes;Dibrugarh;Assam
+CMT00954;DLR0239;ASM030;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹118,327;₹98,398;₹-19,929;-16.8%;Yes;Dibrugarh;Assam
+CMT00955;DLR0239;ASM030;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹94,533;₹73,275;₹-21,258;-22.5%;No;Dibrugarh;Assam
+CMT00956;DLR0239;ASM030;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹69,052;₹71,079;₹2,027;2.9%;No;Dibrugarh;Assam
+CMT00957;DLR0240;ASM030;East;Kurlon;31-Mar-2025;05-Apr-2025;₹105,567;₹78,270;₹-27,297;-25.9%;No;Guwahati;Assam
+CMT00958;DLR0240;ASM030;East;Kurlon;07-Apr-2025;12-Apr-2025;₹229,246;₹155,366;₹-73,880;-32.2%;Yes;Guwahati;Assam
+CMT00959;DLR0240;ASM030;East;Kurlon;14-Apr-2025;19-Apr-2025;₹76,624;₹66,453;₹-10,171;-13.3%;Yes;Guwahati;Assam
+CMT00960;DLR0240;ASM030;East;Kurlon;21-Apr-2025;26-Apr-2025;₹190,522;₹156,341;₹-34,181;-17.9%;Yes;Guwahati;Assam
+CMT00961;DLR0241;ASM030;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹101,614;₹119,478;₹17,864;17.6%;No;Rourkela;Odisha
+CMT00962;DLR0241;ASM030;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹202,075;₹224,729;₹22,654;11.2%;Yes;Rourkela;Odisha
+CMT00963;DLR0241;ASM030;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹90,368;₹97,941;₹7,573;8.4%;Yes;Rourkela;Odisha
+CMT00964;DLR0241;ASM030;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹211,127;₹266,513;₹55,386;26.2%;Yes;Rourkela;Odisha
+CMT00965;DLR0242;ASM030;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹93,942;₹80,382;₹-13,560;-14.4%;No;Guwahati;Assam
+CMT00966;DLR0242;ASM030;East;Sleepwell;07-Apr-2025;12-Apr-2025;₹297,791;₹193,231;₹-104,560;-35.1%;No;Guwahati;Assam
+CMT00967;DLR0242;ASM030;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹176,320;₹144,658;₹-31,662;-18.0%;No;Guwahati;Assam
+CMT00968;DLR0242;ASM030;East;Sleepwell;21-Apr-2025;26-Apr-2025;₹245,905;₹152,447;₹-93,458;-38.0%;Yes;Guwahati;Assam
+CMT00969;DLR0243;ASM030;East;Sleepwell;31-Mar-2025;05-Apr-2025;₹77,553;₹66,971;₹-10,582;-13.6%;Yes;Guwahati;Assam
+CMT00970;DLR0243;ASM030;East;Kurlon;07-Apr-2025;12-Apr-2025;₹76,336;₹88,564;₹12,228;16.0%;Yes;Guwahati;Assam
+CMT00971;DLR0243;ASM030;East;Sleepwell;14-Apr-2025;19-Apr-2025;₹141,058;₹128,082;₹-12,976;-9.2%;Yes;Guwahati;Assam
+CMT00972;DLR0243;ASM030;East;Kurlon;21-Apr-2025;26-Apr-2025;₹205,738;₹267,326;₹61,588;29.9%;Yes;Guwahati;Assam
+CMT00973;DLR0244;ASM030;East;Kurlon;31-Mar-2025;05-Apr-2025;₹253,638;₹242,206;₹-11,432;-4.5%;Yes;Bhubaneswar;Odisha
+CMT00974;DLR0244;ASM030;East;Kurlon;07-Apr-2025;12-Apr-2025;₹81,205;₹54,825;₹-26,380;-32.5%;Yes;Bhubaneswar;Odisha
+CMT00975;DLR0244;ASM030;East;Kurlon;14-Apr-2025;19-Apr-2025;₹291,444;₹233,141;₹-58,303;-20.0%;Yes;Bhubaneswar;Odisha
+CMT00976;DLR0244;ASM030;East;Kurlon;21-Apr-2025;26-Apr-2025;₹232,613;₹300,564;₹67,951;29.2%;No;Bhubaneswar;Odisha
+CMT00977;DLR0245;ASM030;East;Kurlon;31-Mar-2025;05-Apr-2025;₹75,601;₹69,342;₹-6,259;-8.3%;No;Bhubaneswar;Odisha
+CMT00978;DLR0245;ASM030;East;Kurlon;07-Apr-2025;12-Apr-2025;₹158,911;₹123,072;₹-35,839;-22.6%;Yes;Bhubaneswar;Odisha
+CMT00979;DLR0245;ASM030;East;Kurlon;14-Apr-2025;19-Apr-2025;₹192,864;₹153,772;₹-39,092;-20.3%;Yes;Bhubaneswar;Odisha
+CMT00980;DLR0245;ASM030;East;Kurlon;21-Apr-2025;26-Apr-2025;₹188,579;₹156,338;₹-32,241;-17.1%;Yes;Bhubaneswar;Odisha
+CMT00981;DLR0246;ASM031;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹280,707;₹201,607;₹-79,100;-28.2%;Yes;Jabalpur;Madhya Pradesh
+CMT00982;DLR0246;ASM031;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹214,770;₹133,909;₹-80,861;-37.7%;Yes;Jabalpur;Madhya Pradesh
+CMT00983;DLR0246;ASM031;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹234,124;₹271,191;₹37,067;15.8%;Yes;Jabalpur;Madhya Pradesh
+CMT00984;DLR0246;ASM031;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹172,971;₹178,852;₹5,881;3.4%;Yes;Jabalpur;Madhya Pradesh
+CMT00985;DLR0247;ASM031;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹161,135;₹183,353;₹22,218;13.8%;Yes;Jabalpur;Madhya Pradesh
+CMT00986;DLR0247;ASM031;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹183,182;₹133,084;₹-50,098;-27.3%;No;Jabalpur;Madhya Pradesh
+CMT00987;DLR0247;ASM031;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹298,569;₹339,340;₹40,771;13.7%;No;Jabalpur;Madhya Pradesh
+CMT00988;DLR0247;ASM031;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹215,609;₹263,740;₹48,131;22.3%;No;Jabalpur;Madhya Pradesh
+CMT00989;DLR0248;ASM031;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹133,909;₹169,554;₹35,645;26.6%;Yes;Gwalior;Madhya Pradesh
+CMT00990;DLR0248;ASM031;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹217,916;₹241,376;₹23,460;10.8%;No;Gwalior;Madhya Pradesh
+CMT00991;DLR0248;ASM031;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹192,666;₹124,665;₹-68,001;-35.3%;No;Gwalior;Madhya Pradesh
+CMT00992;DLR0248;ASM031;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹223,603;₹225,567;₹1,964;0.9%;Yes;Gwalior;Madhya Pradesh
+CMT00993;DLR0249;ASM031;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹259,207;₹303,673;₹44,466;17.2%;No;Gwalior;Madhya Pradesh
+CMT00994;DLR0249;ASM031;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹116,862;₹151,792;₹34,930;29.9%;Yes;Gwalior;Madhya Pradesh
+CMT00995;DLR0249;ASM031;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹105,908;₹120,440;₹14,532;13.7%;Yes;Gwalior;Madhya Pradesh
+CMT00996;DLR0249;ASM031;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹102,457;₹120,619;₹18,162;17.7%;Yes;Gwalior;Madhya Pradesh
+CMT00997;DLR0250;ASM031;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹47,909;₹37,391;₹-10,518;-22.0%;Yes;Bhopal;Madhya Pradesh
+CMT00998;DLR0250;ASM031;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹84,531;₹68,657;₹-15,874;-18.8%;Yes;Bhopal;Madhya Pradesh
+CMT00999;DLR0250;ASM031;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹296,453;₹359,666;₹63,213;21.3%;No;Bhopal;Madhya Pradesh
+CMT01000;DLR0250;ASM031;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹177,971;₹153,584;₹-24,387;-13.7%;No;Bhopal;Madhya Pradesh
+CMT01001;DLR0251;ASM031;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹135,807;₹112,877;₹-22,930;-16.9%;Yes;Jabalpur;Madhya Pradesh
+CMT01002;DLR0251;ASM031;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹273,460;₹165,863;₹-107,597;-39.3%;Yes;Jabalpur;Madhya Pradesh
+CMT01003;DLR0251;ASM031;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹171,624;₹173,605;₹1,981;1.2%;Yes;Jabalpur;Madhya Pradesh
+CMT01004;DLR0251;ASM031;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹197,054;₹213,063;₹16,009;8.1%;Yes;Jabalpur;Madhya Pradesh
+CMT01005;DLR0252;ASM032;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹72,750;₹89,140;₹16,390;22.5%;Yes;Indore;Madhya Pradesh
+CMT01006;DLR0252;ASM032;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹138,500;₹126,865;₹-11,635;-8.4%;Yes;Indore;Madhya Pradesh
+CMT01007;DLR0252;ASM032;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹236,243;₹296,088;₹59,845;25.3%;No;Indore;Madhya Pradesh
+CMT01008;DLR0252;ASM032;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹237,505;₹180,493;₹-57,012;-24.0%;Yes;Indore;Madhya Pradesh
+CMT01009;DLR0253;ASM032;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹77,552;₹87,722;₹10,170;13.1%;Yes;Indore;Madhya Pradesh
+CMT01010;DLR0253;ASM032;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹234,747;₹161,910;₹-72,837;-31.0%;Yes;Indore;Madhya Pradesh
+CMT01011;DLR0253;ASM032;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹249,048;₹269,926;₹20,878;8.4%;Yes;Indore;Madhya Pradesh
+CMT01012;DLR0253;ASM032;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹166,761;₹205,152;₹38,391;23.0%;No;Indore;Madhya Pradesh
+CMT01013;DLR0254;ASM032;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹169,836;₹130,590;₹-39,246;-23.1%;No;Jabalpur;Madhya Pradesh
+CMT01014;DLR0254;ASM032;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹262,983;₹235,724;₹-27,259;-10.4%;No;Jabalpur;Madhya Pradesh
+CMT01015;DLR0254;ASM032;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹105,061;₹70,820;₹-34,241;-32.6%;Yes;Jabalpur;Madhya Pradesh
+CMT01016;DLR0254;ASM032;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹98,080;₹104,409;₹6,329;6.5%;Yes;Jabalpur;Madhya Pradesh
+CMT01017;DLR0255;ASM032;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹235,697;₹221,821;₹-13,876;-5.9%;No;Jabalpur;Madhya Pradesh
+CMT01018;DLR0255;ASM032;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹235,495;₹155,770;₹-79,725;-33.9%;Yes;Jabalpur;Madhya Pradesh
+CMT01019;DLR0255;ASM032;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹166,204;₹137,372;₹-28,832;-17.3%;Yes;Jabalpur;Madhya Pradesh
+CMT01020;DLR0255;ASM032;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹130,521;₹104,678;₹-25,843;-19.8%;No;Jabalpur;Madhya Pradesh
+CMT01021;DLR0256;ASM032;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹171,815;₹188,677;₹16,862;9.8%;No;Bhopal;Madhya Pradesh
+CMT01022;DLR0256;ASM032;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹269,106;₹199,368;₹-69,738;-25.9%;Yes;Bhopal;Madhya Pradesh
+CMT01023;DLR0256;ASM032;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹239,303;₹237,647;₹-1,656;-0.7%;Yes;Bhopal;Madhya Pradesh
+CMT01024;DLR0256;ASM032;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹168,420;₹182,076;₹13,656;8.1%;No;Bhopal;Madhya Pradesh
+CMT01025;DLR0257;ASM032;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹128,722;₹160,168;₹31,446;24.4%;Yes;Gwalior;Madhya Pradesh
+CMT01026;DLR0257;ASM032;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹218,272;₹138,943;₹-79,329;-36.3%;Yes;Gwalior;Madhya Pradesh
+CMT01027;DLR0257;ASM032;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹176,595;₹221,604;₹45,009;25.5%;Yes;Gwalior;Madhya Pradesh
+CMT01028;DLR0257;ASM032;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹131,101;₹111,567;₹-19,534;-14.9%;Yes;Gwalior;Madhya Pradesh
+CMT01029;DLR0258;ASM032;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹68,786;₹74,618;₹5,832;8.5%;Yes;Bhopal;Madhya Pradesh
+CMT01030;DLR0258;ASM032;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹259,113;₹230,899;₹-28,214;-10.9%;Yes;Bhopal;Madhya Pradesh
+CMT01031;DLR0258;ASM032;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹61,220;₹73,569;₹12,349;20.2%;Yes;Bhopal;Madhya Pradesh
+CMT01032;DLR0258;ASM032;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹186,716;₹240,870;₹54,154;29.0%;Yes;Bhopal;Madhya Pradesh
+CMT01033;DLR0259;ASM032;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹296,993;₹187,166;₹-109,827;-37.0%;Yes;Jabalpur;Madhya Pradesh
+CMT01034;DLR0259;ASM032;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹284,900;₹319,768;₹34,868;12.2%;Yes;Jabalpur;Madhya Pradesh
+CMT01035;DLR0259;ASM032;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹146,779;₹153,744;₹6,965;4.7%;No;Jabalpur;Madhya Pradesh
+CMT01036;DLR0259;ASM032;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹271,370;₹233,201;₹-38,169;-14.1%;No;Jabalpur;Madhya Pradesh
+CMT01037;DLR0260;ASM032;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹148,349;₹101,114;₹-47,235;-31.8%;Yes;Bhopal;Madhya Pradesh
+CMT01038;DLR0260;ASM032;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹97,431;₹72,579;₹-24,852;-25.5%;Yes;Bhopal;Madhya Pradesh
+CMT01039;DLR0260;ASM032;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹148,875;₹191,886;₹43,011;28.9%;Yes;Bhopal;Madhya Pradesh
+CMT01040;DLR0260;ASM032;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹74,524;₹58,319;₹-16,205;-21.7%;Yes;Bhopal;Madhya Pradesh
+CMT01041;DLR0261;ASM033;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹284,083;₹185,292;₹-98,791;-34.8%;Yes;Varanasi;Uttar Pradesh
+CMT01042;DLR0261;ASM033;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹137,830;₹120,800;₹-17,030;-12.4%;Yes;Varanasi;Uttar Pradesh
+CMT01043;DLR0261;ASM033;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹57,662;₹58,551;₹889;1.5%;Yes;Varanasi;Uttar Pradesh
+CMT01044;DLR0261;ASM033;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹288,721;₹202,603;₹-86,118;-29.8%;No;Varanasi;Uttar Pradesh
+CMT01045;DLR0262;ASM033;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹152,631;₹188,114;₹35,483;23.2%;Yes;Bilaspur;Chhattisgarh
+CMT01046;DLR0262;ASM033;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹261,685;₹292,394;₹30,709;11.7%;Yes;Bilaspur;Chhattisgarh
+CMT01047;DLR0262;ASM033;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹186,287;₹221,244;₹34,957;18.8%;No;Bilaspur;Chhattisgarh
+CMT01048;DLR0262;ASM033;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹269,993;₹235,294;₹-34,699;-12.9%;Yes;Bilaspur;Chhattisgarh
+CMT01049;DLR0263;ASM033;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹185,082;₹150,457;₹-34,625;-18.7%;Yes;Raipur;Chhattisgarh
+CMT01050;DLR0263;ASM033;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹189,702;₹213,901;₹24,199;12.8%;No;Raipur;Chhattisgarh
+CMT01051;DLR0263;ASM033;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹204,488;₹209,510;₹5,022;2.5%;Yes;Raipur;Chhattisgarh
+CMT01052;DLR0263;ASM033;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹233,862;₹172,762;₹-61,100;-26.1%;No;Raipur;Chhattisgarh
+CMT01053;DLR0264;ASM033;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹151,373;₹189,337;₹37,964;25.1%;Yes;Lucknow;Uttar Pradesh
+CMT01054;DLR0264;ASM033;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹131,096;₹93,527;₹-37,569;-28.7%;No;Lucknow;Uttar Pradesh
+CMT01055;DLR0264;ASM033;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹53,356;₹41,719;₹-11,637;-21.8%;Yes;Lucknow;Uttar Pradesh
+CMT01056;DLR0264;ASM033;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹141,890;₹141,817;₹-73;-0.1%;Yes;Lucknow;Uttar Pradesh
+CMT01057;DLR0265;ASM033;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹87,298;₹98,938;₹11,640;13.3%;Yes;Raipur;Chhattisgarh
+CMT01058;DLR0265;ASM033;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹105,651;₹73,237;₹-32,414;-30.7%;Yes;Raipur;Chhattisgarh
+CMT01059;DLR0265;ASM033;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹75,164;₹70,494;₹-4,670;-6.2%;No;Raipur;Chhattisgarh
+CMT01060;DLR0265;ASM033;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹280,311;₹309,167;₹28,856;10.3%;Yes;Raipur;Chhattisgarh
+CMT01061;DLR0266;ASM033;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹167,888;₹146,619;₹-21,269;-12.7%;Yes;Bilaspur;Chhattisgarh
+CMT01062;DLR0266;ASM033;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹237,432;₹243,167;₹5,735;2.4%;No;Bilaspur;Chhattisgarh
+CMT01063;DLR0266;ASM033;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹256,398;₹244,010;₹-12,388;-4.8%;Yes;Bilaspur;Chhattisgarh
+CMT01064;DLR0266;ASM033;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹103,888;₹96,271;₹-7,617;-7.3%;No;Bilaspur;Chhattisgarh
+CMT01065;DLR0267;ASM033;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹210,809;₹128,990;₹-81,819;-38.8%;No;Allahabad;Uttar Pradesh
+CMT01066;DLR0267;ASM033;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹135,111;₹144,183;₹9,072;6.7%;Yes;Allahabad;Uttar Pradesh
+CMT01067;DLR0267;ASM033;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹252,940;₹220,516;₹-32,424;-12.8%;Yes;Allahabad;Uttar Pradesh
+CMT01068;DLR0267;ASM033;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹246,600;₹173,836;₹-72,764;-29.5%;Yes;Allahabad;Uttar Pradesh
+CMT01069;DLR0268;ASM033;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹43,164;₹38,384;₹-4,780;-11.1%;Yes;Bilaspur;Chhattisgarh
+CMT01070;DLR0268;ASM033;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹149,360;₹138,802;₹-10,558;-7.1%;No;Bilaspur;Chhattisgarh
+CMT01071;DLR0268;ASM033;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹233,175;₹197,487;₹-35,688;-15.3%;Yes;Bilaspur;Chhattisgarh
+CMT01072;DLR0268;ASM033;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹137,966;₹120,598;₹-17,368;-12.6%;No;Bilaspur;Chhattisgarh
+CMT01073;DLR0269;ASM033;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹115,846;₹82,985;₹-32,861;-28.4%;No;Allahabad;Uttar Pradesh
+CMT01074;DLR0269;ASM033;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹176,534;₹144,152;₹-32,382;-18.3%;Yes;Allahabad;Uttar Pradesh
+CMT01075;DLR0269;ASM033;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹40,489;₹46,946;₹6,457;15.9%;Yes;Allahabad;Uttar Pradesh
+CMT01076;DLR0269;ASM033;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹259,701;₹332,947;₹73,246;28.2%;Yes;Allahabad;Uttar Pradesh
+CMT01077;DLR0270;ASM034;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹96,908;₹116,154;₹19,246;19.9%;Yes;Bilaspur;Chhattisgarh
+CMT01078;DLR0270;ASM034;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹162,886;₹120,904;₹-41,982;-25.8%;Yes;Bilaspur;Chhattisgarh
+CMT01079;DLR0270;ASM034;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹237,236;₹163,508;₹-73,728;-31.1%;No;Bilaspur;Chhattisgarh
+CMT01080;DLR0270;ASM034;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹85,643;₹93,917;₹8,274;9.7%;Yes;Bilaspur;Chhattisgarh
+CMT01081;DLR0271;ASM034;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹266,721;₹289,748;₹23,027;8.6%;Yes;Allahabad;Uttar Pradesh
+CMT01082;DLR0271;ASM034;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹94,268;₹105,929;₹11,661;12.4%;Yes;Allahabad;Uttar Pradesh
+CMT01083;DLR0271;ASM034;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹73,377;₹79,133;₹5,756;7.8%;Yes;Allahabad;Uttar Pradesh
+CMT01084;DLR0271;ASM034;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹246,319;₹206,680;₹-39,639;-16.1%;Yes;Allahabad;Uttar Pradesh
+CMT01085;DLR0272;ASM034;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹61,197;₹41,684;₹-19,513;-31.9%;No;Bilaspur;Chhattisgarh
+CMT01086;DLR0272;ASM034;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹221,010;₹249,068;₹28,058;12.7%;Yes;Bilaspur;Chhattisgarh
+CMT01087;DLR0272;ASM034;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹293,058;₹225,650;₹-67,408;-23.0%;No;Bilaspur;Chhattisgarh
+CMT01088;DLR0272;ASM034;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹40,866;₹44,164;₹3,298;8.1%;Yes;Bilaspur;Chhattisgarh
+CMT01089;DLR0273;ASM034;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹264,643;₹311,483;₹46,840;17.7%;No;Lucknow;Uttar Pradesh
+CMT01090;DLR0273;ASM034;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹228,710;₹230,513;₹1,803;0.8%;No;Lucknow;Uttar Pradesh
+CMT01091;DLR0273;ASM034;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹214,639;₹276,772;₹62,133;28.9%;Yes;Lucknow;Uttar Pradesh
+CMT01092;DLR0273;ASM034;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹213,360;₹138,038;₹-75,322;-35.3%;Yes;Lucknow;Uttar Pradesh
+CMT01093;DLR0274;ASM034;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹92,394;₹114,839;₹22,445;24.3%;No;Allahabad;Uttar Pradesh
+CMT01094;DLR0274;ASM034;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹269,276;₹173,643;₹-95,633;-35.5%;Yes;Allahabad;Uttar Pradesh
+CMT01095;DLR0274;ASM034;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹64,611;₹68,429;₹3,818;5.9%;Yes;Allahabad;Uttar Pradesh
+CMT01096;DLR0274;ASM034;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹171,731;₹194,652;₹22,921;13.3%;Yes;Allahabad;Uttar Pradesh
+CMT01097;DLR0275;ASM034;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹166,989;₹193,142;₹26,153;15.7%;Yes;Lucknow;Uttar Pradesh
+CMT01098;DLR0275;ASM034;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹252,215;₹317,155;₹64,940;25.7%;No;Lucknow;Uttar Pradesh
+CMT01099;DLR0275;ASM034;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹142,578;₹127,853;₹-14,725;-10.3%;Yes;Lucknow;Uttar Pradesh
+CMT01100;DLR0275;ASM034;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹99,909;₹87,380;₹-12,529;-12.5%;No;Lucknow;Uttar Pradesh
+CMT01101;DLR0276;ASM034;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹286,025;₹295,084;₹9,059;3.2%;Yes;Raipur;Chhattisgarh
+CMT01102;DLR0276;ASM034;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹172,938;₹112,677;₹-60,261;-34.8%;Yes;Raipur;Chhattisgarh
+CMT01103;DLR0276;ASM034;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹148,565;₹188,107;₹39,542;26.6%;No;Raipur;Chhattisgarh
+CMT01104;DLR0276;ASM034;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹175,114;₹139,376;₹-35,738;-20.4%;Yes;Raipur;Chhattisgarh
+CMT01105;DLR0277;ASM034;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹92,704;₹119,034;₹26,330;28.4%;Yes;Allahabad;Uttar Pradesh
+CMT01106;DLR0277;ASM034;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹200,198;₹127,020;₹-73,178;-36.6%;Yes;Allahabad;Uttar Pradesh
+CMT01107;DLR0277;ASM034;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹215,071;₹229,010;₹13,939;6.5%;Yes;Allahabad;Uttar Pradesh
+CMT01108;DLR0277;ASM034;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹298,969;₹387,231;₹88,262;29.5%;Yes;Allahabad;Uttar Pradesh
+CMT01109;DLR0278;ASM035;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹168,599;₹143,791;₹-24,808;-14.7%;Yes;Varanasi;Uttar Pradesh
+CMT01110;DLR0278;ASM035;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹205,921;₹222,795;₹16,874;8.2%;No;Varanasi;Uttar Pradesh
+CMT01111;DLR0278;ASM035;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹234,580;₹158,425;₹-76,155;-32.5%;Yes;Varanasi;Uttar Pradesh
+CMT01112;DLR0278;ASM035;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹80,711;₹88,567;₹7,856;9.7%;No;Varanasi;Uttar Pradesh
+CMT01113;DLR0279;ASM035;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹129,902;₹89,411;₹-40,491;-31.2%;No;Varanasi;Uttar Pradesh
+CMT01114;DLR0279;ASM035;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹126,513;₹112,620;₹-13,893;-11.0%;No;Varanasi;Uttar Pradesh
+CMT01115;DLR0279;ASM035;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹205,507;₹172,546;₹-32,961;-16.0%;Yes;Varanasi;Uttar Pradesh
+CMT01116;DLR0279;ASM035;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹136,771;₹120,627;₹-16,144;-11.8%;No;Varanasi;Uttar Pradesh
+CMT01117;DLR0280;ASM035;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹56,144;₹51,610;₹-4,534;-8.1%;Yes;Varanasi;Uttar Pradesh
+CMT01118;DLR0280;ASM035;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹223,765;₹268,671;₹44,906;20.1%;Yes;Varanasi;Uttar Pradesh
+CMT01119;DLR0280;ASM035;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹79,783;₹63,732;₹-16,051;-20.1%;No;Varanasi;Uttar Pradesh
+CMT01120;DLR0280;ASM035;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹198,238;₹128,968;₹-69,270;-34.9%;Yes;Varanasi;Uttar Pradesh
+CMT01121;DLR0281;ASM035;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹249,537;₹276,052;₹26,515;10.6%;No;Bilaspur;Chhattisgarh
+CMT01122;DLR0281;ASM035;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹102,379;₹97,810;₹-4,569;-4.5%;Yes;Bilaspur;Chhattisgarh
+CMT01123;DLR0281;ASM035;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹278,373;₹167,798;₹-110,575;-39.7%;No;Bilaspur;Chhattisgarh
+CMT01124;DLR0281;ASM035;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹59,355;₹49,241;₹-10,114;-17.0%;Yes;Bilaspur;Chhattisgarh
+CMT01125;DLR0282;ASM035;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹193,905;₹179,704;₹-14,201;-7.3%;Yes;Lucknow;Uttar Pradesh
+CMT01126;DLR0282;ASM035;Central;Sleepwell;07-Apr-2025;12-Apr-2025;₹148,437;₹116,934;₹-31,503;-21.2%;Yes;Lucknow;Uttar Pradesh
+CMT01127;DLR0282;ASM035;Central;Sleepwell;14-Apr-2025;19-Apr-2025;₹104,511;₹91,966;₹-12,545;-12.0%;Yes;Lucknow;Uttar Pradesh
+CMT01128;DLR0282;ASM035;Central;Sleepwell;21-Apr-2025;26-Apr-2025;₹147,009;₹176,408;₹29,399;20.0%;Yes;Lucknow;Uttar Pradesh
+CMT01129;DLR0283;ASM035;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹148,509;₹176,339;₹27,830;18.7%;Yes;Allahabad;Uttar Pradesh
+CMT01130;DLR0283;ASM035;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹173,206;₹213,313;₹40,107;23.2%;Yes;Allahabad;Uttar Pradesh
+CMT01131;DLR0283;ASM035;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹291,345;₹202,110;₹-89,235;-30.6%;Yes;Allahabad;Uttar Pradesh
+CMT01132;DLR0283;ASM035;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹68,448;₹81,300;₹12,852;18.8%;No;Allahabad;Uttar Pradesh
+CMT01133;DLR0284;ASM035;Central;Sleepwell;31-Mar-2025;05-Apr-2025;₹125,928;₹133,431;₹7,503;6.0%;Yes;Lucknow;Uttar Pradesh
+CMT01134;DLR0284;ASM035;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹187,514;₹152,532;₹-34,982;-18.7%;No;Lucknow;Uttar Pradesh
+CMT01135;DLR0284;ASM035;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹244,130;₹197,147;₹-46,983;-19.2%;No;Lucknow;Uttar Pradesh
+CMT01136;DLR0284;ASM035;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹265,017;₹218,344;₹-46,673;-17.6%;Yes;Lucknow;Uttar Pradesh
+CMT01137;DLR0285;ASM035;Central;Kurlon;31-Mar-2025;05-Apr-2025;₹266,345;₹233,467;₹-32,878;-12.3%;No;Lucknow;Uttar Pradesh
+CMT01138;DLR0285;ASM035;Central;Kurlon;07-Apr-2025;12-Apr-2025;₹271,056;₹207,737;₹-63,319;-23.4%;No;Lucknow;Uttar Pradesh
+CMT01139;DLR0285;ASM035;Central;Kurlon;14-Apr-2025;19-Apr-2025;₹180,523;₹214,997;₹34,474;19.1%;Yes;Lucknow;Uttar Pradesh
+CMT01140;DLR0285;ASM035;Central;Kurlon;21-Apr-2025;26-Apr-2025;₹203,927;₹170,881;₹-33,046;-16.2%;No;Lucknow;Uttar Pradesh

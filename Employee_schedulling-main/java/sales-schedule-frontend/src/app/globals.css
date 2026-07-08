@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #fafaf7;
+  --foreground: #1e293b;
+  --card: #f5f0e8;
+  --accent: #c4a574;
+  --sage: #8da399;
+  --dusty: #7b9eb5;
+}
+
+html.dark {
+  --background: #0f172a;
+  --foreground: #e2e8f0;
+  --card: #1e293b;
+  --accent: #d4a574;
+  --sage: #94b5a0;
+  --dusty: #8eb4d4;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}

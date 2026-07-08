@@ -1,0 +1,17 @@
+RSM — Monthly Activity & Performance;;;;;;;;;;;;;;;;;;;;;;
+Region-wise RSM Data | Apr-2025;;;;;;;;;;;;;;;;;;;;;;
+RSM_ID;Name;Region;Zone;CH_ID;Mobile;Email;Month;Beat_Visit_Days_Planned;Beat_Visit_Days_Actual;ZD_Review_Days;Troubleshoot_Days;Dealer_MiniMeet_Days;Network_Planning_Day;Market_Dev_BTL_Day;Daily_ASM_Call_Attendance_Pct;CH_Call_Attendance_Pct;Escalations_Raised;Escalations_Closed;Target_INR;Achieved_INR;Achievement_Pct;
+RSM001;Amit Verma;Delhi NCR;North;CH001;9461415646;amit.verma.rsm@sleepwell.in;Apr-2025;8;6;4;1;2;Yes;Yes;9600.0%;9100.0%;11;5;₹3,403,091;₹3,855,311;113.3%;
+RSM002;Sunil Gupta;UP West;North;CH001;9675770529;sunil.gupta.rsm@sleepwell.in;Apr-2025;8;6;4;2;1;Yes;No;9600.0%;9800.0%;5;2;₹2,682,244;₹2,794,610;104.2%;
+RSM003;Pradeep Singh;Punjab & HP;North;CH001;9930075810;pradeep.singh.rsm@sleepwell.in;Apr-2025;8;8;4;1;1;Yes;Yes;9700.0%;8800.0%;9;6;₹2,692,201;₹2,731,252;101.5%;
+RSM004;Karthik Nair;Karnataka;South;CH002;9324956459;karthik.nair.rsm@sleepwell.in;Apr-2025;8;8;4;3;1;Yes;Yes;9200.0%;8500.0%;9;7;₹3,182,220;₹2,857,863;89.8%;
+RSM005;Suresh Pillai;Tamil Nadu;South;CH002;9787194506;suresh.pillai.rsm@sleepwell.in;Apr-2025;8;7;4;3;2;Yes;Yes;9200.0%;8100.0%;7;7;₹3,632,243;₹4,161,857;114.6%;
+RSM006;Ravi Reddy;Telangana & AP;South;CH002;9709004943;ravi.reddy.rsm@sleepwell.in;Apr-2025;8;8;4;1;2;Yes;No;9900.0%;8400.0%;6;3;₹3,622,986;₹2,813,159;77.6%;
+RSM007;Nikhil Joshi;Maharashtra;West;CH003;9678722458;nikhil.joshi.rsm@sleepwell.in;Apr-2025;8;8;4;3;2;Yes;No;9600.0%;8700.0%;4;9;₹3,534,430;₹3,704,067;104.8%;
+RSM008;Hitesh Patel;Gujarat;West;CH003;9150590821;hitesh.patel.rsm@sleepwell.in;Apr-2025;8;6;4;1;1;Yes;No;8700.0%;9200.0%;8;10;₹4,569,955;₹3,593,647;78.6%;
+RSM009;Anil Desai;Rajasthan;West;CH003;9694021782;anil.desai.rsm@sleepwell.in;Apr-2025;8;6;4;3;1;Yes;No;9500.0%;8300.0%;6;7;₹4,463,143;₹4,291,962;96.2%;
+RSM010;Debashish Roy;West Bengal;East;CH004;9875340444;debashish.roy.rsm@sleepwell.in;Apr-2025;8;8;4;3;1;Yes;Yes;9400.0%;10000.0%;10;10;₹3,163,361;₹2,946,637;93.1%;
+RSM011;Rakesh Kumar;Bihar & Jharkhand;East;CH004;9918739736;rakesh.kumar.rsm@sleepwell.in;Apr-2025;8;7;4;3;1;Yes;No;10000.0%;8000.0%;3;6;₹3,334,293;₹2,704,564;81.1%;
+RSM012;Prasad Patnaik;Odisha & NE;East;CH004;9358633898;prasad.patnaik.rsm@sleepwell.in;Apr-2025;8;6;4;1;2;Yes;Yes;8900.0%;8400.0%;12;8;₹3,789,807;₹3,205,346;84.6%;
+RSM013;Vijay Saxena;MP;Central;CH005;9666585408;vijay.saxena.rsm@sleepwell.in;Apr-2025;8;9;4;1;1;Yes;No;9700.0%;10000.0%;7;8;₹4,806,043;₹3,921,975;81.6%;
+RSM014;Santosh Dubey;Chhattisgarh & UP East;Central;CH005;9366186631;santosh.dubey.rsm@sleepwell.in;Apr-2025;8;7;4;1;2;Yes;Yes;9200.0%;9800.0%;5;1;₹4,670,870;₹4,346,685;93.1%;

@@ -1,0 +1,11 @@
+ZD_ID;Name;Brand;Zone;CH_ID;Main_City;Latitude;Longitude;Mobile
+ZD001;Sumit Joshi (ZD);Sleepwell;North;CH001;Shimla;31.141081;77.213721;9792338157
+ZD002;Vijay Iyer (ZD);Kurlon;North;CH001;Jalandhar;31.295314;75.573645;9486692169
+ZD003;Nitin Sharma (ZD);Sleepwell;South;CH002;Coimbatore;11.041069;76.96415;9343723943
+ZD004;Sanjay Jain (ZD);Kurlon;South;CH002;Chennai;13.062601;80.259888;9876645741
+ZD005;Manoj Chaudhary (ZD);Sleepwell;West;CH003;Nagpur;21.147023;79.094283;9585674703
+ZD006;Avinash Reddy (ZD);Kurlon;West;CH003;Nashik;19.978597;73.806699;9393475095
+ZD007;Sumit Jain (ZD);Sleepwell;East;CH004;Dibrugarh;27.516339;94.913059;9774401799
+ZD008;Sumit Verma (ZD);Kurlon;East;CH004;Siliguri;26.755796;88.410756;9170891744
+ZD009;Lokesh Singh (ZD);Sleepwell;Central;CH005;Indore;22.723231;75.871829;9269952308
+ZD010;Dinesh Chopra (ZD);Kurlon;Central;CH005;Lucknow;26.817046;80.901995;9838864831

@@ -1,0 +1,15 @@
+RSM_ID;Name;Region;Zone;CH_ID;Mobile;Email
+RSM001;Amit Verma;Delhi NCR;North;CH001;9461415646;amit.verma.rsm@sleepwell.in
+RSM002;Sunil Gupta;UP West;North;CH001;9675770529;sunil.gupta.rsm@sleepwell.in
+RSM003;Pradeep Singh;Punjab & HP;North;CH001;9930075810;pradeep.singh.rsm@sleepwell.in
+RSM004;Karthik Nair;Karnataka;South;CH002;9324956459;karthik.nair.rsm@sleepwell.in
+RSM005;Suresh Pillai;Tamil Nadu;South;CH002;9787194506;suresh.pillai.rsm@sleepwell.in
+RSM006;Ravi Reddy;Telangana & AP;South;CH002;9709004943;ravi.reddy.rsm@sleepwell.in
+RSM007;Nikhil Joshi;Maharashtra;West;CH003;9678722458;nikhil.joshi.rsm@sleepwell.in
+RSM008;Hitesh Patel;Gujarat;West;CH003;9150590821;hitesh.patel.rsm@sleepwell.in
+RSM009;Anil Desai;Rajasthan;West;CH003;9694021782;anil.desai.rsm@sleepwell.in
+RSM010;Debashish Roy;West Bengal;East;CH004;9875340444;debashish.roy.rsm@sleepwell.in
+RSM011;Rakesh Kumar;Bihar & Jharkhand;East;CH004;9918739736;rakesh.kumar.rsm@sleepwell.in
+RSM012;Prasad Patnaik;Odisha & NE;East;CH004;9358633898;prasad.patnaik.rsm@sleepwell.in
+RSM013;Vijay Saxena;MP;Central;CH005;9666585408;vijay.saxena.rsm@sleepwell.in
+RSM014;Santosh Dubey;Chhattisgarh & UP East;Central;CH005;9366186631;santosh.dubey.rsm@sleepwell.in

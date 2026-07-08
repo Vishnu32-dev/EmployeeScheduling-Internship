@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sales Force Scheduling — Timefold Solver</title>
+    <link rel="stylesheet" href="/webjars/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/webjars/font-awesome/css/all.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --jet-black: #022b3a;
+            --teal: #1f7a8c;
+            --pale-sky: #bfdbf7;
+            --lavender: #e1e5f2;
+            --white: #ffffff;
+
+            --primary: var(--teal);
+            --primary-dark: var(--jet-black);
+            --primary-light: var(--pale-sky);
+
+            --bg-dark: var(--jet-black);
+            --bg-card: rgba(191, 219, 247, 0.08);
+            --bg-card-hover: rgba(191, 219, 247, 0.14);
+            --text-primary: var(--white);
+            --text-secondary: rgba(225, 229, 242, 0.92);
+
+            --accent-green: var(--teal);
+            --accent-amber: var(--pale-sky);
+            --accent-red: var(--pale-sky);
+            --accent-blue: var(--teal);
+            --accent-purple: var(--lavender);
+            --accent-pink: var(--lavender);
+
+            --border: rgba(191, 219, 247, 0.25);
+            --radius: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            min-height: 100vh;
+        }
+
+        /* === HEADER === */
+        .header {
+            background: linear-gradient(135deg, var(--bg-card) 0%, var(--jet-black) 100%);
+            border-bottom: 1px solid var(--border);
+            padding: 16px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(12px);
+        }
+
+        .header-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary-light), var(--accent-purple));
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header-subtitle {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        /* === BUTTONS === */
+        .btn-solve {
+            background: linear-gradient(135deg, var(--accent-green), rgba(31, 122, 140, 0.9));
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-solve:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 15px rgba(31, 122, 140, 0.35);
+        }
+
+        .btn-solve:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn-stop {
+            background: linear-gradient(135deg, var(--accent-red), rgba(191, 219, 247, 0.75));
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-stop:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 15px rgba(191, 219, 247, 0.35);
+        }
+
+        .btn-export {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .btn-export:hover {
+            background: var(--bg-card-hover);
+            color: var(--text-primary);
+        }
+
+        /* === STATS BAR === */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            padding: 20px 32px;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 20px;
+            transition: all 0.2s;
+        }
+
+        .stat-card:hover {
+            border-color: var(--primary-light);
+            transform: translateY(-2px);
+        }
+
+        .stat-label {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .stat-value {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-top: 4px;
+        }
+
+        .stat-value.green {
+            color: var(--accent-green);
+        }
+
+        .stat-value.amber {
+            color: var(--accent-amber);
+        }
+
+        .stat-value.blue {
+            color: var(--accent-blue);
+        }
+
+        .stat-value.purple {
+            color: var(--accent-purple);
+        }
+
+        .stat-value.pink {
+            color: var(--accent-pink);
+        }
+
+        .stat-desc {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-top: 4px;
+        }
+
+        /* === SCORE BADGE === */
+        .score-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(31, 122, 140, 0.15);
+            border: 1px solid rgba(31, 122, 140, 0.3);
+            color: var(--accent-green);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .score-badge.infeasible {
+            background: rgba(191, 219, 247, 0.15);
+            border-color: rgba(191, 219, 247, 0.3);
+            color: var(--accent-red);
+        }
+
+        .score-badge.solving {
+            background: rgba(191, 219, 247, 0.15);
+            border-color: rgba(191, 219, 247, 0.3);
+            color: var(--accent-amber);
+        }
+
+        /* === MAIN CONTENT === */
+        .main-content {
+            padding: 0 32px 32px;
+        }
+
+        /* === TABS === */
+        .tab-nav {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 20px;
+            background: var(--bg-card);
+            padding: 4px;
+            border-radius: 10px;
+            width: fit-content;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .tab-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        .tab-btn:hover:not(.active) {
+            color: var(--text-primary);
+            background: var(--bg-card-hover);
+        }
+
+        .tab-panel {
+            display: none;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        /* === FILTER BAR === */
+        .filter-bar {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-bar select,
+        .filter-bar input {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .filter-bar select:focus,
+        .filter-bar input:focus {
+            outline: none;
+            border-color: var(--primary-light);
+        }
+
+        /* === TABLE === */
+        .schedule-table-container {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.85rem;
+        }
+
+        .schedule-table thead th {
+            background: rgba(191, 219, 247, 0.12);
+            color: var(--primary-light);
+            padding: 12px 16px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+        }
+
+        .schedule-table tbody td {
+            padding: 10px 16px;
+            border-bottom: 1px solid rgba(191, 219, 247, 0.15);
+            color: var(--text-primary);
+        }
+
+        .schedule-table tbody tr:hover {
+            background: rgba(191, 219, 247, 0.06);
+        }
+
+        .schedule-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* === BADGES === */
+        .badge-day {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .badge-day.sat {
+            background: rgba(191, 219, 247, 0.2);
+            color: var(--accent-amber);
+        }
+
+        .badge-day.mon {
+            background: rgba(31, 122, 140, 0.18);
+            color: var(--accent-blue);
+        }
+
+        .badge-day.tue {
+            background: rgba(31, 122, 140, 0.18);
+            color: var(--accent-green);
+        }
+
+        .badge-day.wed {
+            background: rgba(225, 229, 242, 0.18);
+            color: var(--accent-purple);
+        }
+
+        .badge-day.thu {
+            background: rgba(225, 229, 242, 0.18);
+            color: var(--accent-pink);
+        }
+
+        .badge-day.fri {
+            background: rgba(191, 219, 247, 0.18);
+            color: var(--primary-light);
+        }
+
+        .badge-activity {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .badge-activity.closing {
+            background: rgba(191, 219, 247, 0.2);
+            color: var(--accent-amber);
+        }
+
+        .badge-activity.dealer {
+            background: rgba(31, 122, 140, 0.2);
+            color: var(--accent-green);
+        }
+
+        .badge-activity.zd {
+            background: rgba(31, 122, 140, 0.2);
+            color: var(--accent-blue);
+        }
+
+        .badge-activity.network {
+            background: rgba(225, 229, 242, 0.2);
+            color: var(--accent-purple);
+        }
+
+        .badge-activity.btl {
+            background: rgba(225, 229, 242, 0.2);
+            color: var(--accent-pink);
+        }
+
+        .badge-activity.competition {
+            background: rgba(191, 219, 247, 0.2);
+            color: var(--accent-red);
+        }
+
+        /* === LOADING === */
+        .loading-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(2, 43, 58, 0.85);
+            z-index: 200;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .loading-overlay.active {
+            display: flex;
+        }
+
+        .spinner {
+            width: 48px;
+            height: 48px;
+            border: 4px solid var(--border);
+            border-top-color: var(--primary-light);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .loading-text {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* === EMPTY STATE === */
+        .empty-state {
+            text-align: center;
+            padding: 80px 40px;
+            color: var(--text-secondary);
+        }
+
+        .empty-state i {
+            font-size: 3rem;
+            margin-bottom: 16px;
+            color: var(--border);
+        }
+
+        .empty-state h3 {
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .table-scroll {
+            max-height: 600px;
+            overflow-y: auto;
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        /* === UPLOAD === */
+        .upload-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 12px 16px;
+            border-radius: 10px;
+        }
+
+        .upload-row .label {
+            min-width: 120px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .upload-row input[type="file"] {
+            flex: 1;
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .upload-row .status-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .upload-row .status-dot.pending {
+            background: var(--border);
+        }
+
+        .upload-row .status-dot.uploaded {
+            background: var(--accent-green);
+        }
+
+        .upload-row .upload-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 6px 16px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .upload-row .upload-btn:hover {
+            background: var(--primary-dark);
+        }
+
+        .upload-row .upload-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        /* === CALENDAR === */
+        .calendar-shell {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 16px;
+            overflow-x: auto;
+        }
+
+        .calendar-month-title {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--primary-light);
+            margin-bottom: 12px;
+            padding-left: 4px;
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, minmax(0, 1fr));
+            gap: 1px;
+            background: var(--border);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .calendar-weekday {
+            background: rgba(191, 219, 247, 0.12);
+            color: var(--text-secondary);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 8px 6px;
+            text-align: center;
+        }
+
+        .calendar-cell {
+            background: var(--bg-dark);
+            min-height: 110px;
+            padding: 6px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            font-size: 0.72rem;
+            line-height: 1.25;
+        }
+
+        .calendar-cell.other-month {
+            background: rgba(2, 43, 58, 0.55);
+            opacity: 0.45;
+        }
+
+        .calendar-cell.outside-plan {
+            opacity: 0.35;
+            pointer-events: none;
+        }
+
+        .calendar-cell.highlight-day {
+            outline: 2px solid var(--primary-light);
+            outline-offset: -2px;
+            background: rgba(191, 219, 247, 0.08);
+        }
+
+        .calendar-cell-num {
+            font-weight: 700;
+            font-size: 0.8rem;
+            color: var(--text-primary);
+            margin-bottom: 2px;
+        }
+
+        .calendar-cell-num .wk {
+            font-size: 0.65rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            margin-left: 4px;
+        }
+
+        .calendar-events {
+            flex: 1;
+            overflow-y: auto;
+            max-height: 200px;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .cal-event {
+            background: rgba(2, 43, 58, 0.92);
+            border-radius: 4px;
+            padding: 3px 5px;
+            border-left: 3px solid var(--primary);
+            word-break: break-word;
+        }
+
+        .cal-event.dealer-e {
+            border-left-color: var(--accent-green);
+        }
+
+        .cal-event.ch-e {
+            border-left-color: var(--accent-purple);
+        }
+
+        .cal-event.zd-e {
+            border-left-color: var(--accent-pink);
+        }
+
+        .cal-event.rsm-e {
+            border-left-color: var(--accent-amber);
+        }
+
+        .cal-event .ev-title {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .cal-event .ev-meta {
+            font-size: 0.65rem;
+            color: var(--text-secondary);
+            margin-top: 1px;
+        }
+
+        .calendar-legend {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-top: 12px;
+        }
+
+        .calendar-scroll {
+            max-height: none;
+        }
+
+        /* === Calendar interactions === */
+        .calendar-cell.clickable {
+            cursor: pointer;
+        }
+
+        /* === Right sidebar === */
+        .sidebar-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(2, 43, 58, 0.55);
+            z-index: 500;
+            display: none;
+        }
+
+        .sidebar-overlay.open {
+            display: block;
+        }
+
+        .right-sidebar {
+            position: fixed;
+            top: 84px;
+            right: 16px;
+            width: 420px;
+            max-width: calc(100vw - 32px);
+            max-height: calc(100vh - 100px);
+            overflow: auto;
+            background: rgba(var(--bg-card), 0.9);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            z-index: 600;
+            display: none;
+            box-shadow: 0 10px 40px rgba(2, 43, 58, 0.35);
+        }
+
+        .right-sidebar.open {
+            display: block;
+        }
+
+        .right-sidebar-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 14px 10px 14px;
+            border-bottom: 1px solid var(--border);
+            background: rgba(191, 219, 247, 0.06);
+        }
+
+        .right-sidebar-title {
+            font-weight: 800;
+            color: var(--text-primary);
+        }
+
+        .right-sidebar-subtitle {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            margin-top: 2px;
+        }
+
+        .sidebar-close-btn {
+            background: transparent;
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            border-radius: 8px;
+            padding: 6px 10px;
+            cursor: pointer;
+        }
+
+        .right-sidebar-body {
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .sidebar-card {
+            background: rgba(191, 219, 247, 0.06);
+            border: 1px solid rgba(191, 219, 247, 0.18);
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        .sidebar-card h4 {
+            margin: 0 0 6px 0;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+        }
+
+        .sidebar-card pre {
+            margin: 0;
+            white-space: pre-wrap;
+            word-break: break-word;
+            color: var(--text-secondary);
+            font-size: 0.78rem;
+        }
+
+        /* === ML role uploads === */
+        .ml-section {
+            margin-top: 18px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 14px;
+        }
+
+        .ml-section h3 {
+            margin: 0 0 12px 0;
+            color: var(--primary-light);
+            font-size: 1rem;
+            font-weight: 800;
+        }
+
+        .ml-role-tabs {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
+        .ml-role-tabs button {
+            border: 1px solid var(--border);
+            background: rgba(191, 219, 247, 0.06);
+            color: var(--text-primary);
+            border-radius: 10px;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        .ml-role-tabs button.active {
+            background: rgba(31, 122, 140, 0.22);
+            border-color: rgba(31, 122, 140, 0.6);
+        }
+
+        .ml-role-panel {
+            display: none;
+        }
+
+        .ml-role-panel.active {
+            display: block;
+        }
+
+        .ml-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .ml-card {
+            border: 1px solid rgba(191, 219, 247, 0.18);
+            background: rgba(191, 219, 247, 0.06);
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        .ml-card h4 {
+            margin: 0 0 8px 0;
+            font-size: 0.9rem;
+            color: var(--text-primary);
+        }
+
+        .ml-card label {
+            display: block;
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .ml-card textarea,
+        .ml-card select,
+        .ml-card input[type="text"] {
+            width: 100%;
+            background: rgba(2, 43, 58, 0.35);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-family: 'Inter', sans-serif;
+            margin-bottom: 8px;
+        }
+
+        .ml-card textarea {
+            min-height: 84px;
+            resize: vertical;
+        }
+
+        .ml-card input[type="file"] {
+            margin-bottom: 8px;
+        }
+
+        .ml-action {
+            border: 1px solid rgba(31, 122, 140, 0.7);
+            background: rgba(31, 122, 140, 0.18);
+            color: var(--text-primary);
+            border-radius: 10px;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-weight: 800;
+        }
+
+        .ml-result {
+            margin-top: 10px;
+            font-size: 0.78rem;
+            color: var(--text-secondary);
+            white-space: pre-wrap;
+            word-break: break-word;
+            padding: 10px;
+            border-radius: 10px;
+            background: rgba(2, 43, 58, 0.35);
+            border: 1px solid rgba(191, 219, 247, 0.15);
+            min-height: 44px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+        <div class="loading-text" id="loadingText">Starting solver...</div>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+        <div>
+            <div class="header-title">📊 Sales Force Scheduling</div>
+            <div class="header-subtitle">TimeFold Solver — April 2025 Monthly Plan</div>
+        </div>
+        <div class="header-actions">
+            <span class="score-badge" id="scoreBadge" style="display:none"></span>
+            <button class="btn-solve" id="btnSolve" onclick="startSolving()">
+                <i class="fas fa-play"></i> Solve
+            </button>
+            <button class="btn-stop" id="btnStop" onclick="stopSolving()" style="display:none">
+                <i class="fas fa-stop"></i> Stop
+            </button>
+            <a class="btn-export" id="btnExport" href="/sales-schedule/export-csv" style="display:none">
+                <i class="fas fa-download"></i> Export CSV
+            </a>
+        </div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar" id="statsBar" style="display:none">
+        <div class="stat-card">
+            <div class="stat-label">Dealer Visits</div>
+            <div class="stat-value blue" id="statVisits">0</div>
+            <div class="stat-desc">ASM beat visits scheduled</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">CH Activities</div>
+            <div class="stat-value purple" id="statCh">0</div>
+            <div class="stat-desc">Cluster Head activities</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">ZD Activities</div>
+            <div class="stat-value pink" id="statZd">0</div>
+            <div class="stat-desc">Zonal Distributor activities</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">RSM Activities</div>
+            <div class="stat-value amber" id="statRsm">0</div>
+            <div class="stat-desc">Regional Sales Manager activities</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Solver Status</div>
+            <div class="stat-value green" id="statStatus">Ready</div>
+            <div class="stat-desc" id="statScore">Click Solve to start</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Hard Score</div>
+            <div class="stat-value green" id="statHard">—</div>
+            <div class="stat-desc">0 = all constraints met</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Planning Days</div>
+            <div class="stat-value amber" id="statDays">27</div>
+            <div class="stat-desc">Mon-Sat, 31 Mar — 30 Apr</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <!-- Empty State (shown before solving) -->
+        <div id="emptyState" class="empty-state" style="padding:40px">
+            <i class="fas fa-calendar-alt"></i>
+            <h3>No Schedule Generated Yet</h3>
+            <p>Upload your own CSV data or use the bundled sample data, then click <strong>Solve</strong>.</p>
+
+            <!-- CSV Upload Panel -->
+            <div id="uploadPanel" style="max-width:700px;margin:24px auto;text-align:left">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+                    <h5 style="margin:0;color:var(--primary-light)">📂 Upload CSV Files</h5>
+                    <button class="btn-export" onclick="clearUploads()" style="font-size:0.8rem;padding:6px 14px">
+                        <i class="fas fa-undo"></i> Reset to Sample Data
+                    </button>
+                </div>
+                <p style="font-size:0.8rem;color:var(--text-secondary);margin-bottom:16px">
+                    Files must be <strong>semicolon-delimited</strong> with 3 header lines (title, subtitle, columns).
+                    See PROJECT_CONTEXT.md for exact format.
+                </p>
+                <div id="uploadRows" style="display:flex;flex-direction:column;gap:10px">
+                    <!-- Upload rows generated by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Schedule Content (shown after solving) -->
+        <div id="scheduleContent" style="display:none">
+            <!-- Right sidebar (calendar date click details) -->
+            <div id="sidebarOverlay" class="sidebar-overlay" onclick="closeRightSidebar()"></div>
+            <aside id="rightSidebar" class="right-sidebar" aria-hidden="true">
+                <div class="right-sidebar-header">
+                    <div>
+                        <div id="rightSidebarTitle" class="right-sidebar-title">Details</div>
+                        <div id="rightSidebarSubtitle" class="right-sidebar-subtitle"></div>
+                    </div>
+                    <button class="sidebar-close-btn" type="button" onclick="closeRightSidebar()">✕</button>
+                </div>
+                <div id="rightSidebarBody" class="right-sidebar-body"></div>
+            </aside>
+
+            <!-- Tabs -->
+            <div class="tab-nav">
+                <button type="button" class="tab-btn active" onclick="switchTab('dealer', this)">🏪 Dealer
+                    Visits</button>
+                <button type="button" class="tab-btn" onclick="switchTab('ch', this)">👔 CH Schedule</button>
+                <button type="button" class="tab-btn" onclick="switchTab('zd', this)">📦 ZD Schedule</button>
+                <button type="button" class="tab-btn" onclick="switchTab('rsm', this)">👥 RSM Schedule</button>
+            </div>
+
+            <!-- Dealer Visits Tab -->
+            <div class="tab-panel active" id="tab-dealer">
+                <div class="filter-bar">
+                    <select id="filterAsm" onchange="renderDealerVisits()">
+                        <option value="">All ASMs</option>
+                    </select>
+                    <select id="filterDate" onchange="renderDealerVisits()">
+                        <option value="">All Dates</option>
+                    </select>
+                    <select id="filterZone" onchange="renderDealerVisits()">
+                        <option value="">All Zones</option>
+                    </select>
+                    <input type="text" id="searchDealer" placeholder="Search dealer..." oninput="renderDealerVisits()">
+                    <span style="color:var(--text-secondary);font-size:0.85rem" id="visitCount"></span>
+                </div>
+                <div class="calendar-shell calendar-scroll">
+                    <div id="dealerCalendar"></div>
+                    <div class="calendar-legend">Each cell shows day number (W = planning week bucket 1–7, 8–14, …).
+                        Events list ASM visits with time and dealer.</div>
+                </div>
+            </div>
+
+            <!-- CH Tab -->
+            <div class="tab-panel" id="tab-ch">
+                <div class="filter-bar">
+                    <select id="filterCh" onchange="renderChActivities()">
+                        <option value="">All CHs</option>
+                    </select>
+                    <select id="filterChType" onchange="renderChActivities()">
+                        <option value="">All Activity Types</option>
+                        <option value="WEEKLY_CLOSING">Weekly Closing</option>
+                        <option value="DEALER_VISIT">Dealer Visit</option>
+                        <option value="ZD_VISIT">ZD Visit</option>
+                        <option value="NETWORK_PLANNING">Network Planning</option>
+                        <option value="BTL_PLANNING">BTL Planning</option>
+                        <option value="COMPETITION_ANALYSIS">Competition Analysis</option>
+                    </select>
+                </div>
+                <div class="calendar-shell calendar-scroll">
+                    <div id="chCalendar"></div>
+                    <div class="calendar-legend">CH activities by day; dealer visits show linked ASM and dealer when
+                        present.</div>
+                </div>
+            </div>
+
+            <!-- ZD Tab -->
+            <div class="tab-panel" id="tab-zd">
+                <div class="filter-bar">
+                    <select id="filterZd" onchange="renderZdActivities()">
+                        <option value="">All ZDs</option>
+                    </select>
+                    <select id="filterZdType" onchange="renderZdActivities()">
+                        <option value="">All Activity Types</option>
+                        <option value="WEEKLY_CLOSING">Weekly Closing</option>
+                        <option value="DEALER_VISIT">Dealer Visit</option>
+                    </select>
+                </div>
+                <div class="calendar-shell calendar-scroll">
+                    <div id="zdCalendar"></div>
+                    <div class="calendar-legend">ZD activities; dealer visits show ASM, CH, and dealer context.</div>
+                </div>
+            </div>
+
+            <!-- RSM Tab -->
+            <div class="tab-panel" id="tab-rsm">
+                <div class="filter-bar">
+                    <select id="filterRsm" onchange="renderRsmActivities()">
+                        <option value="">All RSMs</option>
+                    </select>
+                    <select id="filterRsmType" onchange="renderRsmActivities()">
+                        <option value="">All Activity Types</option>
+                        <option value="WEEKLY_CLOSING">Weekly Closing</option>
+                        <option value="DEALER_VISIT">Dealer Visit</option>
+                        <option value="ZD_VISIT">ZD Visit</option>
+                        <option value="TROUBLESHOOTING">Troubleshooting</option>
+                        <option value="NETWORK_PLANNING">Network Planning</option>
+                        <option value="BTL_PLANNING">BTL Planning</option>
+                    </select>
+                </div>
+                <div class="calendar-shell calendar-scroll">
+                    <div id="rsmCalendar"></div>
+                    <div class="calendar-legend">RSM activities by day (weekly closing, troubleshooting, dealer
+                        mini-meet / hygiene).</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ML role uploads -->
+        <div class="ml-section" id="mlSection">
+            <h3>Role-Based Uploads (ML)</h3>
+            <div class="ml-role-tabs">
+                <button type="button" class="active" data-role="champion"
+                    onclick="showMlRole('champion')">Champion</button>
+                <button type="button" data-role="dealer" onclick="showMlRole('dealer')">Dealer</button>
+                <button type="button" data-role="zd" onclick="showMlRole('zd')">ZD</button>
+            </div>
+
+            <!-- Champion -->
+            <div class="ml-role-panel active" id="mlRole-champion">
+                <div class="ml-grid">
+                    <div class="ml-card">
+                        <h4>Self Check-in Photo</h4>
+                        <label>Multi-image upload</label>
+                        <input type="file" id="ml-ch-selfCheckin" multiple accept="image/*">
+                        <button class="ml-action" type="button"
+                            onclick="uploadMl('champion','selfCheckin','ml-ch-selfCheckin','ml-res-ch-selfCheckin')">Upload
+                            & Run</button>
+                        <div class="ml-result" id="ml-res-ch-selfCheckin"></div>
+                    </div>
+                    <div class="ml-card">
+                        <h4>Showroom Photo</h4>
+                        <label>Multi-image upload</label>
+                        <input type="file" id="ml-ch-showroom" multiple accept="image/*">
+                        <button class="ml-action" type="button"
+                            onclick="uploadMl('champion','showroom','ml-ch-showroom','ml-res-ch-showroom')">Upload &
+                            Run</button>
+                        <div class="ml-result" id="ml-res-ch-showroom"></div>
+                    </div>
+                    <div class="ml-card">
+                        <h4>Focus Product Display</h4>
+                        <label>Multi-image upload</label>
+                        <input type="file" id="ml-ch-focusProduct" multiple accept="image/*">
+                        <button class="ml-action" type="button"
+                            onclick="uploadMl('champion','focusProduct','ml-ch-focusProduct','ml-res-ch-focusProduct')">Upload
+                            & Run</button>
+                        <div class="ml-result" id="ml-res-ch-focusProduct"></div>
+                    </div>
+                    <div class="ml-card">
+                        <h4>Footfall Count & Failed Conversion</h4>
+                        <label>File upload + dropdown</label>
+                        <input type="file" id="ml-ch-footfall" accept="image/*,.csv,.xlsx" />
+                        <select id="ml-ch-footfall-mode">
+                            <option value="predict">Predict</option>
+                            <option value="classify">Classify</option>
+                        </select>
+                        <button class="ml-action" type="button"
+                            onclick="uploadMlWithExtra('champion','footfallConversion','ml-ch-footfall','ml-res-ch-footfall',{mode: document.getElementById('ml-ch-footfall-mode').value})">Upload
+                            & Run</button>
+                        <div class="ml-result" id="ml-res-ch-footfall"></div>
+                    </div>
+                    <div class="ml-card">
+                        <h4>Warranty Registration</h4>
+                        <label>File upload</label>
+                        <input type="file" id="ml-ch-warranty" accept="image/*,.pdf,.csv,.xlsx" />
+                        <button class="ml-action" type="button"
+                            onclick="uploadMl('champion','warrantyRegistration','ml-ch-warranty','ml-res-ch-warranty')">Upload
+                            & Run</button>
+                        <div class="ml-result" id="ml-res-ch-warranty"></div>
+                    </div>
+                    <div class="ml-card">
+                        <h4>Daily Morning & Evening Feedback</h4>
+                        <label>Text feedback (optional photo)</label>
+                        <textarea id="ml-ch-morning" placeholder="Morning feedback..."></textarea>
+                        <textarea id="ml-ch-evening" placeholder="Evening feedback..."></textarea>
+                        <input type="file" id="ml-ch-feedbackPhoto" multiple accept="image/*">
+                        <button class="ml-action" type="button"
+                            onclick="uploadMlWithExtra('champion','dailyFeedback','ml-ch-feedbackPhoto','ml-res-ch-feedback',{morning: document.getElementById('ml-ch-morning').value, evening: document.getElementById('ml-ch-evening').value})">Upload
+                            & Run</button>
+                        <div class="ml-result" id="ml-res-ch-feedback"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dealer -->
+            <div class="ml-role-panel" id="mlRole-dealer">
+                <div class="ml-grid">
+                    <div class="ml-card">
+                        <h4>Escalations</h4>
+                        <label>Describe escalation (and optionally attach photo/docs)</label>
+                        <textarea id="ml-dealer-escalationText" placeholder="Escalation details..."></textarea>
+                        <input type="file" id="ml-dealer-escalationFile" accept="image/*,.pdf" />
+                        <button class="ml-action" type="button"
+                            onclick="uploadMlWithExtra('dealer','escalations','ml-dealer-escalationFile','ml-res-dealer-escalations',{text: document.getElementById('ml-dealer-escalationText').value})">Upload
+                            & Run</button>
+                        <div class="ml-result" id="ml-res-dealer-escalations"></div>
+                    </div>
+                    <div class="ml-card">
+                        <h4>Complaints (Pre-usage)</h4>
+                        <label>Log complaint + track status</label>
+                        <textarea id="ml-dealer-complaintText" placeholder="Complaint details..."></textarea>
+                        <select id="ml-dealer-complaint-status">
+                            <option value="new">New</option>
+                            <option value="in_review">In Review</option>
+                            <option value="closed">Closed</option>
+                        </select>
+                        <button class="ml-action" type="button"
+                            onclick="uploadMlWithExtra('dealer','complaints',null,'ml-res-dealer-complaints',{text: document.getElementById('ml-dealer-complaintText').value, status: document.getElementById('ml-dealer-complaint-status').value})">Log
+                            & Run</button>
+                        <div class="ml-result" id="ml-res-dealer-complaints"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ZD -->
+            <div class="ml-role-panel" id="mlRole-zd">
+                <div class="ml-grid">
+                    <div class="ml-card">
+                        <h4>Escalations</h4>
+                        <label>Describe escalation (and optionally attach photo/docs)</label>
+                        <textarea id="ml-zd-escalationText" placeholder="Escalation details..."></textarea>
+                        <input type="file" id="ml-zd-escalationFile" accept="image/*,.pdf" />
+                        <button class="ml-action" type="button"
+                            onclick="uploadMlWithExtra('zd','escalations','ml-zd-escalationFile','ml-res-zd-escalations',{text: document.getElementById('ml-zd-escalationText').value})">Upload
+                            & Run</button>
+                        <div class="ml-result" id="ml-res-zd-escalations"></div>
+                    </div>
+                    <div class="ml-card">
+                        <h4>Credit Limit Management</h4>
+                        <label>Choose action + optional doc</label>
+                        <select id="ml-zd-creditAction">
+                            <option value="default">Default</option>
+                            <option value="increase">Increase</option>
+                            <option value="decrease">Decrease</option>
+                        </select>
+                        <input type="file" id="ml-zd-creditFile" accept="image/*,.pdf,.csv,.xlsx">
+                        <button class="ml-action" type="button"
+                            onclick="uploadMlWithExtra('zd','creditLimit','ml-zd-creditFile','ml-res-zd-credit',{action: document.getElementById('ml-zd-creditAction').value})">Upload
+                            & Run</button>
+                        <div class="ml-result" id="ml-res-zd-credit"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/webjars/jquery/jquery.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

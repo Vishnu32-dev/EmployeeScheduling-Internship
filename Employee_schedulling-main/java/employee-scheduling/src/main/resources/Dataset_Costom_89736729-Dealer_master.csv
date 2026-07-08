@@ -1,0 +1,286 @@
+Dealer_ID;Store_Name;Owner_Name;City;State;Area_Type;Latitude;Longitude;ASM_ID;RSM_ID;CH_ID;Zone;Brand;Tier;Weekly_Off;Visit_Duration_Min
+DLR0001;Popular Home Store;Sanjay Saxena;New Delhi;Delhi;Urban;28.564621;77.248394;ASM001;RSM001;CH001;North;Both;T2;Wednesday;90
+DLR0002;Raj Trading Co.;Rajesh Kapoor;New Delhi;Delhi;Urban;28.615741;77.241747;ASM001;RSM001;CH001;North;Both;T2;Tuesday;90
+DLR0003;Modern Home Store;Ankur Yadav;Ghaziabad;Uttar Pradesh;Urban;28.66846;77.413925;ASM001;RSM001;CH001;North;Sleepwell;T1;Sunday;90
+DLR0004;Royal Home Mart;Avinash Chopra;Ghaziabad;Uttar Pradesh;Urban;28.666592;77.396227;ASM001;RSM001;CH001;North;Sleepwell;T3;Wednesday;60
+DLR0005;City Home Mart;Nitin Shah;Faridabad;Haryana;Urban;28.408564;77.298886;ASM001;RSM001;CH001;North;Kurlon;T1;Tuesday;90
+DLR0006;Star Home Mart;Prakash Chopra;Gurugram;Haryana;Urban;28.45547;77.00375;ASM001;RSM001;CH001;North;Sleepwell;T1;Tuesday;90
+DLR0007;Metro Home Store;Sachin Srivastava;Noida;Uttar Pradesh;Urban;28.506779;77.400725;ASM002;RSM001;CH001;North;Sleepwell;T2;Sunday;90
+DLR0008;Popular Furniture;Umesh Nair;Ghaziabad;Uttar Pradesh;Urban;28.700553;77.469623;ASM002;RSM001;CH001;North;Sleepwell;T3;Tuesday;60
+DLR0009;Modern Trading Co.;Kamlesh Srivastava;Ghaziabad;Uttar Pradesh;Urban;28.70082;77.443817;ASM002;RSM001;CH001;North;Both;T2;Wednesday;90
+DLR0010;Prime Mattress World;Ganesh Mishra;Noida;Uttar Pradesh;Urban;28.508184;77.361212;ASM002;RSM001;CH001;North;Sleepwell;T1;Wednesday;90
+DLR0011;Ganesh Sleep Centre;Vijay Nair;Noida;Uttar Pradesh;Urban;28.51216;77.409179;ASM002;RSM001;CH001;North;Sleepwell;T1;Wednesday;90
+DLR0012;Metro Mattress World;Dinesh Srivastava;Gurugram;Haryana;Urban;28.431638;77.01842;ASM002;RSM001;CH001;North;Sleepwell;T2;Sunday;90
+DLR0013;Modern Trading Co.;Sanjay Tiwari;New Delhi;Delhi;Urban;28.647272;77.207406;ASM002;RSM001;CH001;North;Sleepwell;T3;Sunday;60
+DLR0014;Popular Interiors;Sachin Reddy;New Delhi;Delhi;Urban;28.615807;77.191617;ASM002;RSM001;CH001;North;Kurlon;T3;Tuesday;60
+DLR0015;Om Furniture;Kamlesh Kumar;Gurugram;Haryana;Urban;28.433987;77.025199;ASM002;RSM001;CH001;North;Both;T1;Wednesday;90
+DLR0016;Om Mattress World;Mohit Patel;Faridabad;Haryana;Urban;28.371478;77.282481;ASM002;RSM001;CH001;North;Sleepwell;T1;Sunday;90
+DLR0017;Modern Trading Co.;Prakash Shah;Moradabad;Uttar Pradesh;Semi-Urban;28.794023;78.795627;ASM003;RSM002;CH001;North;Kurlon;T1;Wednesday;90
+DLR0018;Ganesh Sleep Centre;Dinesh Chopra;Moradabad;Uttar Pradesh;Semi-Urban;28.79367;78.728806;ASM003;RSM002;CH001;North;Both;T3;Tuesday;60
+DLR0019;Raj Furniture;Deepak Iyer;Meerut;Uttar Pradesh;Semi-Urban;28.973812;77.729825;ASM003;RSM002;CH001;North;Kurlon;T1;Sunday;90
+DLR0020;Modern Trading Co.;Vikas Kumar;Moradabad;Uttar Pradesh;Semi-Urban;28.860541;78.761549;ASM003;RSM002;CH001;North;Kurlon;T3;Wednesday;60
+DLR0021;Royal Furnishings;Sanjay Nair;Moradabad;Uttar Pradesh;Semi-Urban;28.847992;78.785994;ASM003;RSM002;CH001;North;Sleepwell;T1;Tuesday;90
+DLR0022;Prime Home Mart;Avinash Bansal;Meerut;Uttar Pradesh;Semi-Urban;29.004471;77.730523;ASM003;RSM002;CH001;North;Kurlon;T2;Wednesday;90
+DLR0023;Raj Trading Co.;Rohit Mishra;Bareilly;Uttar Pradesh;Semi-Urban;28.397093;79.466996;ASM003;RSM002;CH001;North;Both;T1;Tuesday;90
+DLR0024;Raj Home Store;Sanjay Shah;Mathura;Uttar Pradesh;Semi-Urban;27.514677;77.663397;ASM003;RSM002;CH001;North;Sleepwell;T2;Wednesday;90
+DLR0025;City Interiors;Vijay Pillai;Agra;Uttar Pradesh;Semi-Urban;27.190949;78.008254;ASM003;RSM002;CH001;North;Kurlon;T2;Sunday;90
+DLR0026;Ganesh Mattress World;Ramesh Srivastava;Mathura;Uttar Pradesh;Semi-Urban;27.478136;77.655896;ASM004;RSM002;CH001;North;Kurlon;T2;Wednesday;90
+DLR0027;Prime Furnishings;Deepak Singh;Moradabad;Uttar Pradesh;Semi-Urban;28.815063;78.795558;ASM004;RSM002;CH001;North;Sleepwell;T1;Wednesday;90
+DLR0028;National Mattress World;Mohit Shah;Moradabad;Uttar Pradesh;Semi-Urban;28.877646;78.756586;ASM004;RSM002;CH001;North;Kurlon;T3;Tuesday;60
+DLR0029;City Mattress World;Santosh Dubey;Meerut;Uttar Pradesh;Semi-Urban;28.983657;77.705479;ASM004;RSM002;CH001;North;Sleepwell;T1;Wednesday;90
+DLR0030;Ganesh Trading Co.;Dinesh Singh;Agra;Uttar Pradesh;Semi-Urban;27.143978;78.064626;ASM004;RSM002;CH001;North;Both;T1;Sunday;90
+DLR0031;Modern Trading Co.;Vikas Chaudhary;Meerut;Uttar Pradesh;Semi-Urban;28.933272;77.697053;ASM004;RSM002;CH001;North;Sleepwell;T1;Tuesday;90
+DLR0032;Laxmi Home Store;Mohit Chopra;Mathura;Uttar Pradesh;Semi-Urban;27.538882;77.698698;ASM004;RSM002;CH001;North;Kurlon;T2;Wednesday;90
+DLR0033;Laxmi Sleep Centre;Ramesh Shah;Mathura;Uttar Pradesh;Semi-Urban;27.441486;77.698998;ASM004;RSM002;CH001;North;Sleepwell;T3;Tuesday;60
+DLR0034;Royal Mattress World;Sanjay Agarwal;Moradabad;Uttar Pradesh;Semi-Urban;28.794337;78.798323;ASM004;RSM002;CH001;North;Sleepwell;T2;Sunday;90
+DLR0035;City Interiors;Kamlesh Kumar;Chandigarh;Punjab;Urban;30.76931;76.751441;ASM005;RSM003;CH001;North;Kurlon;T1;Sunday;90
+DLR0036;Metro Sleep Centre;Rohit Patel;Chandigarh;Punjab;Urban;30.699323;76.749656;ASM005;RSM003;CH001;North;Sleepwell;T2;Wednesday;90
+DLR0037;Raj Sleep Centre;Sumit Nair;Ludhiana;Punjab;Urban;30.915674;75.832424;ASM005;RSM003;CH001;North;Sleepwell;T1;Tuesday;90
+DLR0038;Om Home Mart;Mahesh Patel;Amritsar;Punjab;Semi-Urban;31.615102;74.838141;ASM005;RSM003;CH001;North;Sleepwell;T1;Wednesday;90
+DLR0039;Modern Home Mart;Vijay Iyer;Jalandhar;Punjab;Semi-Urban;31.284976;75.528158;ASM005;RSM003;CH001;North;Kurlon;T3;Tuesday;60
+DLR0040;Laxmi Furnishings;Sachin Mishra;Jalandhar;Punjab;Semi-Urban;31.285478;75.540442;ASM005;RSM003;CH001;North;Sleepwell;T2;Tuesday;90
+DLR0041;Royal Sleep Centre;Santosh Saxena;Shimla;Himachal Pradesh;Rural;31.051874;77.212116;ASM005;RSM003;CH001;North;Kurlon;T1;Wednesday;90
+DLR0042;New Mattress World;Nitin Tiwari;Shimla;Himachal Pradesh;Rural;31.108887;77.172396;ASM005;RSM003;CH001;North;Sleepwell;T2;Sunday;90
+DLR0043;Prime Home Store;Naresh Chopra;Amritsar;Punjab;Semi-Urban;31.599727;74.88024;ASM005;RSM003;CH001;North;Kurlon;T3;Wednesday;60
+DLR0044;Popular Furniture;Umesh Reddy;Shimla;Himachal Pradesh;Rural;31.113139;77.199633;ASM005;RSM003;CH001;North;Sleepwell;T3;Sunday;60
+DLR0045;Metro Home Store;Ajay Agarwal;Chandigarh;Punjab;Urban;30.771097;76.823738;ASM006;RSM003;CH001;North;Sleepwell;T1;Sunday;90
+DLR0046;City Home Mart;Lokesh Mishra;Amritsar;Punjab;Semi-Urban;31.586591;74.829451;ASM006;RSM003;CH001;North;Both;T3;Wednesday;60
+DLR0047;Royal Home Store;Deepak Bansal;Amritsar;Punjab;Semi-Urban;31.661318;74.887012;ASM006;RSM003;CH001;North;Both;T1;Tuesday;90
+DLR0048;Prime Furniture;Pankaj Tiwari;Amritsar;Punjab;Semi-Urban;31.664443;74.830114;ASM006;RSM003;CH001;North;Kurlon;T1;Wednesday;90
+DLR0049;Prime Trading Co.;Vikas Nair;Shimla;Himachal Pradesh;Rural;31.11106;77.195239;ASM006;RSM003;CH001;North;Sleepwell;T2;Sunday;90
+DLR0050;Sri Home Store;Ankur Chaudhary;Amritsar;Punjab;Semi-Urban;31.585218;74.868059;ASM006;RSM003;CH001;North;Sleepwell;T3;Wednesday;60
+DLR0051;Laxmi Home Mart;Mahesh Pandey;Shimla;Himachal Pradesh;Rural;31.055326;77.170201;ASM006;RSM003;CH001;North;Sleepwell;T2;Sunday;90
+DLR0052;Om Home Mart;Dinesh Chopra;Chandigarh;Punjab;Urban;30.6919;76.761565;ASM006;RSM003;CH001;North;Kurlon;T2;Tuesday;90
+DLR0053;Sri Interiors;Santosh Saxena;Ludhiana;Punjab;Urban;30.879127;75.810156;ASM006;RSM003;CH001;North;Sleepwell;T1;Sunday;90
+DLR0054;Shree Sleep Centre;Manoj Tiwari;Belagavi;Karnataka;Semi-Urban;15.883519;74.483252;ASM007;RSM004;CH002;South;Kurlon;T1;Wednesday;90
+DLR0055;Modern Mattress World;Suresh Chopra;Belagavi;Karnataka;Semi-Urban;15.849822;74.531541;ASM007;RSM004;CH002;South;Kurlon;T2;Wednesday;90
+DLR0056;Prime Mattress World;Rohit Verma;Mangaluru;Karnataka;Semi-Urban;12.929207;74.846735;ASM007;RSM004;CH002;South;Kurlon;T2;Wednesday;90
+DLR0057;Star Sleep Centre;Rakesh Saxena;Hubballi;Karnataka;Semi-Urban;15.354713;75.142681;ASM007;RSM004;CH002;South;Sleepwell;T3;Tuesday;60
+DLR0058;Shree Furnishings;Pankaj Kumar;Hubballi;Karnataka;Semi-Urban;15.346215;75.164947;ASM007;RSM004;CH002;South;Sleepwell;T1;Tuesday;90
+DLR0059;Metro Trading Co.;Mukesh Iyer;Belagavi;Karnataka;Semi-Urban;15.821776;74.527496;ASM007;RSM004;CH002;South;Kurlon;T1;Tuesday;90
+DLR0060;Sri Sleep Centre;Sanjay Kapoor;Mysuru;Karnataka;Semi-Urban;12.273674;76.649402;ASM008;RSM004;CH002;South;Kurlon;T2;Wednesday;90
+DLR0061;Om Furnishings;Sachin Patel;Mangaluru;Karnataka;Semi-Urban;12.906583;74.861736;ASM008;RSM004;CH002;South;Both;T2;Tuesday;90
+DLR0062;Popular Home Store;Ajay Agarwal;Belagavi;Karnataka;Semi-Urban;15.837445;74.512502;ASM008;RSM004;CH002;South;Both;T1;Sunday;90
+DLR0063;City Home Mart;Lokesh Kumar;Hubballi;Karnataka;Semi-Urban;15.358294;75.150469;ASM008;RSM004;CH002;South;Sleepwell;T1;Sunday;90
+DLR0064;Modern Home Store;Prakash Kumar;Belagavi;Karnataka;Semi-Urban;15.866165;74.481912;ASM008;RSM004;CH002;South;Kurlon;T2;Sunday;90
+DLR0065;Modern Furniture;Mahesh Dubey;Belagavi;Karnataka;Semi-Urban;15.856682;74.537908;ASM008;RSM004;CH002;South;Kurlon;T1;Wednesday;90
+DLR0066;Sri Furniture;Avinash Gupta;Hubballi;Karnataka;Semi-Urban;15.382751;75.146386;ASM008;RSM004;CH002;South;Both;T3;Wednesday;60
+DLR0067;Prime Trading Co.;Ajay Kumar;Chennai;Tamil Nadu;Urban;13.033891;80.291359;ASM009;RSM005;CH002;South;Both;T2;Sunday;90
+DLR0068;Sri Sleep Centre;Pankaj Singh;Tiruchirappalli;Tamil Nadu;Semi-Urban;10.769979;78.731575;ASM009;RSM005;CH002;South;Both;T1;Tuesday;90
+DLR0069;Popular Home Store;Mukesh Sharma;Coimbatore;Tamil Nadu;Urban;11.052166;76.93422;ASM009;RSM005;CH002;South;Sleepwell;T1;Tuesday;90
+DLR0070;Om Trading Co.;Manoj Tiwari;Salem;Tamil Nadu;Semi-Urban;11.662548;78.121375;ASM009;RSM005;CH002;South;Sleepwell;T1;Wednesday;90
+DLR0071;Metro Mattress World;Lokesh Singh;Madurai;Tamil Nadu;Semi-Urban;9.936049;78.163449;ASM009;RSM005;CH002;South;Both;T3;Wednesday;60
+DLR0072;Star Mattress World;Rajesh Singh;Coimbatore;Tamil Nadu;Urban;10.990207;76.963858;ASM009;RSM005;CH002;South;Both;T1;Wednesday;90
+DLR0073;National Furnishings;Kamlesh Agarwal;Chennai;Tamil Nadu;Urban;13.098119;80.233747;ASM009;RSM005;CH002;South;Kurlon;T2;Tuesday;90
+DLR0074;Modern Furnishings;Nitin Chaudhary;Chennai;Tamil Nadu;Urban;13.129717;80.259699;ASM009;RSM005;CH002;South;Sleepwell;T2;Tuesday;90
+DLR0075;Om Home Mart;Mohit Saxena;Madurai;Tamil Nadu;Semi-Urban;9.936778;78.145728;ASM010;RSM005;CH002;South;Sleepwell;T2;Wednesday;90
+DLR0076;Metro Furniture;Prakash Agarwal;Madurai;Tamil Nadu;Semi-Urban;9.975403;78.100195;ASM010;RSM005;CH002;South;Kurlon;T2;Tuesday;90
+DLR0077;Modern Sleep Centre;Kamlesh Goel;Coimbatore;Tamil Nadu;Urban;11.065736;76.957818;ASM010;RSM005;CH002;South;Kurlon;T1;Wednesday;90
+DLR0078;Metro Trading Co.;Mahesh Reddy;Tiruchirappalli;Tamil Nadu;Semi-Urban;10.784184;78.71803;ASM010;RSM005;CH002;South;Sleepwell;T1;Tuesday;90
+DLR0079;Metro Home Store;Manoj Gupta;Tiruchirappalli;Tamil Nadu;Semi-Urban;10.747303;78.69237;ASM010;RSM005;CH002;South;Kurlon;T3;Sunday;60
+DLR0080;New Furnishings;Nitin Joshi;Madurai;Tamil Nadu;Semi-Urban;9.891863;78.169285;ASM010;RSM005;CH002;South;Sleepwell;T1;Sunday;90
+DLR0081;Prime Furniture;Vikas Mehta;Chennai;Tamil Nadu;Urban;13.110948;80.261924;ASM010;RSM005;CH002;South;Sleepwell;T2;Sunday;90
+DLR0082;City Sleep Centre;Vikas Yadav;Tiruchirappalli;Tamil Nadu;Semi-Urban;10.77189;78.709792;ASM010;RSM005;CH002;South;Both;T1;Sunday;90
+DLR0083;Metro Furnishings;Rohit Kumar;Coimbatore;Tamil Nadu;Urban;11.054934;76.940074;ASM011;RSM005;CH002;South;Both;T1;Sunday;90
+DLR0084;Popular Furniture;Sumit Verma;Chennai;Tamil Nadu;Urban;13.056846;80.287367;ASM011;RSM005;CH002;South;Both;T2;Sunday;90
+DLR0085;Prime Mattress World;Avinash Kumar;Salem;Tamil Nadu;Semi-Urban;11.701513;78.145208;ASM011;RSM005;CH002;South;Sleepwell;T3;Wednesday;60
+DLR0086;Om Furniture;Prakash Nair;Chennai;Tamil Nadu;Urban;13.086252;80.242127;ASM011;RSM005;CH002;South;Both;T3;Wednesday;60
+DLR0087;Om Furnishings;Nitin Nair;Salem;Tamil Nadu;Semi-Urban;11.626823;78.169498;ASM011;RSM005;CH002;South;Kurlon;T1;Tuesday;90
+DLR0088;Shree Trading Co.;Pankaj Rao;Chennai;Tamil Nadu;Urban;13.051872;80.265601;ASM011;RSM005;CH002;South;Sleepwell;T1;Sunday;90
+DLR0089;National Mattress World;Mohit Pandey;Tiruchirappalli;Tamil Nadu;Semi-Urban;10.75489;78.669193;ASM011;RSM005;CH002;South;Kurlon;T1;Tuesday;90
+DLR0090;Metro Furnishings;Mahesh Rao;Tiruchirappalli;Tamil Nadu;Semi-Urban;10.787601;78.713675;ASM011;RSM005;CH002;South;Sleepwell;T3;Tuesday;60
+DLR0091;Prime Home Mart;Mahesh Yadav;Chennai;Tamil Nadu;Urban;13.126147;80.278704;ASM011;RSM005;CH002;South;Both;T2;Sunday;90
+DLR0092;Prime Home Mart;Sachin Tiwari;Coimbatore;Tamil Nadu;Urban;11.053867;76.944059;ASM011;RSM005;CH002;South;Sleepwell;T2;Sunday;90
+DLR0093;Shree Mattress World;Sanjay Pandey;Vijayawada;Andhra Pradesh;Semi-Urban;16.491668;80.590655;ASM012;RSM006;CH002;South;Sleepwell;T2;Tuesday;90
+DLR0094;New Furniture;Lokesh Saxena;Visakhapatnam;Andhra Pradesh;Urban;17.699804;83.202443;ASM012;RSM006;CH002;South;Sleepwell;T1;Tuesday;90
+DLR0095;Prime Home Store;Umesh Mishra;Vijayawada;Andhra Pradesh;Semi-Urban;16.487596;80.609975;ASM012;RSM006;CH002;South;Kurlon;T3;Sunday;60
+DLR0096;Laxmi Trading Co.;Ganesh Shah;Warangal;Telangana;Semi-Urban;17.952067;79.634728;ASM012;RSM006;CH002;South;Sleepwell;T2;Tuesday;90
+DLR0097;Metro Home Store;Mohit Chaudhary;Secunderabad;Telangana;Urban;17.433845;78.479133;ASM012;RSM006;CH002;South;Kurlon;T1;Tuesday;90
+DLR0098;Metro Home Store;Dinesh Chopra;Visakhapatnam;Andhra Pradesh;Urban;17.643677;83.266843;ASM012;RSM006;CH002;South;Sleepwell;T1;Sunday;90
+DLR0099;Metro Furnishings;Umesh Sharma;Vijayawada;Andhra Pradesh;Semi-Urban;16.506306;80.647956;ASM013;RSM006;CH002;South;Sleepwell;T1;Tuesday;90
+DLR0100;Modern Sleep Centre;Mahesh Yadav;Vijayawada;Andhra Pradesh;Semi-Urban;16.469762;80.652199;ASM013;RSM006;CH002;South;Sleepwell;T1;Sunday;90
+DLR0101;New Furniture;Nitin Iyer;Secunderabad;Telangana;Urban;17.408639;78.515731;ASM013;RSM006;CH002;South;Kurlon;T2;Sunday;90
+DLR0102;Royal Trading Co.;Ajay Agarwal;Secunderabad;Telangana;Urban;17.435755;78.476235;ASM013;RSM006;CH002;South;Both;T1;Tuesday;90
+DLR0103;Metro Furnishings;Ajay Dubey;Secunderabad;Telangana;Urban;17.420538;78.468304;ASM013;RSM006;CH002;South;Both;T3;Tuesday;60
+DLR0104;Shree Sleep Centre;Ramesh Rao;Secunderabad;Telangana;Urban;17.421458;78.4951;ASM013;RSM006;CH002;South;Kurlon;T2;Sunday;90
+DLR0105;National Mattress World;Naresh Chopra;Secunderabad;Telangana;Urban;17.419209;78.477485;ASM013;RSM006;CH002;South;Both;T2;Tuesday;90
+DLR0106;Prime Interiors;Mukesh Kapoor;Nashik;Maharashtra;Semi-Urban;20.026529;73.751739;ASM014;RSM007;CH003;West;Both;T2;Wednesday;90
+DLR0107;Popular Mattress World;Sumit Reddy;Nagpur;Maharashtra;Urban;21.1979;79.069263;ASM014;RSM007;CH003;West;Sleepwell;T2;Wednesday;90
+DLR0108;City Home Mart;Avinash Kumar;Nashik;Maharashtra;Semi-Urban;19.954217;73.80324;ASM014;RSM007;CH003;West;Sleepwell;T3;Sunday;60
+DLR0109;New Interiors;Kamlesh Srivastava;Nagpur;Maharashtra;Urban;21.185011;79.119568;ASM014;RSM007;CH003;West;Kurlon;T2;Sunday;90
+DLR0110;Modern Trading Co.;Ramesh Saxena;Mumbai;Maharashtra;Urban;19.032424;72.915765;ASM014;RSM007;CH003;West;Kurlon;T3;Sunday;60
+DLR0111;Shree Interiors;Vijay Verma;Nashik;Maharashtra;Semi-Urban;20.005549;73.81037;ASM014;RSM007;CH003;West;Both;T1;Sunday;90
+DLR0112;Sri Sleep Centre;Lokesh Patel;Mumbai;Maharashtra;Urban;19.093076;72.840243;ASM014;RSM007;CH003;West;Kurlon;T1;Tuesday;90
+DLR0113;Metro Home Mart;Umesh Saxena;Mumbai;Maharashtra;Urban;19.034001;72.842316;ASM014;RSM007;CH003;West;Kurlon;T1;Tuesday;90
+DLR0114;Star Interiors;Vijay Dubey;Nashik;Maharashtra;Semi-Urban;19.969554;73.745457;ASM014;RSM007;CH003;West;Kurlon;T1;Sunday;90
+DLR0115;New Home Store;Deepak Nair;Aurangabad;Maharashtra;Semi-Urban;19.906711;75.332358;ASM015;RSM007;CH003;West;Both;T3;Wednesday;60
+DLR0116;Royal Interiors;Suresh Joshi;Nagpur;Maharashtra;Urban;21.169868;79.112996;ASM015;RSM007;CH003;West;Kurlon;T2;Sunday;90
+DLR0117;Royal Mattress World;Nitin Singh;Pune;Maharashtra;Urban;18.507187;73.884978;ASM015;RSM007;CH003;West;Sleepwell;T1;Sunday;90
+DLR0118;Star Home Store;Vikas Jain;Nagpur;Maharashtra;Urban;21.115731;79.117333;ASM015;RSM007;CH003;West;Sleepwell;T1;Wednesday;90
+DLR0119;Royal Home Store;Santosh Pandey;Nashik;Maharashtra;Semi-Urban;20.031585;73.771994;ASM015;RSM007;CH003;West;Both;T2;Sunday;90
+DLR0120;Prime Mattress World;Nitin Iyer;Mumbai;Maharashtra;Urban;19.056892;72.85916;ASM015;RSM007;CH003;West;Kurlon;T3;Sunday;60
+DLR0121;Royal Mattress World;Dinesh Mehta;Nagpur;Maharashtra;Urban;21.100146;79.10573;ASM015;RSM007;CH003;West;Kurlon;T3;Wednesday;60
+DLR0122;Royal Home Mart;Mahesh Pillai;Aurangabad;Maharashtra;Semi-Urban;19.839558;75.303351;ASM015;RSM007;CH003;West;Sleepwell;T2;Wednesday;90
+DLR0123;Prime Home Store;Rajesh Singh;Mumbai;Maharashtra;Urban;19.114355;72.843611;ASM015;RSM007;CH003;West;Kurlon;T1;Sunday;90
+DLR0124;Sri Furnishings;Mahesh Goel;Aurangabad;Maharashtra;Semi-Urban;19.834033;75.373592;ASM015;RSM007;CH003;West;Sleepwell;T1;Sunday;90
+DLR0125;City Home Store;Santosh Pillai;Nashik;Maharashtra;Semi-Urban;19.977224;73.80303;ASM016;RSM007;CH003;West;Sleepwell;T2;Tuesday;90
+DLR0126;Modern Furniture;Avinash Bansal;Aurangabad;Maharashtra;Semi-Urban;19.873316;75.362443;ASM016;RSM007;CH003;West;Kurlon;T1;Tuesday;90
+DLR0127;New Interiors;Deepak Kapoor;Mumbai;Maharashtra;Urban;19.028772;72.868302;ASM016;RSM007;CH003;West;Kurlon;T2;Wednesday;90
+DLR0128;Prime Mattress World;Suresh Kapoor;Aurangabad;Maharashtra;Semi-Urban;19.851902;75.379576;ASM016;RSM007;CH003;West;Both;T1;Tuesday;90
+DLR0129;Metro Sleep Centre;Santosh Sharma;Pune;Maharashtra;Urban;18.529252;73.890621;ASM016;RSM007;CH003;West;Sleepwell;T2;Wednesday;90
+DLR0130;Prime Furnishings;Ganesh Goel;Mumbai;Maharashtra;Urban;19.053173;72.891413;ASM016;RSM007;CH003;West;Sleepwell;T3;Sunday;60
+DLR0131;Om Home Mart;Rohit Agarwal;Nagpur;Maharashtra;Urban;21.130177;79.053645;ASM016;RSM007;CH003;West;Sleepwell;T1;Tuesday;90
+DLR0132;Sri Furnishings;Deepak Verma;Vadodara;Gujarat;Urban;22.334534;73.1638;ASM017;RSM008;CH003;West;Sleepwell;T3;Wednesday;60
+DLR0133;New Sleep Centre;Manoj Dubey;Surat;Gujarat;Urban;21.208455;72.829308;ASM017;RSM008;CH003;West;Kurlon;T1;Sunday;90
+DLR0134;Star Home Store;Ganesh Iyer;Rajkot;Gujarat;Semi-Urban;22.26609;70.7575;ASM017;RSM008;CH003;West;Kurlon;T3;Wednesday;60
+DLR0135;New Trading Co.;Rajesh Gupta;Vadodara;Gujarat;Urban;22.28974;73.149592;ASM017;RSM008;CH003;West;Sleepwell;T3;Tuesday;60
+DLR0136;Modern Mattress World;Mahesh Agarwal;Ahmedabad;Gujarat;Urban;23.010835;72.579747;ASM017;RSM008;CH003;West;Kurlon;T1;Wednesday;90
+DLR0137;Raj Sleep Centre;Rohit Nair;Surat;Gujarat;Urban;21.195224;72.846747;ASM017;RSM008;CH003;West;Both;T2;Tuesday;90
+DLR0138;National Furnishings;Dinesh Chopra;Rajkot;Gujarat;Semi-Urban;22.340278;70.821431;ASM017;RSM008;CH003;West;Kurlon;T2;Tuesday;90
+DLR0139;Sri Mattress World;Ajay Kumar;Ahmedabad;Gujarat;Urban;23.01881;72.579735;ASM017;RSM008;CH003;West;Both;T2;Sunday;90
+DLR0140;Popular Trading Co.;Suresh Shah;Rajkot;Gujarat;Semi-Urban;22.276414;70.815479;ASM017;RSM008;CH003;West;Kurlon;T1;Tuesday;90
+DLR0141;Royal Home Store;Sumit Joshi;Vadodara;Gujarat;Urban;22.291095;73.224285;ASM017;RSM008;CH003;West;Sleepwell;T1;Sunday;90
+DLR0142;Royal Furniture;Vikas Gupta;Surat;Gujarat;Urban;21.139276;72.863293;ASM018;RSM008;CH003;West;Sleepwell;T2;Tuesday;90
+DLR0143;National Sleep Centre;Umesh Shah;Surat;Gujarat;Urban;21.216052;72.827458;ASM018;RSM008;CH003;West;Sleepwell;T1;Tuesday;90
+DLR0144;Prime Furniture;Vijay Patel;Bhavnagar;Gujarat;Semi-Urban;21.712005;72.17803;ASM018;RSM008;CH003;West;Kurlon;T3;Wednesday;60
+DLR0145;Royal Home Mart;Santosh Singh;Surat;Gujarat;Urban;21.16667;72.84772;ASM018;RSM008;CH003;West;Both;T3;Sunday;60
+DLR0146;Star Furniture;Rohit Chaudhary;Surat;Gujarat;Urban;21.134993;72.856547;ASM018;RSM008;CH003;West;Kurlon;T1;Wednesday;90
+DLR0147;National Trading Co.;Pankaj Pandey;Vadodara;Gujarat;Urban;22.332655;73.162236;ASM018;RSM008;CH003;West;Sleepwell;T3;Wednesday;60
+DLR0148;Sri Mattress World;Santosh Yadav;Vadodara;Gujarat;Urban;22.302047;73.228684;ASM018;RSM008;CH003;West;Sleepwell;T2;Tuesday;90
+DLR0149;Popular Trading Co.;Rajesh Tiwari;Surat;Gujarat;Urban;21.219235;72.814267;ASM018;RSM008;CH003;West;Kurlon;T2;Wednesday;90
+DLR0150;Om Home Mart;Deepak Saxena;Rajkot;Gujarat;Semi-Urban;22.328521;70.827975;ASM018;RSM008;CH003;West;Kurlon;T1;Tuesday;90
+DLR0151;Ganesh Furnishings;Dinesh Dubey;Surat;Gujarat;Urban;21.142627;72.867699;ASM018;RSM008;CH003;West;Both;T1;Wednesday;90
+DLR0152;Om Home Store;Umesh Goel;Jodhpur;Rajasthan;Semi-Urban;26.313408;73.028969;ASM019;RSM009;CH003;West;Sleepwell;T2;Wednesday;90
+DLR0153;Om Interiors;Ankur Bansal;Jaipur;Rajasthan;Urban;26.914728;75.78744;ASM019;RSM009;CH003;West;Sleepwell;T1;Wednesday;90
+DLR0154;Laxmi Interiors;Sachin Mishra;Udaipur;Rajasthan;Semi-Urban;24.531401;73.650626;ASM019;RSM009;CH003;West;Kurlon;T2;Wednesday;90
+DLR0155;Om Home Store;Sachin Reddy;Jaipur;Rajasthan;Urban;26.943523;75.806902;ASM019;RSM009;CH003;West;Sleepwell;T3;Sunday;60
+DLR0156;Prime Furniture;Ramesh Chaudhary;Kota;Rajasthan;Semi-Urban;25.203854;75.7995;ASM019;RSM009;CH003;West;Kurlon;T1;Sunday;90
+DLR0157;Modern Home Mart;Deepak Kapoor;Udaipur;Rajasthan;Semi-Urban;24.603571;73.70899;ASM019;RSM009;CH003;West;Sleepwell;T2;Sunday;90
+DLR0158;Star Home Mart;Sanjay Gupta;Jodhpur;Rajasthan;Semi-Urban;26.288308;73.018812;ASM019;RSM009;CH003;West;Sleepwell;T1;Sunday;90
+DLR0159;Royal Furnishings;Mahesh Chopra;Bikaner;Rajasthan;Rural;28.054885;73.345187;ASM020;RSM009;CH003;West;Sleepwell;T3;Tuesday;60
+DLR0160;Raj Trading Co.;Nitin Agarwal;Jaipur;Rajasthan;Urban;26.945659;75.784707;ASM020;RSM009;CH003;West;Sleepwell;T1;Sunday;90
+DLR0161;Sri Trading Co.;Ankur Bansal;Jaipur;Rajasthan;Urban;26.941659;75.824432;ASM020;RSM009;CH003;West;Kurlon;T1;Tuesday;90
+DLR0162;Laxmi Home Store;Sumit Dubey;Kota;Rajasthan;Semi-Urban;25.140696;75.851085;ASM020;RSM009;CH003;West;Kurlon;T1;Sunday;90
+DLR0163;Modern Furnishings;Ankur Pillai;Bikaner;Rajasthan;Rural;28.063531;73.343882;ASM020;RSM009;CH003;West;Kurlon;T3;Sunday;60
+DLR0164;Star Mattress World;Mohit Goel;Jodhpur;Rajasthan;Semi-Urban;26.253818;73.030252;ASM020;RSM009;CH003;West;Sleepwell;T2;Wednesday;90
+DLR0165;New Mattress World;Sumit Saxena;Bikaner;Rajasthan;Rural;28.027064;73.326716;ASM020;RSM009;CH003;West;Both;T1;Sunday;90
+DLR0166;Royal Trading Co.;Dinesh Iyer;Jodhpur;Rajasthan;Semi-Urban;26.315359;72.973231;ASM020;RSM009;CH003;West;Both;T2;Wednesday;90
+DLR0167;Laxmi Trading Co.;Mohit Joshi;Bikaner;Rajasthan;Rural;27.97538;73.334367;ASM020;RSM009;CH003;West;Sleepwell;T2;Wednesday;90
+DLR0168;Om Sleep Centre;Rakesh Gupta;Kota;Rajasthan;Semi-Urban;25.200969;75.805481;ASM021;RSM009;CH003;West;Both;T1;Wednesday;90
+DLR0169;Laxmi Interiors;Pankaj Tiwari;Bikaner;Rajasthan;Rural;28.023704;73.269195;ASM021;RSM009;CH003;West;Sleepwell;T2;Tuesday;90
+DLR0170;New Mattress World;Manoj Jain;Kota;Rajasthan;Semi-Urban;25.221593;75.884499;ASM021;RSM009;CH003;West;Sleepwell;T1;Tuesday;90
+DLR0171;Laxmi Home Mart;Mohit Singh;Jaipur;Rajasthan;Urban;26.881078;75.802951;ASM021;RSM009;CH003;West;Both;T1;Sunday;90
+DLR0172;New Home Mart;Sanjay Agarwal;Bikaner;Rajasthan;Rural;28.052162;73.351099;ASM021;RSM009;CH003;West;Kurlon;T3;Tuesday;60
+DLR0173;Raj Mattress World;Sachin Kumar;Udaipur;Rajasthan;Semi-Urban;24.598689;73.670135;ASM021;RSM009;CH003;West;Kurlon;T2;Tuesday;90
+DLR0174;New Home Store;Lokesh Mehta;Jaipur;Rajasthan;Urban;26.864177;75.797272;ASM021;RSM009;CH003;West;Sleepwell;T1;Wednesday;90
+DLR0175;Ganesh Home Store;Prakash Singh;Bikaner;Rajasthan;Rural;28.016127;73.314966;ASM021;RSM009;CH003;West;Both;T2;Sunday;90
+DLR0176;City Home Mart;Prakash Srivastava;Asansol;West Bengal;Semi-Urban;23.718566;87.02122;ASM022;RSM010;CH004;East;Kurlon;T3;Tuesday;60
+DLR0177;Metro Home Store;Ramesh Chaudhary;Siliguri;West Bengal;Semi-Urban;26.733354;88.442662;ASM022;RSM010;CH004;East;Sleepwell;T3;Wednesday;60
+DLR0178;New Sleep Centre;Ajay Sharma;Asansol;West Bengal;Semi-Urban;23.68647;87.001041;ASM022;RSM010;CH004;East;Kurlon;T1;Wednesday;90
+DLR0179;Shree Interiors;Ajay Kapoor;Asansol;West Bengal;Semi-Urban;23.646286;86.986944;ASM022;RSM010;CH004;East;Kurlon;T1;Tuesday;90
+DLR0180;Raj Mattress World;Avinash Joshi;Siliguri;West Bengal;Semi-Urban;26.718768;88.469823;ASM022;RSM010;CH004;East;Kurlon;T1;Wednesday;90
+DLR0181;Popular Home Store;Pankaj Joshi;Asansol;West Bengal;Semi-Urban;23.655024;86.965736;ASM022;RSM010;CH004;East;Sleepwell;T3;Tuesday;60
+DLR0182;Popular Furnishings;Suresh Shah;Asansol;West Bengal;Semi-Urban;23.702954;86.953919;ASM022;RSM010;CH004;East;Kurlon;T2;Tuesday;90
+DLR0183;Royal Furnishings;Rakesh Bansal;Durgapur;West Bengal;Semi-Urban;23.560084;87.349462;ASM022;RSM010;CH004;East;Sleepwell;T2;Wednesday;90
+DLR0184;Star Furniture;Rohit Nair;Asansol;West Bengal;Semi-Urban;23.700551;86.967742;ASM022;RSM010;CH004;East;Sleepwell;T1;Wednesday;90
+DLR0185;Prime Home Mart;Umesh Pillai;Asansol;West Bengal;Semi-Urban;23.733842;86.998212;ASM022;RSM010;CH004;East;Both;T2;Wednesday;90
+DLR0186;Sri Home Mart;Umesh Singh;Durgapur;West Bengal;Semi-Urban;23.565455;87.338777;ASM023;RSM010;CH004;East;Kurlon;T1;Sunday;90
+DLR0187;Ganesh Sleep Centre;Sachin Goel;Howrah;West Bengal;Urban;22.595491;88.285378;ASM023;RSM010;CH004;East;Kurlon;T2;Tuesday;90
+DLR0188;Popular Home Mart;Mahesh Verma;Kolkata;West Bengal;Urban;22.602326;88.357167;ASM023;RSM010;CH004;East;Kurlon;T1;Tuesday;90
+DLR0189;National Mattress World;Mukesh Gupta;Asansol;West Bengal;Semi-Urban;23.725057;87.043076;ASM023;RSM010;CH004;East;Both;T1;Wednesday;90
+DLR0190;Metro Home Store;Mahesh Nair;Durgapur;West Bengal;Semi-Urban;23.558608;87.321774;ASM023;RSM010;CH004;East;Both;T3;Tuesday;60
+DLR0191;Ganesh Sleep Centre;Dinesh Kapoor;Howrah;West Bengal;Urban;22.550646;88.267239;ASM023;RSM010;CH004;East;Sleepwell;T2;Wednesday;90
+DLR0192;Royal Mattress World;Vikas Yadav;Siliguri;West Bengal;Semi-Urban;26.71165;88.380972;ASM024;RSM010;CH004;East;Kurlon;T1;Sunday;90
+DLR0193;Laxmi Interiors;Mukesh Srivastava;Asansol;West Bengal;Semi-Urban;23.713543;87.037274;ASM024;RSM010;CH004;East;Both;T1;Sunday;90
+DLR0194;National Mattress World;Avinash Joshi;Durgapur;West Bengal;Semi-Urban;23.518287;87.346426;ASM024;RSM010;CH004;East;Kurlon;T3;Wednesday;60
+DLR0195;Laxmi Home Mart;Santosh Singh;Siliguri;West Bengal;Semi-Urban;26.728921;88.381182;ASM024;RSM010;CH004;East;Sleepwell;T2;Tuesday;90
+DLR0196;Royal Home Mart;Prakash Kumar;Durgapur;West Bengal;Semi-Urban;23.570071;87.307231;ASM024;RSM010;CH004;East;Both;T1;Sunday;90
+DLR0197;Star Sleep Centre;Rohit Rao;Asansol;West Bengal;Semi-Urban;23.682152;86.963447;ASM024;RSM010;CH004;East;Sleepwell;T2;Tuesday;90
+DLR0198;Om Mattress World;Umesh Tiwari;Muzaffarpur;Bihar;Semi-Urban;26.127589;85.404913;ASM025;RSM011;CH004;East;Both;T2;Wednesday;90
+DLR0199;Sri Sleep Centre;Deepak Yadav;Patna;Bihar;Urban;25.567911;85.124363;ASM025;RSM011;CH004;East;Sleepwell;T3;Wednesday;60
+DLR0200;Raj Interiors;Naresh Dubey;Ranchi;Jharkhand;Urban;23.384044;85.33007;ASM025;RSM011;CH004;East;Sleepwell;T1;Sunday;90
+DLR0201;Modern Furnishings;Rajesh Reddy;Ranchi;Jharkhand;Urban;23.312936;85.333759;ASM025;RSM011;CH004;East;Sleepwell;T2;Sunday;90
+DLR0202;Star Sleep Centre;Vijay Nair;Muzaffarpur;Bihar;Semi-Urban;26.133979;85.393378;ASM025;RSM011;CH004;East;Sleepwell;T1;Sunday;90
+DLR0203;Shree Home Mart;Rohit Yadav;Jamshedpur;Jharkhand;Urban;22.844696;86.177707;ASM025;RSM011;CH004;East;Kurlon;T1;Wednesday;90
+DLR0204;Prime Mattress World;Lokesh Agarwal;Patna;Bihar;Urban;25.602224;85.113956;ASM025;RSM011;CH004;East;Both;T1;Wednesday;90
+DLR0205;Shree Furnishings;Dinesh Yadav;Patna;Bihar;Urban;25.575215;85.186972;ASM025;RSM011;CH004;East;Kurlon;T2;Tuesday;90
+DLR0206;Royal Mattress World;Mohit Dubey;Muzaffarpur;Bihar;Semi-Urban;26.117015;85.359219;ASM026;RSM011;CH004;East;Sleepwell;T1;Sunday;90
+DLR0207;Metro Home Store;Prakash Rao;Ranchi;Jharkhand;Urban;23.305861;85.332824;ASM026;RSM011;CH004;East;Sleepwell;T2;Wednesday;90
+DLR0208;Shree Trading Co.;Ankur Iyer;Jamshedpur;Jharkhand;Urban;22.828914;86.130893;ASM026;RSM011;CH004;East;Sleepwell;T2;Sunday;90
+DLR0209;National Sleep Centre;Rohit Kumar;Gaya;Bihar;Semi-Urban;24.788784;84.971674;ASM026;RSM011;CH004;East;Kurlon;T1;Wednesday;90
+DLR0210;Ganesh Furnishings;Mahesh Reddy;Muzaffarpur;Bihar;Semi-Urban;26.104766;85.41324;ASM026;RSM011;CH004;East;Kurlon;T1;Sunday;90
+DLR0211;City Trading Co.;Sachin Nair;Muzaffarpur;Bihar;Semi-Urban;26.151905;85.358987;ASM026;RSM011;CH004;East;Both;T3;Sunday;60
+DLR0212;Popular Home Mart;Pankaj Rao;Patna;Bihar;Urban;25.608537;85.099875;ASM026;RSM011;CH004;East;Both;T2;Wednesday;90
+DLR0213;New Sleep Centre;Rohit Goel;Ranchi;Jharkhand;Urban;23.345802;85.353824;ASM026;RSM011;CH004;East;Both;T1;Sunday;90
+DLR0214;City Trading Co.;Ankur Bansal;Patna;Bihar;Urban;25.636628;85.147656;ASM027;RSM011;CH004;East;Sleepwell;T1;Tuesday;90
+DLR0215;Laxmi Interiors;Avinash Chopra;Jamshedpur;Jharkhand;Urban;22.832615;86.162345;ASM027;RSM011;CH004;East;Sleepwell;T3;Wednesday;60
+DLR0216;Prime Mattress World;Manoj Reddy;Gaya;Bihar;Semi-Urban;24.761482;84.97149;ASM027;RSM011;CH004;East;Both;T1;Wednesday;90
+DLR0217;Metro Sleep Centre;Rohit Rao;Muzaffarpur;Bihar;Semi-Urban;26.161788;85.413427;ASM027;RSM011;CH004;East;Kurlon;T3;Sunday;60
+DLR0218;Star Furniture;Deepak Chopra;Gaya;Bihar;Semi-Urban;24.814768;85.024948;ASM027;RSM011;CH004;East;Kurlon;T1;Wednesday;90
+DLR0219;Om Furnishings;Ganesh Verma;Gaya;Bihar;Semi-Urban;24.783194;85.018637;ASM027;RSM011;CH004;East;Both;T2;Tuesday;90
+DLR0220;Metro Interiors;Vikas Verma;Muzaffarpur;Bihar;Semi-Urban;26.08961;85.4016;ASM027;RSM011;CH004;East;Kurlon;T2;Tuesday;90
+DLR0221;Popular Furnishings;Sanjay Gupta;Muzaffarpur;Bihar;Semi-Urban;26.152158;85.42028;ASM027;RSM011;CH004;East;Kurlon;T3;Sunday;60
+DLR0222;Laxmi Interiors;Mukesh Nair;Ranchi;Jharkhand;Urban;23.335006;85.262275;ASM027;RSM011;CH004;East;Sleepwell;T1;Wednesday;90
+DLR0223;Raj Home Mart;Pankaj Mishra;Patna;Bihar;Urban;25.606496;85.184518;ASM027;RSM011;CH004;East;Sleepwell;T2;Wednesday;90
+DLR0224;Metro Furnishings;Ramesh Pandey;Dibrugarh;Assam;Rural;27.470493;94.908993;ASM028;RSM012;CH004;East;Sleepwell;T1;Wednesday;90
+DLR0225;New Interiors;Kamlesh Joshi;Rourkela;Odisha;Semi-Urban;22.275693;84.81878;ASM028;RSM012;CH004;East;Kurlon;T1;Wednesday;90
+DLR0226;Om Sleep Centre;Mahesh Nair;Cuttack;Odisha;Semi-Urban;20.475623;85.886484;ASM028;RSM012;CH004;East;Sleepwell;T2;Wednesday;90
+DLR0227;Om Furniture;Sachin Iyer;Cuttack;Odisha;Semi-Urban;20.487911;85.840677;ASM028;RSM012;CH004;East;Sleepwell;T1;Wednesday;90
+DLR0228;Laxmi Furniture;Kamlesh Chopra;Rourkela;Odisha;Semi-Urban;22.257385;84.826379;ASM028;RSM012;CH004;East;Sleepwell;T3;Sunday;60
+DLR0229;Royal Home Mart;Nitin Tiwari;Rourkela;Odisha;Semi-Urban;22.287621;84.870793;ASM028;RSM012;CH004;East;Both;T2;Tuesday;90
+DLR0230;Laxmi Mattress World;Sanjay Dubey;Dibrugarh;Assam;Rural;27.516516;94.956259;ASM028;RSM012;CH004;East;Sleepwell;T2;Tuesday;90
+DLR0231;Popular Interiors;Sanjay Verma;Guwahati;Assam;Urban;26.135089;91.707888;ASM029;RSM012;CH004;East;Sleepwell;T1;Tuesday;90
+DLR0232;Popular Furnishings;Naresh Chaudhary;Bhubaneswar;Odisha;Urban;20.316826;85.861225;ASM029;RSM012;CH004;East;Kurlon;T1;Sunday;90
+DLR0233;National Furniture;Rakesh Rao;Bhubaneswar;Odisha;Urban;20.285864;85.855541;ASM029;RSM012;CH004;East;Kurlon;T2;Sunday;90
+DLR0234;Royal Furniture;Pankaj Pillai;Bhubaneswar;Odisha;Urban;20.305328;85.773672;ASM029;RSM012;CH004;East;Sleepwell;T1;Wednesday;90
+DLR0235;Sri Home Mart;Mohit Verma;Bhubaneswar;Odisha;Urban;20.249313;85.799929;ASM029;RSM012;CH004;East;Both;T2;Tuesday;90
+DLR0236;National Home Store;Vijay Jain;Bhubaneswar;Odisha;Urban;20.297137;85.867935;ASM029;RSM012;CH004;East;Both;T2;Wednesday;90
+DLR0237;Laxmi Mattress World;Mukesh Sharma;Rourkela;Odisha;Semi-Urban;22.290798;84.898366;ASM029;RSM012;CH004;East;Sleepwell;T3;Sunday;60
+DLR0238;New Furniture;Mohit Shah;Bhubaneswar;Odisha;Urban;20.251384;85.803328;ASM030;RSM012;CH004;East;Sleepwell;T2;Sunday;90
+DLR0239;Sri Furniture;Mukesh Pillai;Dibrugarh;Assam;Rural;27.469934;94.932496;ASM030;RSM012;CH004;East;Sleepwell;T1;Wednesday;90
+DLR0240;Shree Mattress World;Kamlesh Verma;Guwahati;Assam;Urban;26.160527;91.72145;ASM030;RSM012;CH004;East;Kurlon;T1;Tuesday;90
+DLR0241;Sri Trading Co.;Nitin Chaudhary;Rourkela;Odisha;Semi-Urban;22.300496;84.825408;ASM030;RSM012;CH004;East;Sleepwell;T3;Wednesday;60
+DLR0242;Popular Home Store;Ganesh Kumar;Guwahati;Assam;Urban;26.183234;91.758705;ASM030;RSM012;CH004;East;Sleepwell;T1;Sunday;90
+DLR0243;Shree Home Store;Mukesh Nair;Guwahati;Assam;Urban;26.104932;91.717364;ASM030;RSM012;CH004;East;Both;T1;Tuesday;90
+DLR0244;Raj Home Mart;Suresh Verma;Bhubaneswar;Odisha;Urban;20.287074;85.83755;ASM030;RSM012;CH004;East;Kurlon;T2;Tuesday;90
+DLR0245;Metro Trading Co.;Vijay Joshi;Bhubaneswar;Odisha;Urban;20.285558;85.838448;ASM030;RSM012;CH004;East;Kurlon;T2;Sunday;90
+DLR0246;Raj Home Mart;Mohit Goel;Jabalpur;Madhya Pradesh;Semi-Urban;23.190444;79.952739;ASM031;RSM013;CH005;Central;Sleepwell;T3;Sunday;60
+DLR0247;New Home Mart;Santosh Kapoor;Jabalpur;Madhya Pradesh;Semi-Urban;23.150824;80.009406;ASM031;RSM013;CH005;Central;Both;T1;Tuesday;90
+DLR0248;Raj Home Store;Pankaj Srivastava;Gwalior;Madhya Pradesh;Semi-Urban;26.177617;78.225588;ASM031;RSM013;CH005;Central;Kurlon;T1;Wednesday;90
+DLR0249;Laxmi Sleep Centre;Lokesh Pillai;Gwalior;Madhya Pradesh;Semi-Urban;26.221557;78.174716;ASM031;RSM013;CH005;Central;Sleepwell;T2;Wednesday;90
+DLR0250;Sri Home Store;Sumit Yadav;Bhopal;Madhya Pradesh;Urban;23.280335;77.442075;ASM031;RSM013;CH005;Central;Kurlon;T2;Sunday;90
+DLR0251;Royal Furnishings;Rajesh Sharma;Jabalpur;Madhya Pradesh;Semi-Urban;23.213996;79.955427;ASM031;RSM013;CH005;Central;Sleepwell;T1;Sunday;90
+DLR0252;Star Sleep Centre;Suresh Gupta;Indore;Madhya Pradesh;Urban;22.741213;75.836925;ASM032;RSM013;CH005;Central;Kurlon;T3;Wednesday;60
+DLR0253;City Home Store;Pankaj Agarwal;Indore;Madhya Pradesh;Urban;22.717245;75.884169;ASM032;RSM013;CH005;Central;Both;T2;Wednesday;90
+DLR0254;Popular Mattress World;Nitin Kapoor;Jabalpur;Madhya Pradesh;Semi-Urban;23.146751;80.009505;ASM032;RSM013;CH005;Central;Sleepwell;T1;Wednesday;90
+DLR0255;Ganesh Mattress World;Ramesh Jain;Jabalpur;Madhya Pradesh;Semi-Urban;23.155205;80.00158;ASM032;RSM013;CH005;Central;Both;T1;Sunday;90
+DLR0256;Royal Furnishings;Mohit Rao;Bhopal;Madhya Pradesh;Urban;23.306735;77.419554;ASM032;RSM013;CH005;Central;Kurlon;T2;Tuesday;90
+DLR0257;Prime Interiors;Avinash Bansal;Gwalior;Madhya Pradesh;Semi-Urban;26.190137;78.204615;ASM032;RSM013;CH005;Central;Kurlon;T3;Wednesday;60
+DLR0258;Royal Home Mart;Rakesh Agarwal;Bhopal;Madhya Pradesh;Urban;23.301771;77.423742;ASM032;RSM013;CH005;Central;Sleepwell;T1;Tuesday;90
+DLR0259;Royal Home Store;Ramesh Saxena;Jabalpur;Madhya Pradesh;Semi-Urban;23.184761;80.00728;ASM032;RSM013;CH005;Central;Both;T1;Sunday;90
+DLR0260;New Furnishings;Dinesh Goel;Bhopal;Madhya Pradesh;Urban;23.218639;77.420469;ASM032;RSM013;CH005;Central;Sleepwell;T2;Sunday;90
+DLR0261;New Furnishings;Deepak Rao;Varanasi;Uttar Pradesh;Semi-Urban;25.367942;82.970067;ASM033;RSM014;CH005;Central;Kurlon;T2;Sunday;90
+DLR0262;Shree Home Mart;Prakash Patel;Bilaspur;Chhattisgarh;Semi-Urban;22.105287;82.100087;ASM033;RSM014;CH005;Central;Sleepwell;T3;Wednesday;60
+DLR0263;Sri Sleep Centre;Pankaj Yadav;Raipur;Chhattisgarh;Urban;21.256724;81.673504;ASM033;RSM014;CH005;Central;Sleepwell;T1;Tuesday;90
+DLR0264;City Sleep Centre;Vijay Verma;Lucknow;Uttar Pradesh;Urban;26.869588;80.989646;ASM033;RSM014;CH005;Central;Kurlon;T1;Wednesday;90
+DLR0265;Prime Furniture;Avinash Singh;Raipur;Chhattisgarh;Urban;21.203704;81.585605;ASM033;RSM014;CH005;Central;Both;T3;Sunday;60
+DLR0266;Om Furniture;Lokesh Srivastava;Bilaspur;Chhattisgarh;Semi-Urban;22.11013;82.113054;ASM033;RSM014;CH005;Central;Kurlon;T1;Sunday;90
+DLR0267;Prime Interiors;Sachin Gupta;Allahabad;Uttar Pradesh;Semi-Urban;25.444588;81.822159;ASM033;RSM014;CH005;Central;Kurlon;T1;Wednesday;90
+DLR0268;Popular Home Mart;Sachin Shah;Bilaspur;Chhattisgarh;Semi-Urban;22.049997;82.184737;ASM033;RSM014;CH005;Central;Kurlon;T2;Sunday;90
+DLR0269;Om Furniture;Rakesh Shah;Allahabad;Uttar Pradesh;Semi-Urban;25.435042;81.813925;ASM033;RSM014;CH005;Central;Kurlon;T2;Wednesday;90
+DLR0270;City Sleep Centre;Lokesh Mehta;Bilaspur;Chhattisgarh;Semi-Urban;22.107014;82.104312;ASM034;RSM014;CH005;Central;Sleepwell;T1;Tuesday;90
+DLR0271;Metro Sleep Centre;Vikas Chopra;Allahabad;Uttar Pradesh;Semi-Urban;25.447976;81.831907;ASM034;RSM014;CH005;Central;Sleepwell;T2;Sunday;90
+DLR0272;Om Home Mart;Umesh Patel;Bilaspur;Chhattisgarh;Semi-Urban;22.061617;82.160943;ASM034;RSM014;CH005;Central;Kurlon;T2;Tuesday;90
+DLR0273;Om Furnishings;Santosh Nair;Lucknow;Uttar Pradesh;Urban;26.821985;80.929516;ASM034;RSM014;CH005;Central;Sleepwell;T1;Sunday;90
+DLR0274;Star Furniture;Kamlesh Gupta;Allahabad;Uttar Pradesh;Semi-Urban;25.484625;81.881375;ASM034;RSM014;CH005;Central;Kurlon;T2;Sunday;90
+DLR0275;Raj Furniture;Vijay Bansal;Lucknow;Uttar Pradesh;Urban;26.829579;80.964764;ASM034;RSM014;CH005;Central;Kurlon;T3;Tuesday;60
+DLR0276;National Furniture;Lokesh Saxena;Raipur;Chhattisgarh;Urban;21.238488;81.649075;ASM034;RSM014;CH005;Central;Both;T1;Tuesday;90
+DLR0277;City Home Store;Manoj Goel;Allahabad;Uttar Pradesh;Semi-Urban;25.394087;81.826643;ASM034;RSM014;CH005;Central;Kurlon;T1;Sunday;90
+DLR0278;National Mattress World;Sanjay Iyer;Varanasi;Uttar Pradesh;Semi-Urban;25.340983;83.017831;ASM035;RSM014;CH005;Central;Sleepwell;T2;Tuesday;90
+DLR0279;City Furniture;Lokesh Saxena;Varanasi;Uttar Pradesh;Semi-Urban;25.28505;82.970426;ASM035;RSM014;CH005;Central;Both;T2;Wednesday;90
+DLR0280;Prime Sleep Centre;Vijay Pillai;Varanasi;Uttar Pradesh;Semi-Urban;25.32787;83.015576;ASM035;RSM014;CH005;Central;Both;T1;Wednesday;90
+DLR0281;Om Furnishings;Ankur Nair;Bilaspur;Chhattisgarh;Semi-Urban;22.075312;82.145593;ASM035;RSM014;CH005;Central;Kurlon;T1;Tuesday;90
+DLR0282;Modern Furnishings;Manoj Yadav;Lucknow;Uttar Pradesh;Urban;26.897802;80.914794;ASM035;RSM014;CH005;Central;Sleepwell;T2;Sunday;90
+DLR0283;Sri Home Store;Nitin Rao;Allahabad;Uttar Pradesh;Semi-Urban;25.462854;81.882229;ASM035;RSM014;CH005;Central;Kurlon;T1;Sunday;90
+DLR0284;Royal Trading Co.;Pankaj Bansal;Lucknow;Uttar Pradesh;Urban;26.819572;80.908359;ASM035;RSM014;CH005;Central;Both;T3;Sunday;60
+DLR0285;Ganesh Trading Co.;Sumit Nair;Lucknow;Uttar Pradesh;Urban;26.801219;80.934492;ASM035;RSM014;CH005;Central;Kurlon;T1;Sunday;90

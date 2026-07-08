@@ -1,0 +1,12 @@
+🛏  SALES ENABLEMENT PLATFORM — INDIA DATASET SUMMARY;;;;;;;;;;;
+Dummy Dataset for System Testing | Month: Apr-2025 | All India Coverage | Generated: 06-May-2026;;;;;;;;;;;
+;;;;;;;;;;;
+Zones;Cluster Heads;RSMs;ASMs;Dealers;Champions;ZDs;Beat Visits;Complaints;Escalations;Daily Activities;Commitments
+5;5;14;35;285;437;10;792;172;258;1069;1140
+;;;;;;;;;;;
+Zone;RSMs;ASMs;Dealers;Champions;Cities;SHEET GUIDE;;;;;
+North;3;6;53;86;15;📋 Cluster Head;;Monthly activity, targets, escalations;;;
+South;3;7;52;79;15;📋 RSM;;Region-level plan & performance;;;
+West;3;8;70;106;15;📋 ASM;;Beat days, field efficiency, targets;;;
+East;3;9;70;105;15;🏪 Dealer Master;;Tier, visits, credit, MOP, leads;;;
+Central;2;5;40;61;10;👤 Champion Master;;Daily tasks, training, grooming;;;

@@ -1,0 +1,13 @@
+ZD (ZONAL DISTRIBUTOR) MASTER;;;;;;;;;;;;;;;;;;;;;;;;;;
+Separate SW & KO Records | Apr-2025;;;;;;;;;;;;;;;;;;;;;;;;;;
+ZD_ID;Name;Brand;Zone;CH_ID;Main_City;Latitude;Longitude;Mobile;Month;Credit_Limit_INR;Outstanding_INR;Credit_Utilisation_Pct;Dealer_Visits_Planned;Dealer_Visits_Done;CH_ASM_Beat_Join_Visits;Mini_Meets_Held;Weekly_Commitments_Submitted;PDD_Orders_This_Month;PDD_OnTime;PDD_Delayed;PDD_Adherence_Pct;Monthly_Target_INR;Monthly_Achieved_INR;Achievement_Pct;Network_Planning_Submitted;Market_Dev_Activity
+ZD001;Sumit Joshi (ZD);Sleepwell;North;CH001;Shimla;31.141081;77.213721;9792338157;Apr-2025;₹2,000,000;₹1,163,638;58.2%;2;2;1;2;4;48;46;2;96.2%;₹3,620,119;₹2,740,168;75.7%;Yes;No
+ZD002;Vijay Iyer (ZD);Kurlon;North;CH001;Jalandhar;31.295314;75.573645;9486692169;Apr-2025;₹5,000,000;₹2,362,865;47.3%;2;1;0;1;3;44;43;1;98.0%;₹6,816,684;₹6,255,638;91.8%;Yes;Yes
+ZD003;Nitin Sharma (ZD);Sleepwell;South;CH002;Coimbatore;11.041069;76.96415;9343723943;Apr-2025;₹7,500,000;₹5,270,439;70.3%;2;2;0;2;4;33;32;1;96.8%;₹4,207,823;₹3,218,539;76.5%;No;Yes
+ZD004;Sanjay Jain (ZD);Kurlon;South;CH002;Chennai;13.062601;80.259888;9876645741;Apr-2025;₹7,500,000;₹3,914,598;52.2%;2;1;0;0;3;56;46;10;81.9%;₹6,258,494;₹5,709,192;91.2%;No;Yes
+ZD005;Manoj Chaudhary (ZD);Sleepwell;West;CH003;Nagpur;21.147023;79.094283;9585674703;Apr-2025;₹7,500,000;₹3,655,562;48.7%;2;2;2;1;3;32;26;6;82.3%;₹5,574,455;₹4,597,419;82.5%;Yes;No
+ZD006;Avinash Reddy (ZD);Kurlon;West;CH003;Nashik;19.978597;73.806699;9393475095;Apr-2025;₹7,500,000;₹2,926,182;39.0%;2;1;2;1;3;29;25;4;86.2%;₹6,715,988;₹5,093,018;75.8%;No;Yes
+ZD007;Sumit Jain (ZD);Sleepwell;East;CH004;Dibrugarh;27.516339;94.913059;9774401799;Apr-2025;₹3,000,000;₹2,043,930;68.1%;2;1;2;0;3;25;20;5;78.4%;₹7,082,609;₹6,095,825;86.1%;Yes;Yes
+ZD008;Sumit Verma (ZD);Kurlon;East;CH004;Siliguri;26.755796;88.410756;9170891744;Apr-2025;₹5,000,000;₹3,828,906;76.6%;2;2;2;1;4;50;42;8;84.8%;₹5,992,185;₹4,919,898;82.1%;Yes;Yes
+ZD009;Lokesh Singh (ZD);Sleepwell;Central;CH005;Indore;22.723231;75.871829;9269952308;Apr-2025;₹3,000,000;₹2,251,225;75.0%;2;2;2;1;3;27;25;2;91.3%;₹4,275,210;₹3,450,692;80.7%;Yes;Yes
+ZD010;Dinesh Chopra (ZD);Kurlon;Central;CH005;Lucknow;26.817046;80.901995;9838864831;Apr-2025;₹2,000,000;₹735,598;36.8%;2;2;1;2;3;48;46;2;95.9%;₹6,195,633;₹5,672,006;91.5%;No;No

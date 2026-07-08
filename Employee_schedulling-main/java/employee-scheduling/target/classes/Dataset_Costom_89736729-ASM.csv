@@ -1,0 +1,36 @@
+ASM_ID;Name;Zone;Region;Home_City;State;Area_Type;Mobile;Email;Weekly_Off;Travel_Limit_KM
+ASM001;Mohit Shah;North;Delhi NCR;New Delhi;Delhi;Urban;9454794895;mohit.shah.asm@sleepwell.in;Sunday;30
+ASM002;Ashish Yadav;North;Delhi NCR;Faridabad;Haryana;Urban;9713152854;ashish.yadav.asm@sleepwell.in;Sunday;30
+ASM003;Harish Kumar;North;UP West;Mathura;Uttar Pradesh;Semi-Urban;9480424119;harish.kumar.asm@sleepwell.in;Sunday;60
+ASM004;Sharad Nair;North;UP West;Agra;Uttar Pradesh;Semi-Urban;9464323393;sharad.nair.asm@sleepwell.in;Sunday;60
+ASM005;Manish Kapoor;North;Punjab & HP;Shimla;Himachal Pradesh;Rural;9596743109;manish.kapoor.asm@sleepwell.in;Sunday;60
+ASM006;Rahul Agarwal;North;Punjab & HP;Jalandhar;Punjab;Semi-Urban;9680451872;rahul.agarwal.asm@sleepwell.in;Sunday;60
+ASM007;Gaurav Kumar;South;Karnataka;Mangaluru;Karnataka;Semi-Urban;9162959284;gaurav.kumar.asm@sleepwell.in;Sunday;60
+ASM008;Rohit Saxena;South;Karnataka;Hubballi;Karnataka;Semi-Urban;9884374109;rohit.saxena.asm@sleepwell.in;Sunday;60
+ASM009;Saurabh Joshi;South;Tamil Nadu;Madurai;Tamil Nadu;Semi-Urban;9682177668;saurabh.joshi.asm@sleepwell.in;Sunday;60
+ASM010;Akash Gupta;South;Tamil Nadu;Chennai;Tamil Nadu;Urban;9670292350;akash.gupta.asm@sleepwell.in;Sunday;30
+ASM011;Ravi Verma;South;Tamil Nadu;Coimbatore;Tamil Nadu;Urban;9352548261;ravi.verma.asm@sleepwell.in;Sunday;30
+ASM012;Deepak Jain;South;Telangana & AP;Hyderabad;Telangana;Urban;9706907788;deepak.jain.asm@sleepwell.in;Sunday;30
+ASM013;Nikhil Joshi;South;Telangana & AP;Warangal;Telangana;Semi-Urban;9821221887;nikhil.joshi.asm@sleepwell.in;Sunday;60
+ASM014;Akash Verma;West;Maharashtra;Mumbai;Maharashtra;Urban;9207354053;akash.verma.asm@sleepwell.in;Sunday;30
+ASM015;Manish Chopra;West;Maharashtra;Nagpur;Maharashtra;Urban;9173864104;manish.chopra.asm@sleepwell.in;Sunday;30
+ASM016;Abhishek Mehta;West;Maharashtra;Nashik;Maharashtra;Semi-Urban;9966616964;abhishek.mehta.asm@sleepwell.in;Sunday;60
+ASM017;Sumit Kapoor;West;Gujarat;Vadodara;Gujarat;Urban;9383968123;sumit.kapoor.asm@sleepwell.in;Sunday;30
+ASM018;Arun Patel;West;Gujarat;Vadodara;Gujarat;Urban;9468164906;arun.patel.asm@sleepwell.in;Sunday;30
+ASM019;Ravi Bansal;West;Rajasthan;Udaipur;Rajasthan;Semi-Urban;9990505735;ravi.bansal.asm@sleepwell.in;Sunday;60
+ASM020;Rohit Pandey;West;Rajasthan;Jodhpur;Rajasthan;Semi-Urban;9692362342;rohit.pandey.asm@sleepwell.in;Sunday;60
+ASM021;Arun Sharma;West;Rajasthan;Jaipur;Rajasthan;Urban;9260045822;arun.sharma.asm@sleepwell.in;Sunday;30
+ASM022;Deepak Kapoor;East;West Bengal;Asansol;West Bengal;Semi-Urban;9491541578;deepak.kapoor.asm@sleepwell.in;Sunday;60
+ASM023;Manish Rao;East;West Bengal;Asansol;West Bengal;Semi-Urban;9536344399;manish.rao.asm@sleepwell.in;Sunday;60
+ASM024;Saurabh Mishra;East;West Bengal;Asansol;West Bengal;Semi-Urban;9292587044;saurabh.mishra.asm@sleepwell.in;Sunday;60
+ASM025;Sumit Nair;East;Bihar & Jharkhand;Gaya;Bihar;Semi-Urban;9216066793;sumit.nair.asm@sleepwell.in;Sunday;60
+ASM026;Ankit Bansal;East;Bihar & Jharkhand;Gaya;Bihar;Semi-Urban;9475442872;ankit.bansal.asm@sleepwell.in;Sunday;60
+ASM027;Ashish Mishra;East;Bihar & Jharkhand;Patna;Bihar;Urban;9174539964;ashish.mishra.asm@sleepwell.in;Sunday;30
+ASM028;Sumit Kapoor;East;Odisha & NE;Guwahati;Assam;Urban;9380477683;sumit.kapoor.asm@sleepwell.in;Sunday;30
+ASM029;Nikhil Gupta;East;Odisha & NE;Bhubaneswar;Odisha;Urban;9436808455;nikhil.gupta.asm@sleepwell.in;Sunday;30
+ASM030;Ravi Singh;East;Odisha & NE;Rourkela;Odisha;Semi-Urban;9568213197;ravi.singh.asm@sleepwell.in;Sunday;60
+ASM031;Tushar Kumar;Central;MP;Bhopal;Madhya Pradesh;Urban;9233815413;tushar.kumar.asm@sleepwell.in;Sunday;30
+ASM032;Ravi Tiwari;Central;MP;Gwalior;Madhya Pradesh;Semi-Urban;9695295870;ravi.tiwari.asm@sleepwell.in;Sunday;60
+ASM033;Sumit Saxena;Central;Chhattisgarh & UP East;Bilaspur;Chhattisgarh;Semi-Urban;9100435874;sumit.saxena.asm@sleepwell.in;Sunday;60
+ASM034;Manish Kumar;Central;Chhattisgarh & UP East;Allahabad;Uttar Pradesh;Semi-Urban;9825449223;manish.kumar.asm@sleepwell.in;Sunday;60
+ASM035;Harish Nair;Central;Chhattisgarh & UP East;Bilaspur;Chhattisgarh;Semi-Urban;9779615069;harish.nair.asm@sleepwell.in;Sunday;60
